@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-sand-50 text-ink font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-900;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-ink;
+  }
+
+  /* Nicer scrollbars on horizontal scrollers */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply container mx-auto px-5;
+  }
+
+  /* Subtle sand-grain / mesh backdrop used behind hero + section headers */
+  .mesh-hero {
+    background:
+      radial-gradient(60% 55% at 85% 0%, rgba(238, 196, 86, 0.18), transparent 60%),
+      radial-gradient(50% 60% at 0% 10%, rgba(23, 166, 136, 0.16), transparent 55%),
+      linear-gradient(180deg, #ffffff 0%, #faf9f6 100%);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-sand-200 bg-white px-3 py-1 text-sm font-medium text-ink-soft transition;
+  }
+  .chip-active {
+    @apply border-brand-600 bg-brand-600 text-white;
+  }
+
+  .card {
+    @apply rounded-2xl border border-sand-200 bg-white shadow-card;
+  }
+}
+
+/* Ensure focus rings are visible & on-brand */
+*:focus-visible {
+  outline: 2px solid theme("colors.brand.500");
+  outline-offset: 2px;
+  border-radius: 4px;
+}
