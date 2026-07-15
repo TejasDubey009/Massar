@@ -9,6 +9,20 @@ export default {
     },
     extend: {
       colors: {
+        // Deep Arabian Gulf Navy — authority, trust, premium dark surface
+        navy: {
+          50: "#e8edf4",
+          100: "#c2cfdf",
+          200: "#99afc9",
+          300: "#6f8fb3",
+          400: "#4d76a3",
+          500: "#2b5d93",
+          600: "#1e4a7a",
+          700: "#143861",
+          800: "#0d2848",
+          900: "#0A192F",
+          950: "#060f1c",
+        },
         // Deep teal-green — evokes growth, education, and Gulf design language
         brand: {
           50: "#edfbf6",
@@ -23,18 +37,18 @@ export default {
           900: "#0c473e",
           950: "#042d27",
         },
-        // Warm desert gold — prosperity, sand, highlight
+        // Brushed Sand Gold — prestige, prosperity, UAE highlight
         gold: {
           50: "#fdf9ec",
           100: "#faefc9",
           200: "#f4dc8f",
           300: "#eec456",
-          400: "#eab130",
-          500: "#dd9418",
-          600: "#c47313",
-          700: "#a35314",
-          800: "#854217",
-          900: "#6f3717",
+          400: "#e6b93a",
+          500: "#C5A059",
+          600: "#b8892a",
+          700: "#9a7020",
+          800: "#7d5b1a",
+          900: "#664a16",
         },
         // Warm sand neutrals
         sand: {
@@ -56,8 +70,9 @@ export default {
         },
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "-apple-system", "sans-serif"],
-        display: ["'Plus Jakarta Sans'", "Inter", "system-ui", "sans-serif"],
+        sans: ["'Plus Jakarta Sans'", "Cairo", "Inter", "system-ui", "-apple-system", "sans-serif"],
+        display: ["'Plus Jakarta Sans'", "Cairo", "Inter", "system-ui", "sans-serif"],
+        arabic: ["Cairo", "'Plus Jakarta Sans'", "system-ui", "sans-serif"],
       },
       borderRadius: {
         xl: "0.9rem",
@@ -68,6 +83,9 @@ export default {
         soft: "0 1px 2px rgba(20,20,15,0.04), 0 8px 24px -12px rgba(20,20,15,0.12)",
         lift: "0 2px 4px rgba(20,20,15,0.04), 0 18px 40px -16px rgba(12,71,62,0.22)",
         card: "0 1px 3px rgba(20,20,15,0.06), 0 1px 2px rgba(20,20,15,0.04)",
+        glass: "0 4px 32px rgba(10,25,47,0.22), inset 0 0 0 1px rgba(197,160,89,0.18)",
+        "glass-hover": "0 8px 48px rgba(10,25,47,0.32), inset 0 0 0 1px rgba(197,160,89,0.35)",
+        "gold-glow": "0 0 24px rgba(197,160,89,0.35), 0 0 48px rgba(197,160,89,0.15)",
       },
       keyframes: {
         "fade-up": {
@@ -78,10 +96,54 @@ export default {
           "0%": { opacity: "0" },
           "100%": { opacity: "1" },
         },
+        shimmer: {
+          "0%": { backgroundPosition: "-200% center" },
+          "100%": { backgroundPosition: "200% center" },
+        },
+        "float": {
+          "0%, 100%": { transform: "translateY(0px)" },
+          "50%": { transform: "translateY(-6px)" },
+        },
+        "pulse-gold": {
+          "0%, 100%": { boxShadow: "0 0 12px rgba(197,160,89,0.3)" },
+          "50%": { boxShadow: "0 0 32px rgba(197,160,89,0.65), 0 0 64px rgba(197,160,89,0.2)" },
+        },
+        "arabesque-drift": {
+          "0%": { backgroundPosition: "0% 0%" },
+          "100%": { backgroundPosition: "100% 100%" },
+        },
+        "particle-burst": {
+          "0%": { opacity: "1", transform: "translate(0,0) scale(1)" },
+          "100%": { opacity: "0", transform: "translate(var(--px),var(--py)) scale(0)" },
+        },
+        "spin-arc": {
+          "0%": { strokeDashoffset: "var(--arc-start)" },
+          "100%": { strokeDashoffset: "var(--arc-end)" },
+        },
+        "flip-in": {
+          "0%": { transform: "rotateY(-90deg)", opacity: "0" },
+          "100%": { transform: "rotateY(0deg)", opacity: "1" },
+        },
+        "scale-in": {
+          "0%": { transform: "scale(0.92)", opacity: "0" },
+          "100%": { transform: "scale(1)", opacity: "1" },
+        },
+        "countdown-tick": {
+          "0%": { transform: "translateY(-100%)", opacity: "0" },
+          "20%": { transform: "translateY(0)", opacity: "1" },
+          "80%": { transform: "translateY(0)", opacity: "1" },
+          "100%": { transform: "translateY(100%)", opacity: "0" },
+        },
       },
       animation: {
         "fade-up": "fade-up 0.5s cubic-bezier(0.22,1,0.36,1) both",
         "fade-in": "fade-in 0.4s ease both",
+        shimmer: "shimmer 3s linear infinite",
+        float: "float 4s ease-in-out infinite",
+        "pulse-gold": "pulse-gold 2.5s ease-in-out infinite",
+        "arabesque-drift": "arabesque-drift 60s linear infinite alternate",
+        "particle-burst": "particle-burst 0.6s ease-out forwards",
+        "scale-in": "scale-in 0.25s cubic-bezier(0.22,1,0.36,1) both",
       },
     },
   },

@@ -1,18 +1,11 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation, useNavigate } from "react-router-dom";
-import { GitCompareArrows, Heart, Menu, Search, X } from "lucide-react";
+import { GitCompareArrows, Heart, Menu, Search, X, Command } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { useCompare } from "@/context/CompareContext";
 import { useSaved } from "@/context/SavedContext";
+import { useLang } from "@/context/LanguageContext";
 import { cn } from "@/lib/utils";
-
-const links = [
-  { to: "/universities", label: "Universities" },
-  { to: "/schools", label: "Schools" },
-  { to: "/programs", label: "Programs & Hackathons" },
-  { to: "/explore", label: "Explore" },
-  { to: "/perks", label: "Student Perks" },
-];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -22,6 +15,7 @@ export function Navbar() {
   const saved = useSaved();
   const navigate = useNavigate();
   const location = useLocation();
+  const { lang, setLang, t } = useLang();
 
   useEffect(() => { setOpen(false); }, [location.pathname]);
   useEffect(() => {
@@ -36,6 +30,14 @@ export function Navbar() {
     navigate(`/universities?q=${encodeURIComponent(q.trim())}`);
     setQ("");
   };
+
+  const links = [
+    { to: "/universities", key: "universities" },
+    { to: "/schools", key: "schools" },
+    { to: "/programs", key: "programs" },
+    { to: "/majlis", key: "majlis" },
+    { to: "/perks", key: "perks" },
+  ];
 
   return (
     <header
@@ -61,23 +63,38 @@ export function Navbar() {
                 )
               }
             >
-              {l.label}
+              {t(l.key)}
             </NavLink>
           ))}
         </nav>
 
         <div className="ml-auto flex items-center gap-1.5">
-          <form onSubmit={submit} className="hidden xl:block">
-            <div className="flex h-10 w-56 items-center gap-2 rounded-full border border-sand-200 bg-white px-3.5 focus-within:border-brand-500">
-              <Search size={16} className="text-ink-muted" />
-              <input
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                placeholder="Search universities…"
-                className="w-full bg-transparent text-sm outline-none placeholder:text-ink-muted"
-              />
-            </div>
-          </form>
+          {/* ⌘K hint */}
+          <button
+            onClick={() => window.dispatchEvent(new CustomEvent("open-palette"))}
+            className="hidden xl:flex h-10 w-56 items-center gap-2 rounded-full border border-sand-200 bg-white px-3.5 text-sm text-ink-muted hover:border-sand-300 transition"
+            aria-label="Open search"
+          >
+            <Search size={16} className="text-ink-muted" />
+            <span className="flex-1 text-left">{t("searchPlaceholder").split("…")[0]}…</span>
+            <kbd className="ml-auto flex items-center gap-0.5 rounded border border-sand-200 px-1.5 py-0.5 text-[10px] font-mono text-ink-muted">
+              <Command size={10} />K
+            </kbd>
+          </button>
+
+          {/* Language toggle */}
+          <button
+            onClick={() => setLang(lang === "en" ? "ar" : "en")}
+            className="hidden lg:flex items-center gap-0 rounded-full border border-sand-200 bg-white text-xs font-bold overflow-hidden transition hover:border-gold-500"
+            aria-label="Toggle language"
+          >
+            <span className={cn("px-2.5 py-1.5 transition-colors", lang === "en" ? "bg-navy-900 text-white" : "text-ink-muted hover:text-ink")}>
+              EN
+            </span>
+            <span className={cn("px-2.5 py-1.5 transition-colors font-arabic", lang === "ar" ? "bg-navy-900 text-white" : "text-ink-muted hover:text-ink")}>
+              ع
+            </span>
+          </button>
 
           <Link
             to="/saved"
@@ -121,16 +138,23 @@ export function Navbar() {
                   )
                 }
               >
-                {l.label}
+                {t(l.key)}
               </NavLink>
             ))}
+            {/* Mobile lang toggle */}
+            <button
+              onClick={() => setLang(lang === "en" ? "ar" : "en")}
+              className="mt-2 flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-medium text-ink-soft hover:bg-sand-100"
+            >
+              {lang === "en" ? "العربية" : "English"}
+            </button>
             <form onSubmit={submit} className="mt-2 px-1">
               <div className="flex h-11 items-center gap-2 rounded-full border border-sand-200 bg-white px-4">
                 <Search size={17} className="text-ink-muted" />
                 <input
                   value={q}
                   onChange={(e) => setQ(e.target.value)}
-                  placeholder="Search universities…"
+                  placeholder={t("searchPlaceholder")}
                   className="w-full bg-transparent text-sm outline-none"
                 />
               </div>
@@ -146,7 +170,7 @@ function Counter({ n, tone = "red" }: { n: number; tone?: "red" | "brand" }) {
   return (
     <span
       className={cn(
-        "absolute -right-0.5 -top-0.5 grid h-4.5 min-w-[18px] place-items-center rounded-full px-1 text-[10px] font-bold text-white",
+        "absolute -right-0.5 -top-0.5 grid min-w-[18px] place-items-center rounded-full px-1 text-[10px] font-bold text-white",
         tone === "brand" ? "bg-brand-600" : "bg-red-500"
       )}
       style={{ height: 18 }}

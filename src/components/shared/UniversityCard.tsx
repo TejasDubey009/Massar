@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { GitCompareArrows, GraduationCap, MapPin, Wallet } from "lucide-react";
 import type { University } from "@/data/types";
@@ -11,13 +12,47 @@ import { aed, cn } from "@/lib/utils";
 export function UniversityCard({ u }: { u: University }) {
   const compare = useCompare();
   const inCompare = compare.has(u.id);
+  const cardRef = useRef<HTMLAnchorElement>(null);
+
+  const handleMouseMove = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    const card = cardRef.current;
+    if (!card) return;
+    const { left, top, width, height } = card.getBoundingClientRect();
+    const x = (e.clientX - left) / width - 0.5; // -0.5 to 0.5
+    const y = (e.clientY - top) / height - 0.5;
+    card.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 8}deg) translateY(-2px)`;
+    // Parallax the gradient header
+    const header = card.querySelector<HTMLDivElement>(".card-header-gradient");
+    if (header) {
+      header.style.backgroundPosition = `${50 + x * 15}% ${50 + y * 15}%`;
+    }
+  };
+
+  const handleMouseLeave = () => {
+    const card = cardRef.current;
+    if (!card) return;
+    card.style.transform = "perspective(900px) rotateY(0deg) rotateX(0deg) translateY(0)";
+    const header = card.querySelector<HTMLDivElement>(".card-header-gradient");
+    if (header) header.style.backgroundPosition = "50% 50%";
+  };
 
   return (
     <Link
+      ref={cardRef}
       to={`/universities/${u.slug}`}
-      className="group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-lift"
+      onMouseMove={handleMouseMove}
+      onMouseLeave={handleMouseLeave}
+      className="group relative flex flex-col overflow-hidden rounded-2xl border border-sand-200 bg-white shadow-card transition-[box-shadow] duration-300 hover:shadow-lift"
+      style={{ willChange: "transform", transition: "transform 0.15s ease, box-shadow 0.3s ease" }}
     >
-      <div className="relative h-24" style={{ backgroundImage: `linear-gradient(120deg, ${u.gradient[0]}, ${u.gradient[1]})` }}>
+      <div
+        className="card-header-gradient relative h-24 transition-[background-position] duration-200"
+        style={{
+          backgroundImage: `linear-gradient(120deg, ${u.gradient[0]}, ${u.gradient[1]})`,
+          backgroundSize: "200% 200%",
+          backgroundPosition: "50% 50%",
+        }}
+      >
         <div className="absolute right-3 top-3 flex gap-1.5">
           <SaveButton id={u.id} />
         </div>

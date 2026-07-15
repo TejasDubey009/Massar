@@ -3,11 +3,16 @@ import { BadgeCheck, IdCard, Mail, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/shared/PageHero";
 import { Chip } from "@/components/shared/FilterGroup";
 import { PerkCard } from "@/components/shared/PerkCard";
+import { StudentIDCard } from "@/components/shared/StudentIDCard";
+import { RewardsTierBar } from "@/components/shared/RewardsTierBar";
+import { GoldenVisaWidget } from "@/components/shared/GoldenVisaWidget";
 import { perks, perkCategories } from "@/data/perks";
+import { useLang } from "@/context/LanguageContext";
 
 const regions = ["UAE", "Global"] as const;
 
 export default function PerksPage() {
+  const { t, isRTL } = useLang();
   const [category, setCategory] = useState<(typeof perkCategories)[number] | "all">("all");
   const [region, setRegion] = useState<(typeof regions)[number] | "all">("all");
 
@@ -22,12 +27,34 @@ export default function PerksPage() {
   );
 
   return (
-    <div>
-      <PageHero
-        eyebrow="Student Perks"
-        title="Free & discounted, just for being a student"
-        subtitle="Being enrolled is a superpower. Unlock developer tools, music, transport, travel and shopping deals — here's what works in the UAE and globally, and how to verify."
-      />
+    <div dir={isRTL ? "rtl" : "ltr"}>
+      {/* Premium navy hero section */}
+      <div className="navy-hero arabesque-bg relative overflow-hidden py-16">
+        <div className="container-page relative z-10">
+          <div className="flex flex-col items-center gap-3 text-center mb-10">
+            <span className="rounded-full border border-gold-500/30 bg-gold-500/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-gold-400">
+              {t("studentID")}
+            </span>
+            <h1 className="shimmer-text text-3xl font-black md:text-4xl">
+              Your Premium Student Hub
+            </h1>
+            <p className="max-w-lg text-sm text-white/60 leading-relaxed">
+              Unlock lifestyle benefits, track your Golden Visa eligibility, and carry your student identity everywhere.
+            </p>
+          </div>
+
+          {/* ID Card + Rewards side by side */}
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 max-w-4xl mx-auto">
+            <div className="flex justify-center md:justify-end">
+              <StudentIDCard name="Ahmad Al Mansoori" university="Khalifa University" studentId="KU-2024-7731" />
+            </div>
+            <div className="lg:col-span-2 flex flex-col gap-4 justify-center">
+              <RewardsTierBar />
+              <GoldenVisaWidget />
+            </div>
+          </div>
+        </div>
+      </div>
 
       <div className="container-page py-8">
         {/* Verification explainer */}

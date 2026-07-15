@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Cairo:wght@300;400;500;600;700&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -5,6 +7,14 @@
 @layer base {
   :root {
     color-scheme: light;
+    --gold: #C5A059;
+    --gold-light: #E6B93A;
+    --navy: #0A192F;
+    --navy-mid: #142640;
+    --glass-bg: rgba(10, 25, 47, 0.72);
+    --glass-border: rgba(197, 160, 89, 0.22);
+    --glass-shadow: 0 4px 32px rgba(10, 25, 47, 0.22), inset 0 0 0 1px rgba(197, 160, 89, 0.18);
+    --glass-blur: blur(20px) saturate(160%);
   }
 
   html {
@@ -17,8 +27,15 @@
     font-feature-settings: "cv11", "ss01";
   }
 
+  /* Arabic-mode body uses Cairo font */
+  [dir="rtl"] body,
+  html[lang="ar"] body {
+    font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: 0;
+  }
+
   ::selection {
-    @apply bg-brand-200 text-brand-900;
+    @apply bg-gold-200 text-navy-900;
   }
 
   h1,
@@ -51,6 +68,65 @@
       linear-gradient(180deg, #ffffff 0%, #faf9f6 100%);
   }
 
+  /* ─── PREMIUM NAVY HERO ─────────────────────────────────────── */
+  .navy-hero {
+    background:
+      radial-gradient(ellipse 80% 60% at 50% -10%, rgba(197,160,89,0.12), transparent 60%),
+      radial-gradient(ellipse 60% 80% at 80% 100%, rgba(11,135,112,0.08), transparent 55%),
+      linear-gradient(180deg, #0A192F 0%, #142640 60%, #0d2848 100%);
+  }
+
+  /* ─── GLASSMORPHISM CARD ─────────────────────────────────────── */
+  .glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    @apply rounded-3xl;
+  }
+
+  .glass-card-light {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid rgba(197, 160, 89, 0.15);
+    box-shadow: 0 4px 24px rgba(10, 25, 47, 0.08), inset 0 0 0 1px rgba(197, 160, 89, 0.1);
+    @apply rounded-3xl;
+  }
+
+  /* ─── ARABESQUE GEOMETRIC BACKGROUND ─────────────────────────── */
+  .arabesque-bg {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.4' opacity='0.12'%3E%3Cpolygon points='40,2 52,16 68,16 58,28 62,44 48,36 40,50 32,36 18,44 22,28 12,16 28,16'/%3E%3Cpolygon points='40,12 49,22 61,22 53,31 56,43 46,37 40,47 34,37 24,43 27,31 19,22 31,22' opacity='0.6'/%3E%3Ccircle cx='40' cy='40' r='6' stroke-width='0.3'/%3E%3Ccircle cx='40' cy='40' r='18' stroke-width='0.2' opacity='0.5'/%3E%3Cline x1='40' y1='2' x2='40' y2='78' stroke-width='0.2' opacity='0.3'/%3E%3Cline x1='2' y1='40' x2='78' y2='40' stroke-width='0.2' opacity='0.3'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 80px 80px;
+    animation: arabesque-drift 60s linear infinite alternate;
+  }
+
+  /* ─── SHIMMER TEXT (gold gradient heading) ────────────────────── */
+  .shimmer-text {
+    background: linear-gradient(
+      90deg,
+      #C5A059 0%,
+      #E6B93A 25%,
+      #fff8e7 50%,
+      #E6B93A 75%,
+      #C5A059 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shimmer 3s linear infinite;
+  }
+
+  /* ─── GOLD ACCENT LINE ─────────────────────────────────────────── */
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    @apply my-6 opacity-40;
+  }
+
+  /* ─── CHIP & FILTER STYLES ─────────────────────────────────────── */
   .chip {
     @apply inline-flex items-center gap-1.5 rounded-full border border-sand-200 bg-white px-3 py-1 text-sm font-medium text-ink-soft transition;
   }
@@ -58,14 +134,52 @@
     @apply border-brand-600 bg-brand-600 text-white;
   }
 
+  .chip-gold {
+    @apply inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm font-medium transition;
+    border-color: rgba(197, 160, 89, 0.4);
+    color: #C5A059;
+    background: rgba(197, 160, 89, 0.08);
+  }
+  .chip-gold.active {
+    background: rgba(197, 160, 89, 0.18);
+    border-color: rgba(197, 160, 89, 0.65);
+  }
+
+  /* ─── BASE CARD ─────────────────────────────────────────────────── */
   .card {
     @apply rounded-2xl border border-sand-200 bg-white shadow-card;
+  }
+
+  /* ─── RTL LAYOUT HELPERS ─────────────────────────────────────────── */
+  [dir="rtl"] .rtl-flip {
+    transform: scaleX(-1);
+  }
+  [dir="rtl"] .flex-row {
+    flex-direction: row-reverse;
+  }
+
+  /* ─── NAVY GLASS BUTTON ─────────────────────────────────────────── */
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-2.5 text-sm font-semibold transition-all duration-200;
+    background: linear-gradient(135deg, #C5A059, #E6B93A);
+    color: #0A192F;
+    box-shadow: 0 2px 12px rgba(197, 160, 89, 0.35);
+  }
+  .btn-gold:hover {
+    box-shadow: 0 4px 24px rgba(197, 160, 89, 0.55);
+    transform: translateY(-1px);
+  }
+
+  /* 3D card tilt perspective wrapper */
+  .tilt-card {
+    transform-style: preserve-3d;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
   }
 }
 
 /* Ensure focus rings are visible & on-brand */
 *:focus-visible {
-  outline: 2px solid theme("colors.brand.500");
+  outline: 2px solid theme("colors.gold.500");
   outline-offset: 2px;
   border-radius: 4px;
 }
