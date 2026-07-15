@@ -14,88 +14,85 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1915,
-    "students": 39391,
-    "intlPercent": 47,
-    "tuitionFrom": 120924,
-    "acceptanceRate": 31,
-    "rating": 3.9,
-    "reviews": 4263,
-    "qsRank": 921,
+    "founded": 1923,
+    "students": 16257,
+    "intlPercent": 8,
+    "tuitionFrom": 46484,
+    "acceptanceRate": 15,
+    "rating": 4.7,
+    "reviews": 102,
+    "qsRank": 32,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Engineering",
-      "Science"
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-05-25",
+    "scholarships": false,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-09-20",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Science"
+      "Management"
     ],
     "tags": [
       "Japan",
-      "Engineering"
+      "Management"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-1.pdf",
-    "website": "www.japanuni1.edu",
+    "website": "www.theuniversityoftokyo.edu",
     "grades": {
       "overall": "A+",
       "academics": "A+",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B-",
-      "campus": "B-",
-      "partyScene": "C+"
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1181-1500",
-      "actRange": "24-32",
-      "applicationFee": 78,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 9",
+      "satRange": "1382-1596",
+      "actRange": "29-35",
+      "applicationFee": 52,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni1.edu"
+      "admissionsWebsite": "admissions.theuniversityoftokyo.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 12,
-        "total": 353
+        "title": "Best Colleges for Management",
+        "rank": 28,
+        "total": 179
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 7,
-        "total": 61
+        "rank": 20,
+        "total": 60
       }
     ]
   },
@@ -112,89 +109,88 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1890,
-    "students": 4010,
-    "intlPercent": 24,
-    "tuitionFrom": 45591,
-    "acceptanceRate": 21,
-    "rating": 3.7,
-    "reviews": 2801,
-    "qsRank": 919,
+    "founded": 1868,
+    "students": 10526,
+    "intlPercent": 29,
+    "tuitionFrom": 18677,
+    "acceptanceRate": 34,
+    "rating": 4.4,
+    "reviews": 2658,
+    "qsRank": 50,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Science",
       "Arts",
-      "Medicine"
+      "Social Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-08-14",
+    "employmentRate": 83,
+    "applicationDeadline": "2026-04-23",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
       "Arts",
-      "Medicine"
+      "Social Science"
     ],
     "tags": [
       "Japan",
-      "Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-2.pdf",
-    "website": "www.japanuni2.edu",
+    "website": "www.kyotouniversity.edu",
     "grades": {
       "overall": "A-",
-      "academics": "A-",
-      "diversity": "A-",
-      "athletics": "C",
-      "value": "B-",
-      "campus": "B+",
-      "partyScene": "B-"
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1153-1437",
-      "actRange": "29-33",
-      "applicationFee": 81,
+      "applicationDeadline": "January 14",
+      "satRange": "1399-1583",
+      "actRange": "29-36",
+      "applicationFee": 86,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni2.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.kyotouniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 11,
-        "total": 232
+        "title": "Best Colleges for Arts",
+        "rank": 44,
+        "total": 444
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 13,
-        "total": 198
+        "rank": 12,
+        "total": 128
       }
     ]
   },
@@ -206,94 +202,95 @@ export const japanUniversities: University[] = [
     "city": "City 3",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1956,
-    "students": 3915,
-    "intlPercent": 28,
-    "tuitionFrom": 61633,
-    "acceptanceRate": 74,
-    "rating": 4.2,
-    "reviews": 1330,
-    "qsRank": 617,
+    "founded": 1840,
+    "students": 1940,
+    "intlPercent": 25,
+    "tuitionFrom": 53050,
+    "acceptanceRate": 30,
+    "rating": 4.6,
+    "reviews": 1098,
+    "qsRank": 114,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
+      "Arts",
       "Engineering",
-      "Medicine"
+      "Management"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-04-26",
+    "employmentRate": 78,
+    "applicationDeadline": "2026-06-28",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Arts",
       "Engineering",
-      "Medicine"
+      "Management"
     ],
     "tags": [
       "Japan",
-      "Engineering"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-3.pdf",
-    "website": "www.japanuni3.edu",
+    "website": "www.tokyoinstituteoftechnology.edu",
     "grades": {
-      "overall": "B-",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B-",
-      "campus": "A-",
-      "partyScene": "C"
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A+",
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1304-1471",
-      "actRange": "27-32",
-      "applicationFee": 51,
+      "applicationDeadline": "January 14",
+      "satRange": "1316-1435",
+      "actRange": "29-34",
+      "applicationFee": 73,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni3.edu"
+      "admissionsWebsite": "admissions.tokyoinstituteoftechnology.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 33,
-        "total": 208
+        "title": "Best Colleges for Arts",
+        "rank": 124,
+        "total": 320
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 7,
-        "total": 151
+        "rank": 5,
+        "total": 199
       }
     ]
   },
@@ -310,91 +307,86 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1958,
-    "students": 33385,
-    "intlPercent": 19,
-    "tuitionFrom": 50555,
-    "acceptanceRate": 12,
+    "founded": 1998,
+    "students": 34278,
+    "intlPercent": 18,
+    "tuitionFrom": 20225,
+    "acceptanceRate": 80,
     "rating": 4.7,
-    "reviews": 2361,
-    "qsRank": 143,
+    "reviews": 2840,
+    "qsRank": 425,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management",
-      "Social Science",
-      "Engineering"
+      "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 86,
-    "applicationDeadline": "2026-02-27",
+    "scholarships": true,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-06-13",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Social Science",
-      "Engineering"
+      "Medicine"
     ],
     "tags": [
       "Japan",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-4.pdf",
-    "website": "www.japanuni4.edu",
+    "website": "www.osakauniversity.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A-",
+      "overall": "B+",
+      "academics": "B+",
       "diversity": "B",
-      "athletics": "C+",
+      "athletics": "B-",
       "value": "B",
-      "campus": "C+",
-      "partyScene": "C+"
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1151-1506",
-      "actRange": "29-34",
-      "applicationFee": 88,
+      "applicationDeadline": "January 1",
+      "satRange": "1381-1479",
+      "actRange": "28-33",
+      "applicationFee": 77,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni4.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.osakauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 29,
-        "total": 144
+        "title": "Best Colleges for Medicine",
+        "rank": 127,
+        "total": 230
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 2,
-        "total": 124
+        "rank": 7,
+        "total": 60
       }
     ]
   },
@@ -411,32 +403,132 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1868,
-    "students": 34270,
-    "intlPercent": 39,
-    "tuitionFrom": 67714,
-    "acceptanceRate": 27,
-    "rating": 3.9,
-    "reviews": 1315,
-    "qsRank": 891,
+    "founded": 1859,
+    "students": 13712,
+    "intlPercent": 9,
+    "tuitionFrom": 22031,
+    "acceptanceRate": 65,
+    "rating": 4.4,
+    "reviews": 1807,
+    "qsRank": 284,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
+    "topFields": [
+      "Management",
+      "Science"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 71,
+    "applicationDeadline": "2026-09-24",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management",
+      "Science"
+    ],
+    "tags": [
+      "Japan",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-japan-5.pdf",
+    "website": "www.tohokuuniversity.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B",
+      "partyScene": "C+"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 11",
+      "satRange": "1300-1443",
+      "actRange": "28-34",
+      "applicationFee": 84,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.tohokuuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 153,
+        "total": 450
+      },
+      {
+        "title": "Best Value Colleges in Japan",
+        "rank": 3,
+        "total": 144
+      }
+    ]
+  },
+  {
+    "id": "u-japan-6",
+    "slug": "nagoya-university",
+    "name": "Nagoya University",
+    "shortName": "Nagoya Uni",
+    "city": "City 6",
+    "country": "Japan",
+    "region": "Global",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1941,
+    "students": 11190,
+    "intlPercent": 18,
+    "tuitionFrom": 18901,
+    "acceptanceRate": 50,
+    "rating": 4.8,
+    "reviews": 1509,
+    "qsRank": 172,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
     "topFields": [
       "Engineering",
       "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-02-16",
+    "employmentRate": 71,
+    "applicationDeadline": "2026-05-10",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
@@ -451,147 +543,48 @@ export const japanUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-japan-5.pdf",
-    "website": "www.japanuni5.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "A+",
-      "diversity": "B-",
-      "athletics": "C",
-      "value": "B",
-      "campus": "C+",
-      "partyScene": "A-"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1265-1428",
-      "actRange": "30-35",
-      "applicationFee": 63,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni5.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Engineering",
-        "rank": 1,
-        "total": 233
-      },
-      {
-        "title": "Best Value Colleges in Japan",
-        "rank": 17,
-        "total": 141
-      }
-    ]
-  },
-  {
-    "id": "u-japan-6",
-    "slug": "nagoya-university",
-    "name": "Nagoya University",
-    "shortName": "Nagoya Uni",
-    "city": "City 6",
-    "country": "Japan",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1907,
-    "students": 9679,
-    "intlPercent": 22,
-    "tuitionFrom": 74390,
-    "acceptanceRate": 60,
-    "rating": 4.4,
-    "reviews": 136,
-    "qsRank": 635,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Arts",
-      "Science"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 80,
-    "applicationDeadline": "2026-09-26",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Science"
-    ],
-    "tags": [
-      "Japan",
-      "Arts"
-    ],
-    "exams": [
-      {
         "name": "IELTS",
         "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-6.pdf",
-    "website": "www.japanuni6.edu",
+    "website": "www.nagoyauniversity.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "B+",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "A",
-      "partyScene": "B"
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "A-",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1136-1542",
-      "actRange": "25-36",
-      "applicationFee": 52,
+      "applicationDeadline": "January 4",
+      "satRange": "1359-1547",
+      "actRange": "30-36",
+      "applicationFee": 84,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni6.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.nagoyauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 18,
-        "total": 425
+        "title": "Best Colleges for Engineering",
+        "rank": 49,
+        "total": 466
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 7,
-        "total": 159
+        "rank": 8,
+        "total": 153
       }
     ]
   },
@@ -603,95 +596,96 @@ export const japanUniversities: University[] = [
     "city": "City 7",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1960,
-    "students": 3056,
-    "intlPercent": 37,
-    "tuitionFrom": 63660,
-    "acceptanceRate": 59,
-    "rating": 5,
-    "reviews": 3011,
-    "qsRank": 305,
+    "founded": 2004,
+    "students": 10308,
+    "intlPercent": 17,
+    "tuitionFrom": 38282,
+    "acceptanceRate": 52,
+    "rating": 4.5,
+    "reviews": 4749,
+    "qsRank": 406,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
+      "Social Science",
       "Medicine",
-      "Engineering",
-      "Social Science"
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-05-12",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-09-10",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Social Science",
       "Medicine",
-      "Engineering",
-      "Social Science"
+      "Engineering"
     ],
     "tags": [
       "Japan",
-      "Medicine"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-7.pdf",
-    "website": "www.japanuni7.edu",
+    "website": "www.kyushuuniversity.edu",
     "grades": {
-      "overall": "A-",
+      "overall": "A",
       "academics": "A",
-      "diversity": "B-",
+      "diversity": "B",
       "athletics": "B+",
-      "value": "A",
-      "campus": "B",
+      "value": "B+",
+      "campus": "B-",
       "partyScene": "C"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": false,
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1370-1444",
-      "actRange": "24-34",
-      "applicationFee": 60,
+      "applicationDeadline": "January 13",
+      "satRange": "1385-1538",
+      "actRange": "29-35",
+      "applicationFee": 40,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni7.edu"
+      "admissionsWebsite": "admissions.kyushuuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 32,
-        "total": 163
+        "title": "Best Colleges for Social Science",
+        "rank": 265,
+        "total": 445
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 5,
-        "total": 128
+        "rank": 13,
+        "total": 178
       }
     ]
   },
@@ -703,19 +697,19 @@ export const japanUniversities: University[] = [
     "city": "City 8",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1946,
-    "students": 22379,
-    "intlPercent": 15,
-    "tuitionFrom": 123816,
-    "acceptanceRate": 73,
-    "rating": 4.3,
-    "reviews": 4432,
-    "qsRank": 435,
+    "founded": 1964,
+    "students": 22553,
+    "intlPercent": 27,
+    "tuitionFrom": 48312,
+    "acceptanceRate": 54,
+    "rating": 4.9,
+    "reviews": 3262,
+    "qsRank": 211,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -724,75 +718,73 @@ export const japanUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
-      "Management",
-      "Medicine"
+      "Medicine",
+      "Social Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 95,
-    "applicationDeadline": "2026-04-14",
+    "employmentRate": 79,
+    "applicationDeadline": "2026-05-10",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Management",
-      "Medicine"
+      "Medicine",
+      "Social Science"
     ],
     "tags": [
       "Japan",
-      "Science"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-8.pdf",
-    "website": "www.japanuni8.edu",
+    "website": "www.hokkaidouniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B",
-      "diversity": "B",
+      "overall": "B+",
+      "academics": "A",
+      "diversity": "B+",
       "athletics": "C+",
-      "value": "B-",
+      "value": "B+",
       "campus": "B",
       "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1225-1415",
-      "actRange": "25-36",
-      "applicationFee": 50,
+      "applicationDeadline": "January 1",
+      "satRange": "1376-1506",
+      "actRange": "28-36",
+      "applicationFee": 76,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni8.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.hokkaidouniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 19,
-        "total": 409
+        "title": "Best Colleges for Medicine",
+        "rank": 188,
+        "total": 125
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 3,
-        "total": 128
+        "rank": 15,
+        "total": 88
       }
     ]
   },
@@ -804,19 +796,19 @@ export const japanUniversities: University[] = [
     "city": "City 9",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1858,
-    "students": 14366,
-    "intlPercent": 29,
-    "tuitionFrom": 104149,
-    "acceptanceRate": 69,
-    "rating": 3.7,
-    "reviews": 2354,
-    "qsRank": 643,
+    "founded": 1951,
+    "students": 27766,
+    "intlPercent": 50,
+    "tuitionFrom": 42223,
+    "acceptanceRate": 41,
+    "rating": 4.3,
+    "reviews": 3358,
+    "qsRank": 155,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -825,26 +817,28 @@ export const japanUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
+      "Science",
       "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-06-17",
+    "employmentRate": 85,
+    "applicationDeadline": "2026-03-17",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Science",
       "Social Science"
     ],
     "tags": [
       "Japan",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
@@ -853,43 +847,43 @@ export const japanUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-japan-9.pdf",
-    "website": "www.japanuni9.edu",
+    "website": "www.keiouniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B-",
-      "campus": "B-",
-      "partyScene": "C"
+      "overall": "A",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Urban",
       "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1369-1478",
-      "actRange": "28-33",
-      "applicationFee": 86,
+      "applicationDeadline": "January 11",
+      "satRange": "1390-1493",
+      "actRange": "30-34",
+      "applicationFee": 43,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni9.edu"
+      "admissionsWebsite": "admissions.keiouniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 37,
-        "total": 200
+        "title": "Best Colleges for Science",
+        "rank": 32,
+        "total": 270
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 5,
-        "total": 112
+        "rank": 13,
+        "total": 155
       }
     ]
   },
@@ -906,15 +900,16 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1957,
-    "students": 31633,
-    "intlPercent": 34,
-    "tuitionFrom": 75835,
-    "acceptanceRate": 65,
-    "rating": 3.9,
-    "reviews": 1829,
-    "qsRank": 892,
+    "founded": 1993,
+    "students": 37194,
+    "intlPercent": 24,
+    "tuitionFrom": 22714,
+    "acceptanceRate": 46,
+    "rating": 4.3,
+    "reviews": 601,
+    "qsRank": 114,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -923,71 +918,71 @@ export const japanUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Engineering",
-      "Social Science"
+      "Social Science",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-03-10",
+    "scholarships": true,
+    "employmentRate": 87,
+    "applicationDeadline": "2026-09-27",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Social Science"
+      "Social Science",
+      "Science"
     ],
     "tags": [
       "Japan",
-      "Engineering"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-10.pdf",
-    "website": "www.japanuni10.edu",
+    "website": "www.wasedauniversity.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C"
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1108-1541",
-      "actRange": "28-36",
-      "applicationFee": 73,
+      "applicationDeadline": "January 3",
+      "satRange": "1306-1431",
+      "actRange": "30-31",
+      "applicationFee": 47,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni10.edu"
+      "admissionsWebsite": "admissions.wasedauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 29,
-        "total": 212
+        "title": "Best Colleges for Social Science",
+        "rank": 100,
+        "total": 424
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 4,
-        "total": 92
+        "rank": 13,
+        "total": 59
       }
     ]
   },
@@ -1004,42 +999,45 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1875,
-    "students": 24446,
-    "intlPercent": 14,
-    "tuitionFrom": 81897,
-    "acceptanceRate": 15,
-    "rating": 4.9,
-    "reviews": 3871,
-    "qsRank": 590,
+    "founded": 1911,
+    "students": 32042,
+    "intlPercent": 7,
+    "tuitionFrom": 53685,
+    "acceptanceRate": 68,
+    "rating": 4.4,
+    "reviews": 3667,
+    "qsRank": 420,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Medicine"
+      "Arts",
+      "Medicine",
+      "Social Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 78,
-    "applicationDeadline": "2026-07-10",
+    "employmentRate": 84,
+    "applicationDeadline": "2026-09-16",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Medicine"
+      "Arts",
+      "Medicine",
+      "Social Science"
     ],
     "tags": [
       "Japan",
-      "Social Science"
+      "Arts"
     ],
     "exams": [
       {
@@ -1048,43 +1046,43 @@ export const japanUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-japan-11.pdf",
-    "website": "www.japanuni11.edu",
+    "website": "www.tsukubauniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "A+",
-      "campus": "B-",
-      "partyScene": "B-"
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "B+",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 4",
-      "satRange": "1162-1533",
-      "actRange": "26-33",
-      "applicationFee": 87,
+      "applicationDeadline": "January 8",
+      "satRange": "1372-1463",
+      "actRange": "29-31",
+      "applicationFee": 47,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni11.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.tsukubauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 28,
-        "total": 438
+        "title": "Best Colleges for Arts",
+        "rank": 208,
+        "total": 299
       },
       {
         "title": "Best Value Colleges in Japan",
         "rank": 7,
-        "total": 125
+        "total": 158
       }
     ]
   },
@@ -1101,88 +1099,87 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1857,
-    "students": 31729,
-    "intlPercent": 48,
-    "tuitionFrom": 102228,
-    "acceptanceRate": 75,
-    "rating": 4.6,
-    "reviews": 1045,
-    "qsRank": 616,
+    "founded": 1847,
+    "students": 10649,
+    "intlPercent": 29,
+    "tuitionFrom": 22629,
+    "acceptanceRate": 62,
+    "rating": 4.5,
+    "reviews": 4456,
+    "qsRank": 233,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Management",
-      "Medicine"
+      "Medicine",
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 85,
-    "applicationDeadline": "2026-07-16",
+    "employmentRate": 84,
+    "applicationDeadline": "2026-07-15",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Medicine"
+      "Medicine",
+      "Management"
     ],
     "tags": [
       "Japan",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-12.pdf",
-    "website": "www.japanuni12.edu",
+    "website": "www.kobeuniversity.edu",
     "grades": {
       "overall": "B+",
       "academics": "A+",
-      "diversity": "A-",
-      "athletics": "B-",
-      "value": "A",
-      "campus": "C+",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "B+",
+      "campus": "B-",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1182-1432",
-      "actRange": "24-31",
-      "applicationFee": 60,
+      "applicationDeadline": "January 7",
+      "satRange": "1358-1442",
+      "actRange": "28-32",
+      "applicationFee": 68,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni12.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.kobeuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 36,
-        "total": 115
+        "title": "Best Colleges for Medicine",
+        "rank": 155,
+        "total": 447
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 2,
-        "total": 142
+        "rank": 11,
+        "total": 150
       }
     ]
   },
@@ -1194,19 +1191,19 @@ export const japanUniversities: University[] = [
     "city": "City 13",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1990,
-    "students": 32114,
-    "intlPercent": 11,
-    "tuitionFrom": 144117,
-    "acceptanceRate": 53,
-    "rating": 4,
-    "reviews": 152,
-    "qsRank": 35,
+    "founded": 1897,
+    "students": 37450,
+    "intlPercent": 44,
+    "tuitionFrom": 49453,
+    "acceptanceRate": 67,
+    "rating": 4.9,
+    "reviews": 3421,
+    "qsRank": 401,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1215,28 +1212,28 @@ export const japanUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Management"
+      "Science",
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-08-23",
+    "employmentRate": 92,
+    "applicationDeadline": "2026-09-22",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Management"
+      "Science",
+      "Arts"
     ],
     "tags": [
       "Japan",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
@@ -1245,14 +1242,14 @@ export const japanUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-japan-13.pdf",
-    "website": "www.japanuni13.edu",
+    "website": "www.hiroshimauniversity.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "B",
-      "diversity": "A",
-      "athletics": "C+",
-      "value": "A",
-      "campus": "A-",
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "B",
+      "campus": "B+",
       "partyScene": "C"
     },
     "aboutInfo": {
@@ -1263,25 +1260,25 @@ export const japanUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1389-1430",
-      "actRange": "26-35",
-      "applicationFee": 68,
+      "applicationDeadline": "January 7",
+      "satRange": "1317-1553",
+      "actRange": "29-31",
+      "applicationFee": 67,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni13.edu"
+      "admissionsWebsite": "admissions.hiroshimauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 50,
-        "total": 300
+        "title": "Best Colleges for Science",
+        "rank": 164,
+        "total": 157
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 7,
-        "total": 199
+        "rank": 11,
+        "total": 95
       }
     ]
   },
@@ -1298,87 +1295,87 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1880,
-    "students": 9311,
-    "intlPercent": 40,
-    "tuitionFrom": 38454,
-    "acceptanceRate": 18,
-    "rating": 4.3,
-    "reviews": 5000,
-    "qsRank": 58,
+    "founded": 1997,
+    "students": 38255,
+    "intlPercent": 43,
+    "tuitionFrom": 19033,
+    "acceptanceRate": 56,
+    "rating": 4,
+    "reviews": 4692,
+    "qsRank": 338,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Medicine"
+      "Arts",
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-06-17",
+    "employmentRate": 96,
+    "applicationDeadline": "2026-09-12",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Medicine"
+      "Arts",
+      "Engineering"
     ],
     "tags": [
       "Japan",
-      "Engineering"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-14.pdf",
-    "website": "www.japanuni14.edu",
+    "website": "www.tokyomedicalanddentaluniversity.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "B",
-      "diversity": "B-",
-      "athletics": "C+",
-      "value": "A+",
-      "campus": "B-",
-      "partyScene": "C+"
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "B+",
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1149-1497",
-      "actRange": "26-31",
+      "applicationDeadline": "January 4",
+      "satRange": "1370-1571",
+      "actRange": "30-31",
       "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni14.edu"
+      "admissionsWebsite": "admissions.tokyomedicalanddentaluniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 49,
-        "total": 499
+        "title": "Best Colleges for Arts",
+        "rank": 203,
+        "total": 468
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 10,
-        "total": 73
+        "rank": 13,
+        "total": 109
       }
     ]
   },
@@ -1390,93 +1387,94 @@ export const japanUniversities: University[] = [
     "city": "City 15",
     "country": "Japan",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1990,
-    "students": 6849,
-    "intlPercent": 19,
-    "tuitionFrom": 35726,
-    "acceptanceRate": 82,
-    "rating": 4.9,
-    "reviews": 3651,
-    "qsRank": 669,
+    "founded": 1895,
+    "students": 1149,
+    "intlPercent": 28,
+    "tuitionFrom": 22651,
+    "acceptanceRate": 48,
+    "rating": 4.1,
+    "reviews": 4876,
+    "qsRank": 77,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Medicine",
-      "Management"
+      "Science",
+      "Management",
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 95,
-    "applicationDeadline": "2026-09-16",
+    "scholarships": true,
+    "employmentRate": 81,
+    "applicationDeadline": "2026-08-14",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Management"
+      "Science",
+      "Management",
+      "Engineering"
     ],
     "tags": [
       "Japan",
-      "Medicine"
+      "Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-15.pdf",
-    "website": "www.japanuni15.edu",
+    "website": "www.chibauniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A+",
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1234-1418",
-      "actRange": "24-36",
-      "applicationFee": 62,
+      "applicationDeadline": "January 5",
+      "satRange": "1301-1536",
+      "actRange": "28-34",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni15.edu"
+      "admissionsWebsite": "admissions.chibauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 44,
-        "total": 259
+        "title": "Best Colleges for Science",
+        "rank": 77,
+        "total": 346
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 9,
-        "total": 129
+        "rank": 12,
+        "total": 74
       }
     ]
   },
@@ -1488,91 +1486,90 @@ export const japanUniversities: University[] = [
     "city": "City 16",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1929,
-    "students": 13682,
-    "intlPercent": 36,
-    "tuitionFrom": 123424,
-    "acceptanceRate": 38,
-    "rating": 4.3,
-    "reviews": 3902,
-    "qsRank": 37,
+    "founded": 1889,
+    "students": 16925,
+    "intlPercent": 48,
+    "tuitionFrom": 44840,
+    "acceptanceRate": 61,
+    "rating": 4.1,
+    "reviews": 4547,
+    "qsRank": 500,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science"
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 84,
-    "applicationDeadline": "2026-04-19",
+    "employmentRate": 80,
+    "applicationDeadline": "2026-05-13",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science"
+      "Engineering"
     ],
     "tags": [
       "Japan",
-      "Science"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-16.pdf",
-    "website": "www.japanuni16.edu",
+    "website": "www.okayamauniversity.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A+",
-      "diversity": "B+",
-      "athletics": "B",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "C+"
+      "overall": "B-",
+      "academics": "A-",
+      "diversity": "B-",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1277-1505",
-      "actRange": "29-35",
-      "applicationFee": 90,
+      "applicationDeadline": "January 15",
+      "satRange": "1378-1581",
+      "actRange": "30-31",
+      "applicationFee": 79,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni16.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.okayamauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 26,
-        "total": 481
+        "title": "Best Colleges for Engineering",
+        "rank": 147,
+        "total": 258
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 2,
-        "total": 185
+        "rank": 3,
+        "total": 85
       }
     ]
   },
@@ -1589,87 +1586,87 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2007,
-    "students": 21061,
+    "founded": 1837,
+    "students": 6394,
     "intlPercent": 20,
-    "tuitionFrom": 20583,
-    "acceptanceRate": 62,
-    "rating": 4.5,
-    "reviews": 917,
-    "qsRank": 301,
+    "tuitionFrom": 38396,
+    "acceptanceRate": 41,
+    "rating": 4.3,
+    "reviews": 2590,
+    "qsRank": 66,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Medicine"
+      "Science",
+      "Management"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 73,
-    "applicationDeadline": "2026-09-20",
+    "scholarships": true,
+    "employmentRate": 70,
+    "applicationDeadline": "2026-08-13",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine"
+      "Science",
+      "Management"
     ],
     "tags": [
       "Japan",
-      "Medicine"
+      "Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-17.pdf",
-    "website": "www.japanuni17.edu",
+    "website": "www.kanazawauniversity.edu",
     "grades": {
       "overall": "A-",
-      "academics": "B",
-      "diversity": "A+",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "A-",
-      "partyScene": "C+"
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B+",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1133-1570",
-      "actRange": "30-32",
-      "applicationFee": 67,
+      "applicationDeadline": "January 2",
+      "satRange": "1322-1519",
+      "actRange": "29-36",
+      "applicationFee": 63,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni17.edu"
+      "admissionsWebsite": "admissions.kanazawauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 36,
-        "total": 145
+        "title": "Best Colleges for Science",
+        "rank": 55,
+        "total": 411
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 6,
-        "total": 181
+        "rank": 16,
+        "total": 177
       }
     ]
   },
@@ -1686,14 +1683,14 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1996,
-    "students": 17140,
-    "intlPercent": 30,
-    "tuitionFrom": 55779,
-    "acceptanceRate": 67,
-    "rating": 4.1,
-    "reviews": 421,
-    "qsRank": 111,
+    "founded": 1836,
+    "students": 18904,
+    "intlPercent": 16,
+    "tuitionFrom": 25481,
+    "acceptanceRate": 42,
+    "rating": 4.2,
+    "reviews": 3169,
+    "qsRank": 179,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1704,26 +1701,26 @@ export const japanUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
+      "Arts",
       "Management"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 78,
-    "applicationDeadline": "2026-07-27",
+    "scholarships": false,
+    "employmentRate": 97,
+    "applicationDeadline": "2026-04-20",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
+      "Arts",
       "Management"
     ],
     "tags": [
       "Japan",
-      "Engineering"
+      "Arts"
     ],
     "exams": [
       {
@@ -1732,43 +1729,43 @@ export const japanUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-japan-18.pdf",
-    "website": "www.japanuni18.edu",
+    "website": "www.nagasakiuniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "A",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1266-1429",
-      "actRange": "30-34",
-      "applicationFee": 84,
+      "applicationDeadline": "January 13",
+      "satRange": "1352-1473",
+      "actRange": "29-34",
+      "applicationFee": 60,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni18.edu"
+      "admissionsWebsite": "admissions.nagasakiuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 40,
-        "total": 382
+        "title": "Best Colleges for Arts",
+        "rank": 159,
+        "total": 156
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 15,
-        "total": 88
+        "rank": 19,
+        "total": 183
       }
     ]
   },
@@ -1785,14 +1782,14 @@ export const japanUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1960,
-    "students": 25801,
-    "intlPercent": 41,
-    "tuitionFrom": 18896,
-    "acceptanceRate": 84,
-    "rating": 4.2,
-    "reviews": 2320,
-    "qsRank": 931,
+    "founded": 1841,
+    "students": 1011,
+    "intlPercent": 32,
+    "tuitionFrom": 25312,
+    "acceptanceRate": 77,
+    "rating": 4.6,
+    "reviews": 3314,
+    "qsRank": 481,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1803,44 +1800,42 @@ export const japanUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Management",
-      "Science"
+      "Engineering",
+      "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 77,
-    "applicationDeadline": "2026-09-26",
+    "employmentRate": 97,
+    "applicationDeadline": "2026-01-17",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Management",
-      "Science"
+      "Engineering",
+      "Medicine"
     ],
     "tags": [
       "Japan",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-19.pdf",
-    "website": "www.japanuni19.edu",
+    "website": "www.kumamotouniversity.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A",
       "academics": "A",
-      "diversity": "B-",
-      "athletics": "B+",
-      "value": "B-",
-      "campus": "A",
+      "diversity": "B",
+      "athletics": "B-",
+      "value": "B",
+      "campus": "B+",
       "partyScene": "C+"
     },
     "aboutInfo": {
@@ -1851,25 +1846,25 @@ export const japanUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1387-1560",
-      "actRange": "25-35",
-      "applicationFee": 40,
+      "applicationDeadline": "January 13",
+      "satRange": "1382-1587",
+      "actRange": "28-34",
+      "applicationFee": 75,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni19.edu"
+      "admissionsWebsite": "admissions.kumamotouniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 47,
-        "total": 326
+        "title": "Best Colleges for Engineering",
+        "rank": 301,
+        "total": 393
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 12,
-        "total": 167
+        "rank": 2,
+        "total": 94
       }
     ]
   },
@@ -1881,93 +1876,92 @@ export const japanUniversities: University[] = [
     "city": "City 20",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1800,
-    "students": 17112,
-    "intlPercent": 11,
-    "tuitionFrom": 104561,
-    "acceptanceRate": 28,
-    "rating": 3.8,
-    "reviews": 4880,
-    "qsRank": 376,
+    "founded": 1890,
+    "students": 33861,
+    "intlPercent": 29,
+    "tuitionFrom": 51611,
+    "acceptanceRate": 33,
+    "rating": 5,
+    "reviews": 556,
+    "qsRank": 162,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
+      "Medicine",
       "Social Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 73,
-    "applicationDeadline": "2026-08-18",
+    "employmentRate": 77,
+    "applicationDeadline": "2026-06-27",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
+      "Medicine",
       "Social Science"
     ],
     "tags": [
       "Japan",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-20.pdf",
-    "website": "www.japanuni20.edu",
+    "website": "www.niigatauniversity.edu",
     "grades": {
-      "overall": "A",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "A",
+      "diversity": "B+",
       "athletics": "B+",
-      "value": "B+",
-      "campus": "B",
-      "partyScene": "C"
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 8",
-      "satRange": "1166-1430",
-      "actRange": "27-36",
-      "applicationFee": 59,
+      "satRange": "1323-1599",
+      "actRange": "29-34",
+      "applicationFee": 90,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni20.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.niigatauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 47,
-        "total": 352
+        "title": "Best Colleges for Medicine",
+        "rank": 141,
+        "total": 154
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 1,
-        "total": 174
+        "rank": 7,
+        "total": 66
       }
     ]
   },
@@ -1979,138 +1973,45 @@ export const japanUniversities: University[] = [
     "city": "City 21",
     "country": "Japan",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1995,
-    "students": 20342,
-    "intlPercent": 34,
-    "tuitionFrom": 9009,
-    "acceptanceRate": 17,
-    "rating": 4,
-    "reviews": 1077,
-    "qsRank": 786,
+    "founded": 1901,
+    "students": 5668,
+    "intlPercent": 24,
+    "tuitionFrom": 19781,
+    "acceptanceRate": 30,
+    "rating": 4.3,
+    "reviews": 263,
+    "qsRank": 83,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Engineering"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": false,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-04-16",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Engineering"
-    ],
-    "tags": [
-      "Japan",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "EmSAT",
-        "minimumScore": "1250"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-japan-21.pdf",
-    "website": "www.japanuni21.edu",
-    "grades": {
-      "overall": "A+",
-      "academics": "A-",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "A",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1202-1527",
-      "actRange": "30-35",
-      "applicationFee": 58,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni21.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 4,
-        "total": 243
-      },
-      {
-        "title": "Best Value Colleges in Japan",
-        "rank": 10,
-        "total": 106
-      }
-    ]
-  },
-  {
-    "id": "u-japan-22",
-    "slug": "ritsumeikan-university",
-    "name": "Ritsumeikan University",
-    "shortName": "Ritsumeikan Uni",
-    "city": "City 22",
-    "country": "Japan",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1872,
-    "students": 23659,
-    "intlPercent": 17,
-    "tuitionFrom": 11133,
-    "acceptanceRate": 38,
-    "rating": 4.5,
-    "reviews": 399,
-    "qsRank": 692,
-    "degreeLevels": [
-      "Bachelor's"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Management"
+      "Management",
+      "Social Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 84,
-    "applicationDeadline": "2026-09-17",
+    "employmentRate": 77,
+    "applicationDeadline": "2026-04-24",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management"
+      "Management",
+      "Social Science"
     ],
     "tags": [
       "Japan",
@@ -2122,44 +2023,143 @@ export const japanUniversities: University[] = [
         "minimumScore": "80"
       }
     ],
-    "cdsLink": "https://example.com/cds-japan-22.pdf",
-    "website": "www.japanuni22.edu",
+    "cdsLink": "https://example.com/cds-japan-21.pdf",
+    "website": "www.yokohamanationaluniversity.edu",
     "grades": {
-      "overall": "A",
+      "overall": "A-",
       "academics": "A+",
-      "diversity": "B-",
+      "diversity": "A",
       "athletics": "B",
       "value": "A-",
-      "campus": "B",
-      "partyScene": "C"
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": false,
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1332-1578",
-      "actRange": "26-31",
-      "applicationFee": 62,
+      "applicationDeadline": "January 15",
+      "satRange": "1369-1513",
+      "actRange": "28-34",
+      "applicationFee": 44,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni22.edu"
+      "admissionsWebsite": "admissions.yokohamanationaluniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 36,
-        "total": 279
+        "rank": 70,
+        "total": 284
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 4,
-        "total": 196
+        "rank": 12,
+        "total": 190
+      }
+    ]
+  },
+  {
+    "id": "u-japan-22",
+    "slug": "ritsumeikan-university",
+    "name": "Ritsumeikan University",
+    "shortName": "Ritsumeikan Uni",
+    "city": "City 22",
+    "country": "Japan",
+    "region": "Global",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1882,
+    "students": 4869,
+    "intlPercent": 7,
+    "tuitionFrom": 22027,
+    "acceptanceRate": 58,
+    "rating": 4.3,
+    "reviews": 1791,
+    "qsRank": 479,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Campus city",
+    "topFields": [
+      "Arts",
+      "Medicine"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 95,
+    "applicationDeadline": "2026-08-22",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Medicine"
+    ],
+    "tags": [
+      "Japan",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-japan-22.pdf",
+    "website": "www.ritsumeikanuniversity.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B-",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 8",
+      "satRange": "1327-1498",
+      "actRange": "29-36",
+      "applicationFee": 78,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.ritsumeikanuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 383,
+        "total": 274
+      },
+      {
+        "title": "Best Value Colleges in Japan",
+        "rank": 8,
+        "total": 57
       }
     ]
   },
@@ -2171,21 +2171,20 @@ export const japanUniversities: University[] = [
     "city": "City 23",
     "country": "Japan",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1814,
-    "students": 14143,
-    "intlPercent": 16,
-    "tuitionFrom": 21394,
-    "acceptanceRate": 64,
-    "rating": 4.4,
-    "reviews": 2567,
-    "qsRank": 121,
+    "founded": 1968,
+    "students": 13110,
+    "intlPercent": 35,
+    "tuitionFrom": 24640,
+    "acceptanceRate": 37,
+    "rating": 4.3,
+    "reviews": 2087,
+    "qsRank": 97,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -2194,20 +2193,22 @@ export const japanUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Medicine"
+      "Medicine",
+      "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-01-13",
+    "scholarships": false,
+    "employmentRate": 94,
+    "applicationDeadline": "2026-05-18",
     "highlights": [
       "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine"
+      "Medicine",
+      "Science"
     ],
     "tags": [
       "Japan",
@@ -2220,43 +2221,43 @@ export const japanUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-japan-23.pdf",
-    "website": "www.japanuni23.edu",
+    "website": "www.doshishauniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A+",
-      "diversity": "B-",
-      "athletics": "B+",
-      "value": "B+",
-      "campus": "C+",
-      "partyScene": "B"
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1172-1554",
-      "actRange": "29-33",
-      "applicationFee": 84,
+      "applicationDeadline": "January 12",
+      "satRange": "1397-1590",
+      "actRange": "30-31",
+      "applicationFee": 79,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.japanuni23.edu"
+      "admissionsWebsite": "admissions.doshishauniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Medicine",
-        "rank": 5,
-        "total": 432
+        "rank": 26,
+        "total": 221
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 16,
-        "total": 76
+        "rank": 19,
+        "total": 116
       }
     ]
   },
@@ -2268,19 +2269,19 @@ export const japanUniversities: University[] = [
     "city": "City 24",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1857,
-    "students": 21435,
-    "intlPercent": 16,
-    "tuitionFrom": 35939,
-    "acceptanceRate": 33,
-    "rating": 3.8,
-    "reviews": 477,
-    "qsRank": 588,
+    "founded": 1800,
+    "students": 10113,
+    "intlPercent": 38,
+    "tuitionFrom": 52327,
+    "acceptanceRate": 30,
+    "rating": 4.7,
+    "reviews": 295,
+    "qsRank": 68,
     "degreeLevels": [
       "Bachelor's"
     ],
@@ -2290,21 +2291,21 @@ export const japanUniversities: University[] = [
     "campusSetting": "Campus city",
     "topFields": [
       "Social Science",
-      "Arts"
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 94,
-    "applicationDeadline": "2026-07-23",
+    "employmentRate": 96,
+    "applicationDeadline": "2026-02-21",
     "highlights": [
       "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Social Science",
-      "Arts"
+      "Science"
     ],
     "tags": [
       "Japan",
@@ -2312,48 +2313,48 @@ export const japanUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-24.pdf",
-    "website": "www.japanuni24.edu",
+    "website": "www.sophiauniversity.edu",
     "grades": {
-      "overall": "A",
+      "overall": "A-",
       "academics": "A",
-      "diversity": "A",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "C+",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "A+",
+      "campus": "B+",
       "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1296-1561",
-      "actRange": "27-32",
-      "applicationFee": 86,
+      "applicationDeadline": "January 5",
+      "satRange": "1317-1453",
+      "actRange": "29-32",
+      "applicationFee": 60,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni24.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.sophiauniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Social Science",
-        "rank": 28,
-        "total": 287
+        "rank": 63,
+        "total": 315
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 15,
-        "total": 105
+        "rank": 8,
+        "total": 175
       }
     ]
   },
@@ -2365,19 +2366,19 @@ export const japanUniversities: University[] = [
     "city": "City 25",
     "country": "Japan",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2006,
-    "students": 9972,
-    "intlPercent": 38,
-    "tuitionFrom": 144112,
-    "acceptanceRate": 22,
-    "rating": 4.9,
-    "reviews": 53,
-    "qsRank": 947,
+    "founded": 1803,
+    "students": 38379,
+    "intlPercent": 5,
+    "tuitionFrom": 48965,
+    "acceptanceRate": 80,
+    "rating": 4.6,
+    "reviews": 1967,
+    "qsRank": 387,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -2386,75 +2387,73 @@ export const japanUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Medicine",
-      "Arts",
-      "Science"
+      "Science",
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 77,
-    "applicationDeadline": "2026-09-11",
+    "scholarships": false,
+    "employmentRate": 86,
+    "applicationDeadline": "2026-03-18",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Arts",
-      "Science"
+      "Science",
+      "Management"
     ],
     "tags": [
       "Japan",
-      "Medicine"
+      "Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-japan-25.pdf",
-    "website": "www.japanuni25.edu",
+    "website": "www.tokyouniversityofscience.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A-",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "B",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A-",
       "campus": "B-",
-      "partyScene": "B"
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 6",
-      "satRange": "1142-1574",
-      "actRange": "30-35",
-      "applicationFee": 48,
+      "satRange": "1340-1475",
+      "actRange": "29-32",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.japanuni25.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.tokyouniversityofscience.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 45,
-        "total": 495
+        "title": "Best Colleges for Science",
+        "rank": 13,
+        "total": 156
       },
       {
         "title": "Best Value Colleges in Japan",
-        "rank": 4,
-        "total": 147
+        "rank": 15,
+        "total": 189
       }
     ]
   }

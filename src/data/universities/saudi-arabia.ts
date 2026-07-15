@@ -14,88 +14,87 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1885,
-    "students": 17925,
-    "intlPercent": 13,
-    "tuitionFrom": 25737,
-    "acceptanceRate": 43,
-    "rating": 4.1,
-    "reviews": 2856,
-    "qsRank": 190,
+    "founded": 1899,
+    "students": 23342,
+    "intlPercent": 21,
+    "tuitionFrom": 1618,
+    "acceptanceRate": 39,
+    "rating": 4.7,
+    "reviews": 481,
+    "qsRank": 149,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Social Science",
+      "Engineering",
       "Management"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-06-13",
+    "employmentRate": 81,
+    "applicationDeadline": "2026-04-25",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
+      "Engineering",
       "Management"
     ],
     "tags": [
       "Saudi Arabia",
-      "Social Science"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-1.pdf",
-    "website": "www.saudiarabiauni1.edu",
+    "website": "www.kingabdulazizuniversitykau.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "B-",
-      "campus": "A-",
-      "partyScene": "C"
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A+",
+      "campus": "B+",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 4",
-      "satRange": "1346-1454",
-      "actRange": "24-32",
-      "applicationFee": 58,
+      "applicationDeadline": "January 14",
+      "satRange": "1318-1590",
+      "actRange": "28-31",
+      "applicationFee": 84,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni1.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.kingabdulazizuniversitykau.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 13,
-        "total": 106
+        "title": "Best Colleges for Engineering",
+        "rank": 9,
+        "total": 475
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 16,
-        "total": 124
+        "rank": 14,
+        "total": 52
       }
     ]
   },
@@ -107,323 +106,21 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 2",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1988,
-    "students": 18065,
-    "intlPercent": 38,
-    "tuitionFrom": 118913,
-    "acceptanceRate": 56,
-    "rating": 3.6,
-    "reviews": 1597,
-    "qsRank": 409,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Social Science",
-      "Arts",
-      "Medicine"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 91,
-    "applicationDeadline": "2026-07-16",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Arts",
-      "Medicine"
-    ],
-    "tags": [
-      "Saudi Arabia",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-2.pdf",
-    "website": "www.saudiarabiauni2.edu",
-    "grades": {
-      "overall": "A",
-      "academics": "A",
-      "diversity": "B-",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "B+",
-      "partyScene": "B-"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1226-1497",
-      "actRange": "28-33",
-      "applicationFee": 74,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni2.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 41,
-        "total": 461
-      },
-      {
-        "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 13,
-        "total": 88
-      }
-    ]
-  },
-  {
-    "id": "u-saudi-arabia-3",
-    "slug": "king-saud-university-ksu",
-    "name": "King Saud University (KSU)",
-    "shortName": "King Uni",
-    "city": "City 3",
-    "country": "Saudi Arabia",
-    "region": "Middle East",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1835,
-    "students": 17521,
-    "intlPercent": 46,
-    "tuitionFrom": 84873,
-    "acceptanceRate": 53,
-    "rating": 3.6,
-    "reviews": 1062,
-    "qsRank": 915,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Social Science",
-      "Arts"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 80,
-    "applicationDeadline": "2026-03-22",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Arts"
-    ],
-    "tags": [
-      "Saudi Arabia",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-3.pdf",
-    "website": "www.saudiarabiauni3.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "A+",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "A+",
-      "campus": "C+",
-      "partyScene": "C+"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1231-1430",
-      "actRange": "25-35",
-      "applicationFee": 72,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni3.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 35,
-        "total": 447
-      },
-      {
-        "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 16,
-        "total": 87
-      }
-    ]
-  },
-  {
-    "id": "u-saudi-arabia-4",
-    "slug": "princess-nourah-bint-abdulrahman-university",
-    "name": "Princess Nourah bint Abdulrahman University",
-    "shortName": "Princess Uni",
-    "city": "City 4",
-    "country": "Saudi Arabia",
-    "region": "Middle East",
     "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1857,
-    "students": 34590,
-    "intlPercent": 18,
-    "tuitionFrom": 30193,
-    "acceptanceRate": 23,
-    "rating": 4,
-    "reviews": 2747,
-    "qsRank": 382,
+    "founded": 1963,
+    "students": 28927,
+    "intlPercent": 31,
+    "tuitionFrom": 67025,
+    "acceptanceRate": 36,
+    "rating": 4.2,
+    "reviews": 4670,
+    "qsRank": 180,
     "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Arts",
-      "Engineering",
-      "Medicine"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 73,
-    "applicationDeadline": "2026-02-28",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Engineering",
-      "Medicine"
-    ],
-    "tags": [
-      "Saudi Arabia",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-4.pdf",
-    "website": "www.saudiarabiauni4.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "B+",
-      "value": "A",
-      "campus": "B+",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1222-1449",
-      "actRange": "27-34",
-      "applicationFee": 80,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni4.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 28,
-        "total": 354
-      },
-      {
-        "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 13,
-        "total": 163
-      }
-    ]
-  },
-  {
-    "id": "u-saudi-arabia-5",
-    "slug": "alfaisal-university",
-    "name": "Alfaisal University",
-    "shortName": "Alfaisal Uni",
-    "city": "City 5",
-    "country": "Saudi Arabia",
-    "region": "Middle East",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1835,
-    "students": 12198,
-    "intlPercent": 46,
-    "tuitionFrom": 128091,
-    "acceptanceRate": 21,
-    "rating": 3.8,
-    "reviews": 2659,
-    "qsRank": 814,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
@@ -438,8 +135,8 @@ export const saudiarabiaUniversities: University[] = [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-02-24",
+    "employmentRate": 87,
+    "applicationDeadline": "2026-05-23",
     "highlights": [
       "Top ranked in Medicine",
       "High employment rate for graduates"
@@ -459,16 +156,16 @@ export const saudiarabiaUniversities: University[] = [
         "minimumScore": "80"
       }
     ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-5.pdf",
-    "website": "www.saudiarabiauni5.edu",
+    "cdsLink": "https://example.com/cds-saudi-arabia-2.pdf",
+    "website": "www.kingfahduniversityofpetroleummineralskfupm.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
-      "diversity": "A-",
-      "athletics": "C+",
-      "value": "B-",
-      "campus": "C+",
-      "partyScene": "B-"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "A-",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -479,33 +176,33 @@ export const saudiarabiaUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 3",
-      "satRange": "1196-1414",
-      "actRange": "27-34",
-      "applicationFee": 88,
+      "satRange": "1309-1450",
+      "actRange": "29-35",
+      "applicationFee": 84,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni5.edu"
+      "admissionsWebsite": "admissions.kingfahduniversityofpetroleummineralskfupm.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Medicine",
-        "rank": 7,
-        "total": 118
+        "rank": 24,
+        "total": 125
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 10,
-        "total": 106
+        "rank": 14,
+        "total": 103
       }
     ]
   },
   {
-    "id": "u-saudi-arabia-6",
-    "slug": "imam-abdulrahman-bin-faisal-university",
-    "name": "Imam Abdulrahman Bin Faisal University",
-    "shortName": "Imam Uni",
-    "city": "City 6",
+    "id": "u-saudi-arabia-3",
+    "slug": "king-saud-university-ksu",
+    "name": "King Saud University (KSU)",
+    "shortName": "King Uni",
+    "city": "City 3",
     "country": "Saudi Arabia",
     "region": "Middle East",
     "type": "Private",
@@ -513,38 +210,38 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1963,
-    "students": 30302,
-    "intlPercent": 47,
-    "tuitionFrom": 96493,
-    "acceptanceRate": 34,
-    "rating": 4.7,
-    "reviews": 2289,
-    "qsRank": 109,
+    "founded": 1985,
+    "students": 35277,
+    "intlPercent": 49,
+    "tuitionFrom": 62863,
+    "acceptanceRate": 73,
+    "rating": 4.2,
+    "reviews": 1544,
+    "qsRank": 200,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
       "Science",
-      "Management"
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-05-14",
+    "scholarships": false,
+    "employmentRate": 93,
+    "applicationDeadline": "2026-04-23",
     "highlights": [
       "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Science",
-      "Management"
+      "Engineering"
     ],
     "tags": [
       "Saudi Arabia",
@@ -556,53 +253,53 @@ export const saudiarabiaUniversities: University[] = [
         "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-6.pdf",
-    "website": "www.saudiarabiauni6.edu",
+    "cdsLink": "https://example.com/cds-saudi-arabia-3.pdf",
+    "website": "www.kingsauduniversityksu.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "B+",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "B+",
-      "campus": "C+",
-      "partyScene": "C"
+      "overall": "B",
+      "academics": "A+",
+      "diversity": "B",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1371-1562",
-      "actRange": "28-35",
-      "applicationFee": 87,
+      "applicationDeadline": "January 14",
+      "satRange": "1306-1447",
+      "actRange": "28-32",
+      "applicationFee": 56,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni6.edu"
+      "admissionsWebsite": "admissions.kingsauduniversityksu.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Science",
-        "rank": 8,
-        "total": 202
+        "rank": 121,
+        "total": 302
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 5,
-        "total": 184
+        "rank": 13,
+        "total": 113
       }
     ]
   },
   {
-    "id": "u-saudi-arabia-7",
-    "slug": "king-abdullah-university-of-science-and-technology-kaust",
-    "name": "King Abdullah University of Science and Technology (KAUST)",
-    "shortName": "King Uni",
-    "city": "City 7",
+    "id": "u-saudi-arabia-4",
+    "slug": "princess-nourah-bint-abdulrahman-university",
+    "name": "Princess Nourah bint Abdulrahman University",
+    "shortName": "Princess Uni",
+    "city": "City 4",
     "country": "Saudi Arabia",
     "region": "Middle East",
     "type": "Public",
@@ -610,33 +307,32 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1845,
-    "students": 6896,
-    "intlPercent": 48,
-    "tuitionFrom": 35172,
-    "acceptanceRate": 68,
-    "rating": 4.5,
-    "reviews": 1915,
-    "qsRank": 249,
+    "founded": 1937,
+    "students": 23495,
+    "intlPercent": 44,
+    "tuitionFrom": 11406,
+    "acceptanceRate": 75,
+    "rating": 4.7,
+    "reviews": 1897,
+    "qsRank": 208,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
       "Social Science",
       "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-08-26",
+    "scholarships": true,
+    "employmentRate": 93,
+    "applicationDeadline": "2026-04-23",
     "highlights": [
       "Top ranked in Social Science",
       "High employment rate for graduates"
@@ -651,48 +347,343 @@ export const saudiarabiaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-7.pdf",
-    "website": "www.saudiarabiauni7.edu",
+    "cdsLink": "https://example.com/cds-saudi-arabia-4.pdf",
+    "website": "www.princessnourahbintabdulrahmanuniversity.edu",
     "grades": {
-      "overall": "A",
-      "academics": "B+",
-      "diversity": "B-",
-      "athletics": "C",
-      "value": "B+",
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B",
+      "athletics": "B+",
+      "value": "A",
       "campus": "B",
-      "partyScene": "B"
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 2",
-      "satRange": "1371-1583",
+      "satRange": "1359-1446",
       "actRange": "28-34",
-      "applicationFee": 78,
+      "applicationFee": 79,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni7.edu"
+      "admissionsWebsite": "admissions.princessnourahbintabdulrahmanuniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Social Science",
-        "rank": 23,
-        "total": 242
+        "rank": 135,
+        "total": 389
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 13,
-        "total": 80
+        "rank": 2,
+        "total": 184
+      }
+    ]
+  },
+  {
+    "id": "u-saudi-arabia-5",
+    "slug": "alfaisal-university",
+    "name": "Alfaisal University",
+    "shortName": "Alfaisal Uni",
+    "city": "City 5",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1817,
+    "students": 22837,
+    "intlPercent": 42,
+    "tuitionFrom": 71734,
+    "acceptanceRate": 79,
+    "rating": 4.2,
+    "reviews": 3005,
+    "qsRank": 412,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Arts"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-07-25",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts"
+    ],
+    "tags": [
+      "Saudi Arabia",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-saudi-arabia-5.pdf",
+    "website": "www.alfaisaluniversity.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "A-",
+      "athletics": "B-",
+      "value": "B",
+      "campus": "B-",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 3",
+      "satRange": "1392-1462",
+      "actRange": "28-34",
+      "applicationFee": 49,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.alfaisaluniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 221,
+        "total": 375
+      },
+      {
+        "title": "Best Value Colleges in Saudi Arabia",
+        "rank": 14,
+        "total": 152
+      }
+    ]
+  },
+  {
+    "id": "u-saudi-arabia-6",
+    "slug": "imam-abdulrahman-bin-faisal-university",
+    "name": "Imam Abdulrahman Bin Faisal University",
+    "shortName": "Imam Uni",
+    "city": "City 6",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1870,
+    "students": 22646,
+    "intlPercent": 45,
+    "tuitionFrom": 1674,
+    "acceptanceRate": 43,
+    "rating": 5,
+    "reviews": 1900,
+    "qsRank": 65,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Medicine",
+      "Arts",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 82,
+    "applicationDeadline": "2026-04-23",
+    "highlights": [
+      "Top ranked in Medicine",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Medicine",
+      "Arts",
+      "Engineering"
+    ],
+    "tags": [
+      "Saudi Arabia",
+      "Medicine"
+    ],
+    "exams": [
+      {
+        "name": "IELTS",
+        "minimumScore": "6.5"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-saudi-arabia-6.pdf",
+    "website": "www.imamabdulrahmanbinfaisaluniversity.edu",
+    "grades": {
+      "overall": "A+",
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "A",
+      "partyScene": "B+"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 2",
+      "satRange": "1380-1535",
+      "actRange": "28-36",
+      "applicationFee": 69,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.imamabdulrahmanbinfaisaluniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Medicine",
+        "rank": 33,
+        "total": 308
+      },
+      {
+        "title": "Best Value Colleges in Saudi Arabia",
+        "rank": 1,
+        "total": 145
+      }
+    ]
+  },
+  {
+    "id": "u-saudi-arabia-7",
+    "slug": "king-abdullah-university-of-science-and-technology-kaust",
+    "name": "King Abdullah University of Science and Technology (KAUST)",
+    "shortName": "King Uni",
+    "city": "City 7",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1857,
+    "students": 33268,
+    "intlPercent": 15,
+    "tuitionFrom": 57817,
+    "acceptanceRate": 83,
+    "rating": 4.1,
+    "reviews": 1310,
+    "qsRank": 245,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Management",
+      "Arts"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 80,
+    "applicationDeadline": "2026-09-25",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management",
+      "Arts"
+    ],
+    "tags": [
+      "Saudi Arabia",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "IELTS",
+        "minimumScore": "6.5"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-saudi-arabia-7.pdf",
+    "website": "www.kingabdullahuniversityofscienceandtechnologykaust.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A-",
+      "diversity": "B",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "B-",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 9",
+      "satRange": "1349-1475",
+      "actRange": "28-36",
+      "applicationFee": 47,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.kingabdullahuniversityofscienceandtechnologykaust.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 220,
+        "total": 306
+      },
+      {
+        "title": "Best Value Colleges in Saudi Arabia",
+        "rank": 8,
+        "total": 122
       }
     ]
   },
@@ -704,93 +695,94 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 8",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1851,
-    "students": 25463,
-    "intlPercent": 21,
-    "tuitionFrom": 146250,
-    "acceptanceRate": 20,
+    "founded": 1835,
+    "students": 25091,
+    "intlPercent": 45,
+    "tuitionFrom": 8459,
+    "acceptanceRate": 43,
     "rating": 4.3,
-    "reviews": 1469,
-    "qsRank": 806,
+    "reviews": 2091,
+    "qsRank": 169,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Engineering"
+      "Science",
+      "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-02-19",
+    "employmentRate": 85,
+    "applicationDeadline": "2026-04-19",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Engineering"
+      "Science",
+      "Medicine"
     ],
     "tags": [
       "Saudi Arabia",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-8.pdf",
-    "website": "www.saudiarabiauni8.edu",
+    "website": "www.ummalqurauniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "C+",
+      "overall": "A+",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B+",
       "value": "A+",
       "campus": "B+",
       "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1242-1596",
-      "actRange": "27-36",
-      "applicationFee": 57,
+      "applicationDeadline": "January 12",
+      "satRange": "1384-1484",
+      "actRange": "28-34",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni8.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.ummalqurauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 30,
-        "total": 464
+        "title": "Best Colleges for Science",
+        "rank": 97,
+        "total": 103
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 6,
-        "total": 137
+        "rank": 4,
+        "total": 156
       }
     ]
   },
@@ -802,19 +794,120 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 9",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1899,
-    "students": 5518,
-    "intlPercent": 37,
-    "tuitionFrom": 31214,
-    "acceptanceRate": 63,
-    "rating": 4.3,
-    "reviews": 390,
-    "qsRank": 149,
+    "founded": 1879,
+    "students": 31673,
+    "intlPercent": 49,
+    "tuitionFrom": 67921,
+    "acceptanceRate": 64,
+    "rating": 4.7,
+    "reviews": 225,
+    "qsRank": 327,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Arts",
+      "Management",
+      "Social Science"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": false,
+    "employmentRate": 83,
+    "applicationDeadline": "2026-05-26",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Management",
+      "Social Science"
+    ],
+    "tags": [
+      "Saudi Arabia",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-saudi-arabia-9.pdf",
+    "website": "www.qassimuniversity.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "B-",
+      "partyScene": "C+"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 1",
+      "satRange": "1369-1567",
+      "actRange": "29-35",
+      "applicationFee": 50,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.qassimuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 22,
+        "total": 399
+      },
+      {
+        "title": "Best Value Colleges in Saudi Arabia",
+        "rank": 11,
+        "total": 59
+      }
+    ]
+  },
+  {
+    "id": "u-saudi-arabia-10",
+    "slug": "king-khalid-university",
+    "name": "King Khalid University",
+    "shortName": "King Uni",
+    "city": "City 10",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1879,
+    "students": 4880,
+    "intlPercent": 26,
+    "tuitionFrom": 72596,
+    "acceptanceRate": 72,
+    "rating": 4,
+    "reviews": 4824,
+    "qsRank": 241,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -827,11 +920,11 @@ export const saudiarabiaUniversities: University[] = [
       "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-01-24",
+    "employmentRate": 93,
+    "applicationDeadline": "2026-06-15",
     "highlights": [
       "Top ranked in Science",
       "High employment rate for graduates"
@@ -845,20 +938,20 @@ export const saudiarabiaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-9.pdf",
-    "website": "www.saudiarabiauni9.edu",
+    "cdsLink": "https://example.com/cds-saudi-arabia-10.pdf",
+    "website": "www.kingkhaliduniversity.edu",
     "grades": {
-      "overall": "A+",
+      "overall": "B",
       "academics": "B+",
-      "diversity": "B",
+      "diversity": "A-",
       "athletics": "B-",
-      "value": "A+",
-      "campus": "B-",
-      "partyScene": "C"
+      "value": "B",
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -868,123 +961,25 @@ export const saudiarabiaUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1355-1467",
-      "actRange": "28-31",
-      "applicationFee": 58,
+      "applicationDeadline": "January 6",
+      "satRange": "1379-1583",
+      "actRange": "29-34",
+      "applicationFee": 52,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni9.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.kingkhaliduniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Science",
-        "rank": 25,
-        "total": 103
+        "rank": 146,
+        "total": 280
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 17,
-        "total": 69
-      }
-    ]
-  },
-  {
-    "id": "u-saudi-arabia-10",
-    "slug": "king-khalid-university",
-    "name": "King Khalid University",
-    "shortName": "King Uni",
-    "city": "City 10",
-    "country": "Saudi Arabia",
-    "region": "Middle East",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1801,
-    "students": 18622,
-    "intlPercent": 20,
-    "tuitionFrom": 121377,
-    "acceptanceRate": 13,
-    "rating": 4,
-    "reviews": 600,
-    "qsRank": 158,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Social Science",
-      "Medicine"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-03-19",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Medicine"
-    ],
-    "tags": [
-      "Saudi Arabia",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-saudi-arabia-10.pdf",
-    "website": "www.saudiarabiauni10.edu",
-    "grades": {
-      "overall": "A+",
-      "academics": "A-",
-      "diversity": "B+",
-      "athletics": "C",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C+"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1298-1506",
-      "actRange": "25-33",
-      "applicationFee": 53,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni10.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 1,
-        "total": 372
-      },
-      {
-        "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 6,
-        "total": 189
+        "rank": 15,
+        "total": 142
       }
     ]
   },
@@ -1001,14 +996,14 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1977,
-    "students": 23904,
-    "intlPercent": 14,
-    "tuitionFrom": 17922,
-    "acceptanceRate": 18,
-    "rating": 4.7,
-    "reviews": 3392,
-    "qsRank": 470,
+    "founded": 1918,
+    "students": 29769,
+    "intlPercent": 38,
+    "tuitionFrom": 10243,
+    "acceptanceRate": 34,
+    "rating": 4.5,
+    "reviews": 1364,
+    "qsRank": 187,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1016,24 +1011,22 @@ export const saudiarabiaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Management"
+      "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 91,
-    "applicationDeadline": "2026-04-28",
+    "scholarships": true,
+    "employmentRate": 92,
+    "applicationDeadline": "2026-09-20",
     "highlights": [
       "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Management"
+      "Arts"
     ],
     "tags": [
       "Saudi Arabia",
@@ -1041,48 +1034,48 @@ export const saudiarabiaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-11.pdf",
-    "website": "www.saudiarabiauni11.edu",
+    "website": "www.princemohammadbinfahduniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A",
-      "diversity": "B",
-      "athletics": "B",
-      "value": "B",
-      "campus": "A-",
-      "partyScene": "C"
+      "diversity": "A-",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1227-1592",
-      "actRange": "29-36",
-      "applicationFee": 68,
+      "applicationDeadline": "January 6",
+      "satRange": "1317-1514",
+      "actRange": "29-32",
+      "applicationFee": 44,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni11.edu"
+      "admissionsWebsite": "admissions.princemohammadbinfahduniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Arts",
-        "rank": 42,
-        "total": 193
+        "rank": 10,
+        "total": 200
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 1,
-        "total": 131
+        "rank": 18,
+        "total": 57
       }
     ]
   },
@@ -1094,92 +1087,93 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 12",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1894,
-    "students": 8620,
-    "intlPercent": 8,
-    "tuitionFrom": 5261,
-    "acceptanceRate": 17,
-    "rating": 4.7,
-    "reviews": 172,
-    "qsRank": 481,
+    "founded": 1873,
+    "students": 4937,
+    "intlPercent": 7,
+    "tuitionFrom": 69726,
+    "acceptanceRate": 65,
+    "rating": 4.5,
+    "reviews": 4809,
+    "qsRank": 289,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Medicine"
+      "Management",
+      "Engineering"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-09-12",
+    "employmentRate": 74,
+    "applicationDeadline": "2026-01-16",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Medicine"
+      "Management",
+      "Engineering"
     ],
     "tags": [
       "Saudi Arabia",
-      "Social Science"
+      "Management"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-12.pdf",
-    "website": "www.saudiarabiauni12.edu",
+    "website": "www.islamicuniversityofmadinah.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A-",
-      "diversity": "A+",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "A-",
-      "partyScene": "C+"
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "B",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1296-1577",
-      "actRange": "29-33",
-      "applicationFee": 65,
+      "applicationDeadline": "January 10",
+      "satRange": "1332-1507",
+      "actRange": "28-33",
+      "applicationFee": 60,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni12.edu"
+      "admissionsWebsite": "admissions.islamicuniversityofmadinah.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 24,
-        "total": 322
+        "title": "Best Colleges for Management",
+        "rank": 33,
+        "total": 380
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 1,
-        "total": 153
+        "rank": 15,
+        "total": 196
       }
     ]
   },
@@ -1191,95 +1185,96 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 13",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1864,
-    "students": 31067,
-    "intlPercent": 35,
-    "tuitionFrom": 20348,
-    "acceptanceRate": 74,
-    "rating": 4.8,
-    "reviews": 675,
-    "qsRank": 90,
+    "founded": 1946,
+    "students": 28180,
+    "intlPercent": 15,
+    "tuitionFrom": 55670,
+    "acceptanceRate": 62,
+    "rating": 4.3,
+    "reviews": 1250,
+    "qsRank": 432,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management",
-      "Arts",
-      "Medicine"
+      "Engineering",
+      "Medicine",
+      "Arts"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 77,
-    "applicationDeadline": "2026-02-25",
+    "employmentRate": 92,
+    "applicationDeadline": "2026-05-24",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Arts",
-      "Medicine"
+      "Engineering",
+      "Medicine",
+      "Arts"
     ],
     "tags": [
       "Saudi Arabia",
-      "Management"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-13.pdf",
-    "website": "www.saudiarabiauni13.edu",
+    "website": "www.taibahuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
+      "overall": "A",
+      "academics": "A",
       "diversity": "B",
-      "athletics": "C",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C"
+      "athletics": "B-",
+      "value": "B",
+      "campus": "B+",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1357-1450",
-      "actRange": "25-33",
-      "applicationFee": 71,
+      "applicationDeadline": "January 5",
+      "satRange": "1386-1472",
+      "actRange": "29-31",
+      "applicationFee": 59,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni13.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.taibahuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 5,
-        "total": 492
+        "title": "Best Colleges for Engineering",
+        "rank": 217,
+        "total": 224
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 9,
-        "total": 60
+        "rank": 8,
+        "total": 75
       }
     ]
   },
@@ -1291,90 +1286,94 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 14",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1937,
-    "students": 14232,
-    "intlPercent": 17,
-    "tuitionFrom": 99533,
-    "acceptanceRate": 41,
-    "rating": 3.9,
-    "reviews": 2385,
-    "qsRank": 752,
+    "founded": 1899,
+    "students": 26810,
+    "intlPercent": 38,
+    "tuitionFrom": 64996,
+    "acceptanceRate": 46,
+    "rating": 4,
+    "reviews": 1060,
+    "qsRank": 163,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management"
+      "Medicine",
+      "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-04-15",
+    "scholarships": false,
+    "employmentRate": 72,
+    "applicationDeadline": "2026-04-11",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management"
+      "Medicine",
+      "Science"
     ],
     "tags": [
       "Saudi Arabia",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-14.pdf",
-    "website": "www.saudiarabiauni14.edu",
+    "website": "www.jazanuniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A-",
-      "diversity": "A-",
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
       "athletics": "B+",
-      "value": "B",
-      "campus": "A-",
-      "partyScene": "C+"
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1164-1431",
-      "actRange": "27-32",
-      "applicationFee": 52,
+      "applicationDeadline": "January 10",
+      "satRange": "1357-1420",
+      "actRange": "30-34",
+      "applicationFee": 64,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni14.edu"
+      "admissionsWebsite": "admissions.jazanuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 10,
-        "total": 115
+        "title": "Best Colleges for Medicine",
+        "rank": 23,
+        "total": 256
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 13,
-        "total": 77
+        "rank": 9,
+        "total": 62
       }
     ]
   },
@@ -1386,19 +1385,19 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 15",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1884,
-    "students": 29312,
-    "intlPercent": 39,
-    "tuitionFrom": 146098,
-    "acceptanceRate": 24,
-    "rating": 3.9,
-    "reviews": 1676,
-    "qsRank": 935,
+    "founded": 1894,
+    "students": 33258,
+    "intlPercent": 35,
+    "tuitionFrom": 85350,
+    "acceptanceRate": 64,
+    "rating": 4.5,
+    "reviews": 155,
+    "qsRank": 227,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1406,28 +1405,28 @@ export const saudiarabiaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Arts"
+      "Medicine",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-03-24",
+    "employmentRate": 86,
+    "applicationDeadline": "2026-09-15",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Arts"
+      "Medicine",
+      "Science"
     ],
     "tags": [
       "Saudi Arabia",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
@@ -1436,15 +1435,15 @@ export const saudiarabiaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-15.pdf",
-    "website": "www.saudiarabiauni15.edu",
+    "website": "www.najranuniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A+",
-      "diversity": "A",
-      "athletics": "C",
-      "value": "A",
-      "campus": "C+",
-      "partyScene": "C"
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "B+",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
@@ -1454,25 +1453,25 @@ export const saudiarabiaUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1185-1592",
-      "actRange": "24-36",
-      "applicationFee": 48,
+      "applicationDeadline": "January 2",
+      "satRange": "1322-1508",
+      "actRange": "30-35",
+      "applicationFee": 58,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni15.edu"
+      "admissionsWebsite": "admissions.najranuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 50,
-        "total": 215
+        "title": "Best Colleges for Medicine",
+        "rank": 76,
+        "total": 374
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 5,
-        "total": 63
+        "rank": 1,
+        "total": 67
       }
     ]
   },
@@ -1484,95 +1483,94 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 16",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1832,
-    "students": 39052,
-    "intlPercent": 23,
-    "tuitionFrom": 73719,
-    "acceptanceRate": 21,
-    "rating": 3.9,
-    "reviews": 4093,
-    "qsRank": 582,
+    "founded": 1831,
+    "students": 30389,
+    "intlPercent": 28,
+    "tuitionFrom": 13017,
+    "acceptanceRate": 70,
+    "rating": 4,
+    "reviews": 2984,
+    "qsRank": 331,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Management",
-      "Arts",
-      "Medicine"
+      "Social Science",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 99,
-    "applicationDeadline": "2026-07-17",
+    "scholarships": false,
+    "employmentRate": 83,
+    "applicationDeadline": "2026-06-23",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Arts",
-      "Medicine"
+      "Social Science",
+      "Science"
     ],
     "tags": [
       "Saudi Arabia",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-16.pdf",
-    "website": "www.saudiarabiauni16.edu",
+    "website": "www.aljoufuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "A+",
-      "campus": "C+",
-      "partyScene": "C+"
+      "overall": "A-",
+      "academics": "A-",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1200-1417",
-      "actRange": "27-32",
-      "applicationFee": 87,
+      "applicationDeadline": "January 2",
+      "satRange": "1384-1593",
+      "actRange": "28-36",
+      "applicationFee": 49,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni16.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.aljoufuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 47,
-        "total": 233
+        "title": "Best Colleges for Social Science",
+        "rank": 332,
+        "total": 239
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 1,
-        "total": 196
+        "rank": 6,
+        "total": 191
       }
     ]
   },
@@ -1589,87 +1587,89 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1952,
-    "students": 20580,
-    "intlPercent": 15,
-    "tuitionFrom": 26751,
-    "acceptanceRate": 29,
-    "rating": 3.6,
-    "reviews": 2050,
-    "qsRank": 800,
+    "founded": 1942,
+    "students": 27262,
+    "intlPercent": 16,
+    "tuitionFrom": 86109,
+    "acceptanceRate": 84,
+    "rating": 4.3,
+    "reviews": 4220,
+    "qsRank": 272,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
+      "Medicine",
+      "Arts",
       "Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 94,
-    "applicationDeadline": "2026-03-10",
+    "employmentRate": 88,
+    "applicationDeadline": "2026-05-13",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
+      "Medicine",
+      "Arts",
       "Science"
     ],
     "tags": [
       "Saudi Arabia",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-17.pdf",
-    "website": "www.saudiarabiauni17.edu",
+    "website": "www.universityoftabuk.edu",
     "grades": {
-      "overall": "A-",
+      "overall": "B",
       "academics": "A",
-      "diversity": "C+",
-      "athletics": "B+",
-      "value": "B-",
-      "campus": "A",
-      "partyScene": "C"
+      "diversity": "B-",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1217-1499",
-      "actRange": "28-35",
-      "applicationFee": 47,
+      "applicationDeadline": "January 14",
+      "satRange": "1377-1469",
+      "actRange": "30-32",
+      "applicationFee": 63,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.saudiarabiauni17.edu"
+      "admissionsWebsite": "admissions.universityoftabuk.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 33,
-        "total": 143
+        "title": "Best Colleges for Medicine",
+        "rank": 85,
+        "total": 369
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 5,
-        "total": 74
+        "rank": 15,
+        "total": 180
       }
     ]
   },
@@ -1681,19 +1681,19 @@ export const saudiarabiaUniversities: University[] = [
     "city": "City 18",
     "country": "Saudi Arabia",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1923,
-    "students": 31977,
-    "intlPercent": 22,
-    "tuitionFrom": 148886,
-    "acceptanceRate": 80,
-    "rating": 4.3,
-    "reviews": 971,
-    "qsRank": 550,
+    "founded": 1879,
+    "students": 15580,
+    "intlPercent": 26,
+    "tuitionFrom": 75507,
+    "acceptanceRate": 72,
+    "rating": 4.6,
+    "reviews": 4606,
+    "qsRank": 386,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1701,73 +1701,73 @@ export const saudiarabiaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Management",
-      "Arts"
+      "Medicine",
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-08-12",
+    "employmentRate": 93,
+    "applicationDeadline": "2026-08-26",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Arts"
+      "Medicine",
+      "Engineering"
     ],
     "tags": [
       "Saudi Arabia",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-18.pdf",
-    "website": "www.saudiarabiauni18.edu",
+    "website": "www.taifuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "A",
-      "athletics": "C+",
-      "value": "A+",
-      "campus": "B-",
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1323-1593",
-      "actRange": "26-35",
-      "applicationFee": 83,
+      "applicationDeadline": "January 15",
+      "satRange": "1312-1431",
+      "actRange": "30-35",
+      "applicationFee": 46,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni18.edu"
+      "admissionsWebsite": "admissions.taifuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 31,
-        "total": 306
+        "title": "Best Colleges for Medicine",
+        "rank": 222,
+        "total": 304
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 2,
-        "total": 90
+        "rank": 19,
+        "total": 172
       }
     ]
   },
@@ -1784,45 +1784,42 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1974,
-    "students": 28245,
-    "intlPercent": 37,
-    "tuitionFrom": 41344,
-    "acceptanceRate": 20,
-    "rating": 4.5,
-    "reviews": 4105,
-    "qsRank": 508,
+    "founded": 1901,
+    "students": 14551,
+    "intlPercent": 10,
+    "tuitionFrom": 7505,
+    "acceptanceRate": 84,
+    "rating": 5,
+    "reviews": 3059,
+    "qsRank": 332,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Engineering",
       "Arts",
-      "Social Science"
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-04-20",
+    "employmentRate": 74,
+    "applicationDeadline": "2026-07-11",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
       "Arts",
-      "Social Science"
+      "Medicine"
     ],
     "tags": [
       "Saudi Arabia",
-      "Engineering"
+      "Arts"
     ],
     "exams": [
       {
@@ -1831,43 +1828,43 @@ export const saudiarabiaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-19.pdf",
-    "website": "www.saudiarabiauni19.edu",
+    "website": "www.northernborderuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "A-",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "C+",
-      "partyScene": "C"
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "C+",
+      "value": "B",
+      "campus": "B",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1131-1544",
-      "actRange": "24-36",
-      "applicationFee": 71,
+      "applicationDeadline": "January 1",
+      "satRange": "1399-1566",
+      "actRange": "30-36",
+      "applicationFee": 68,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni19.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.northernborderuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 19,
-        "total": 440
+        "title": "Best Colleges for Arts",
+        "rank": 280,
+        "total": 361
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 9,
-        "total": 109
+        "rank": 7,
+        "total": 73
       }
     ]
   },
@@ -1884,87 +1881,91 @@ export const saudiarabiaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1831,
-    "students": 39782,
-    "intlPercent": 34,
-    "tuitionFrom": 70291,
-    "acceptanceRate": 52,
-    "rating": 3.8,
-    "reviews": 1313,
-    "qsRank": 203,
+    "founded": 1807,
+    "students": 3512,
+    "intlPercent": 46,
+    "tuitionFrom": 13006,
+    "acceptanceRate": 84,
+    "rating": 4.5,
+    "reviews": 247,
+    "qsRank": 346,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
+      "Engineering",
+      "Social Science",
       "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-08-27",
+    "employmentRate": 77,
+    "applicationDeadline": "2026-05-21",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
+      "Engineering",
+      "Social Science",
       "Science"
     ],
     "tags": [
       "Saudi Arabia",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-saudi-arabia-20.pdf",
-    "website": "www.saudiarabiauni20.edu",
+    "website": "www.albahauniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "B+",
-      "partyScene": "C"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "B+",
+      "value": "B+",
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1306-1597",
-      "actRange": "28-33",
-      "applicationFee": 69,
+      "applicationDeadline": "January 2",
+      "satRange": "1366-1414",
+      "actRange": "30-36",
+      "applicationFee": 75,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.saudiarabiauni20.edu"
+      "admissionsWebsite": "admissions.albahauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 44,
-        "total": 500
+        "title": "Best Colleges for Engineering",
+        "rank": 63,
+        "total": 486
       },
       {
         "title": "Best Value Colleges in Saudi Arabia",
-        "rank": 11,
-        "total": 160
+        "rank": 7,
+        "total": 183
       }
     ]
   }

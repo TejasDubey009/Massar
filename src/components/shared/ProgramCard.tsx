@@ -9,6 +9,14 @@ export const levelLabel: Record<Level, string> = {
   middle: "Middle School",
   high: "High School",
   undergrad: "Undergraduate",
+  postgrad: "Postgraduate",
+};
+
+export const levelColors: Record<Level, string> = {
+  middle: "bg-blue-100 text-blue-700",
+  high: "bg-orange-100 text-orange-700",
+  undergrad: "bg-emerald-100 text-emerald-700",
+  postgrad: "bg-purple-100 text-purple-700",
 };
 
 export function LevelChips({ levels }: { levels: Level[] }) {

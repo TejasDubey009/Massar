@@ -9,93 +9,94 @@ export const canadaUniversities: University[] = [
     "city": "City 1",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1820,
-    "students": 6250,
-    "intlPercent": 24,
-    "tuitionFrom": 32623,
-    "acceptanceRate": 25,
-    "rating": 4.1,
-    "reviews": 303,
-    "qsRank": 847,
+    "founded": 1923,
+    "students": 31892,
+    "intlPercent": 29,
+    "tuitionFrom": 144594,
+    "acceptanceRate": 26,
+    "rating": 4.7,
+    "reviews": 3339,
+    "qsRank": 25,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Social Science",
-      "Management"
+      "Science",
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-08-25",
+    "scholarships": false,
+    "employmentRate": 93,
+    "applicationDeadline": "2026-07-15",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Management"
+      "Science",
+      "Engineering"
     ],
     "tags": [
       "Canada",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-1.pdf",
-    "website": "www.canadauni1.edu",
+    "website": "www.universityoftoronto.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "B",
-      "diversity": "B-",
-      "athletics": "B-",
-      "value": "A",
-      "campus": "B+",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1336-1517",
-      "actRange": "27-31",
-      "applicationFee": 76,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 6",
+      "satRange": "1301-1499",
+      "actRange": "30-34",
+      "applicationFee": 68,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni1.edu"
+      "admissionsWebsite": "admissions.universityoftoronto.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 19,
-        "total": 111
+        "title": "Best Colleges for Science",
+        "rank": 27,
+        "total": 482
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 2,
-        "total": 166
+        "rank": 6,
+        "total": 134
       }
     ]
   },
@@ -107,19 +108,19 @@ export const canadaUniversities: University[] = [
     "city": "City 2",
     "country": "Canada",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1890,
-    "students": 39617,
-    "intlPercent": 8,
-    "tuitionFrom": 93458,
-    "acceptanceRate": 76,
-    "rating": 4.2,
-    "reviews": 2650,
-    "qsRank": 398,
+    "founded": 1886,
+    "students": 20433,
+    "intlPercent": 15,
+    "tuitionFrom": 101472,
+    "acceptanceRate": 24,
+    "rating": 4.9,
+    "reviews": 3285,
+    "qsRank": 29,
     "degreeLevels": [
       "Bachelor's"
     ],
@@ -133,11 +134,11 @@ export const canadaUniversities: University[] = [
       "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-05-26",
+    "employmentRate": 80,
+    "applicationDeadline": "2026-01-20",
     "highlights": [
       "Top ranked in Medicine",
       "High employment rate for graduates"
@@ -158,43 +159,43 @@ export const canadaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-canada-2.pdf",
-    "website": "www.canadauni2.edu",
+    "website": "www.mcgilluniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B-",
-      "campus": "B-",
-      "partyScene": "C+"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1276-1548",
-      "actRange": "25-35",
-      "applicationFee": 84,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 2",
+      "satRange": "1306-1528",
+      "actRange": "30-33",
+      "applicationFee": 78,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni2.edu"
+      "admissionsWebsite": "admissions.mcgilluniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Medicine",
-        "rank": 18,
-        "total": 189
+        "rank": 23,
+        "total": 453
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 15,
-        "total": 108
+        "rank": 5,
+        "total": 184
       }
     ]
   },
@@ -211,14 +212,14 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1896,
-    "students": 8394,
-    "intlPercent": 16,
-    "tuitionFrom": 2008,
-    "acceptanceRate": 36,
-    "rating": 4.6,
-    "reviews": 4440,
-    "qsRank": 535,
+    "founded": 1832,
+    "students": 13855,
+    "intlPercent": 35,
+    "tuitionFrom": 78916,
+    "acceptanceRate": 28,
+    "rating": 4.1,
+    "reviews": 4782,
+    "qsRank": 38,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -227,28 +228,28 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management",
-      "Social Science"
+      "Engineering",
+      "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-03-11",
+    "employmentRate": 99,
+    "applicationDeadline": "2026-03-10",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Social Science"
+      "Engineering",
+      "Arts"
     ],
     "tags": [
       "Canada",
-      "Management"
+      "Engineering"
     ],
     "exams": [
       {
@@ -257,43 +258,43 @@ export const canadaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-canada-3.pdf",
-    "website": "www.canadauni3.edu",
+    "website": "www.universityofbritishcolumbia.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "B+",
-      "diversity": "A-",
-      "athletics": "B+",
-      "value": "B-",
-      "campus": "A-",
-      "partyScene": "B-"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1224-1582",
-      "actRange": "30-31",
-      "applicationFee": 46,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 13",
+      "satRange": "1322-1491",
+      "actRange": "30-34",
+      "applicationFee": 47,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni3.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofbritishcolumbia.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 43,
-        "total": 241
+        "title": "Best Colleges for Engineering",
+        "rank": 13,
+        "total": 310
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 14,
-        "total": 55
+        "rank": 6,
+        "total": 155
       }
     ]
   },
@@ -310,40 +311,39 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1901,
-    "students": 17781,
-    "intlPercent": 26,
-    "tuitionFrom": 64638,
-    "acceptanceRate": 43,
-    "rating": 4.8,
-    "reviews": 558,
-    "qsRank": 886,
+    "founded": 1882,
+    "students": 19736,
+    "intlPercent": 42,
+    "tuitionFrom": 113972,
+    "acceptanceRate": 56,
+    "rating": 4.6,
+    "reviews": 478,
+    "qsRank": 358,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
       "Management",
-      "Arts",
+      "Social Science",
       "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-03-24",
+    "scholarships": true,
+    "employmentRate": 89,
+    "applicationDeadline": "2026-03-25",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Arts",
+      "Social Science",
       "Science"
     ],
     "tags": [
@@ -352,48 +352,48 @@ export const canadaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-4.pdf",
-    "website": "www.canadauni4.edu",
+    "website": "www.universityofalberta.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "B",
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "B",
+      "athletics": "B-",
       "value": "B+",
-      "campus": "B-",
-      "partyScene": "C"
+      "campus": "B",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1123-1450",
-      "actRange": "24-31",
-      "applicationFee": 49,
+      "applicationDeadline": "January 13",
+      "satRange": "1338-1456",
+      "actRange": "30-35",
+      "applicationFee": 43,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni4.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofalberta.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 26,
-        "total": 301
+        "rank": 333,
+        "total": 414
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 17,
-        "total": 96
+        "rank": 19,
+        "total": 89
       }
     ]
   },
@@ -405,19 +405,19 @@ export const canadaUniversities: University[] = [
     "city": "City 5",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1848,
-    "students": 11741,
-    "intlPercent": 25,
-    "tuitionFrom": 134804,
-    "acceptanceRate": 47,
-    "rating": 4.2,
-    "reviews": 1106,
-    "qsRank": 550,
+    "founded": 1879,
+    "students": 8198,
+    "intlPercent": 10,
+    "tuitionFrom": 147031,
+    "acceptanceRate": 62,
+    "rating": 4.8,
+    "reviews": 2663,
+    "qsRank": 378,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -426,73 +426,73 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Management",
-      "Engineering"
+      "Social Science",
+      "Management"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 86,
-    "applicationDeadline": "2026-01-25",
+    "employmentRate": 80,
+    "applicationDeadline": "2026-01-19",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Engineering"
+      "Social Science",
+      "Management"
     ],
     "tags": [
       "Canada",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-5.pdf",
-    "website": "www.canadauni5.edu",
+    "website": "www.universitdemontral.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B+",
-      "athletics": "B-",
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "C+",
       "value": "B+",
-      "campus": "C+",
-      "partyScene": "B-"
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1264-1536",
-      "actRange": "27-34",
-      "applicationFee": 40,
+      "applicationDeadline": "January 8",
+      "satRange": "1378-1491",
+      "actRange": "30-31",
+      "applicationFee": 79,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni5.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universitdemontral.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 30,
-        "total": 121
+        "title": "Best Colleges for Social Science",
+        "rank": 117,
+        "total": 493
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 9,
-        "total": 69
+        "rank": 18,
+        "total": 185
       }
     ]
   },
@@ -504,49 +504,48 @@ export const canadaUniversities: University[] = [
     "city": "City 6",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2010,
-    "students": 25373,
-    "intlPercent": 49,
-    "tuitionFrom": 107434,
-    "acceptanceRate": 21,
-    "rating": 3.6,
-    "reviews": 2516,
-    "qsRank": 261,
+    "founded": 2006,
+    "students": 8135,
+    "intlPercent": 6,
+    "tuitionFrom": 92176,
+    "acceptanceRate": 71,
+    "rating": 4.4,
+    "reviews": 3886,
+    "qsRank": 249,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Management",
-      "Engineering"
+      "Science",
+      "Arts"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 87,
-    "applicationDeadline": "2026-07-15",
+    "employmentRate": 97,
+    "applicationDeadline": "2026-06-27",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Engineering"
+      "Science",
+      "Arts"
     ],
     "tags": [
       "Canada",
-      "Management"
+      "Science"
     ],
     "exams": [
       {
@@ -555,43 +554,43 @@ export const canadaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-canada-6.pdf",
-    "website": "www.canadauni6.edu",
+    "website": "www.mcmasteruniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A+",
+      "overall": "A",
+      "academics": "A-",
       "diversity": "B+",
-      "athletics": "B+",
-      "value": "A+",
-      "campus": "C+",
-      "partyScene": "C+"
+      "athletics": "C+",
+      "value": "B",
+      "campus": "B+",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1329-1546",
-      "actRange": "28-32",
-      "applicationFee": 67,
+      "applicationDeadline": "January 7",
+      "satRange": "1376-1517",
+      "actRange": "28-31",
+      "applicationFee": 66,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni6.edu"
+      "admissionsWebsite": "admissions.mcmasteruniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 13,
+        "title": "Best Colleges for Science",
+        "rank": 182,
         "total": 259
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 17,
-        "total": 87
+        "rank": 14,
+        "total": 180
       }
     ]
   },
@@ -603,19 +602,19 @@ export const canadaUniversities: University[] = [
     "city": "City 7",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1949,
-    "students": 26967,
-    "intlPercent": 11,
-    "tuitionFrom": 58081,
-    "acceptanceRate": 75,
-    "rating": 4.8,
-    "reviews": 3049,
-    "qsRank": 319,
+    "founded": 1867,
+    "students": 27209,
+    "intlPercent": 45,
+    "tuitionFrom": 112357,
+    "acceptanceRate": 82,
+    "rating": 5,
+    "reviews": 4427,
+    "qsRank": 248,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -624,73 +623,71 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Management"
+      "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-09-28",
+    "employmentRate": 72,
+    "applicationDeadline": "2026-09-21",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Management"
+      "Science"
     ],
     "tags": [
       "Canada",
-      "Engineering"
+      "Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-7.pdf",
-    "website": "www.canadauni7.edu",
+    "website": "www.universityofwaterloo.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
+      "overall": "A",
+      "academics": "B+",
       "diversity": "B+",
-      "athletics": "B+",
+      "athletics": "B-",
       "value": "A-",
-      "campus": "B-",
-      "partyScene": "C"
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1350-1550",
-      "actRange": "29-31",
-      "applicationFee": 76,
+      "applicationDeadline": "January 3",
+      "satRange": "1394-1442",
+      "actRange": "29-34",
+      "applicationFee": 85,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni7.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofwaterloo.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 20,
-        "total": 101
+        "title": "Best Colleges for Science",
+        "rank": 185,
+        "total": 322
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 11,
-        "total": 116
+        "rank": 9,
+        "total": 195
       }
     ]
   },
@@ -707,14 +704,14 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1815,
-    "students": 36496,
-    "intlPercent": 34,
-    "tuitionFrom": 133119,
-    "acceptanceRate": 75,
-    "rating": 4,
-    "reviews": 147,
-    "qsRank": 498,
+    "founded": 1879,
+    "students": 16789,
+    "intlPercent": 11,
+    "tuitionFrom": 89188,
+    "acceptanceRate": 56,
+    "rating": 4.1,
+    "reviews": 367,
+    "qsRank": 206,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -722,73 +719,75 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
+      "Science",
+      "Engineering",
       "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 94,
-    "applicationDeadline": "2026-04-18",
+    "employmentRate": 88,
+    "applicationDeadline": "2026-01-16",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
+      "Science",
+      "Engineering",
       "Medicine"
     ],
     "tags": [
       "Canada",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-8.pdf",
-    "website": "www.canadauni8.edu",
+    "website": "www.westernuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
+      "overall": "A",
+      "academics": "A",
       "diversity": "A-",
-      "athletics": "B-",
+      "athletics": "B",
       "value": "B+",
-      "campus": "A-",
-      "partyScene": "C"
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1397-1477",
-      "actRange": "30-36",
-      "applicationFee": 44,
+      "applicationDeadline": "January 10",
+      "satRange": "1383-1431",
+      "actRange": "30-33",
+      "applicationFee": 75,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni8.edu"
+      "admissionsWebsite": "admissions.westernuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 45,
-        "total": 279
+        "title": "Best Colleges for Science",
+        "rank": 42,
+        "total": 129
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 4,
-        "total": 115
+        "rank": 11,
+        "total": 111
       }
     ]
   },
@@ -805,89 +804,89 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1941,
-    "students": 4715,
-    "intlPercent": 23,
-    "tuitionFrom": 71375,
-    "acceptanceRate": 70,
-    "rating": 4.9,
-    "reviews": 3785,
-    "qsRank": 232,
+    "founded": 1929,
+    "students": 9631,
+    "intlPercent": 13,
+    "tuitionFrom": 101527,
+    "acceptanceRate": 63,
+    "rating": 4.4,
+    "reviews": 1935,
+    "qsRank": 417,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Science",
+      "Management",
       "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 87,
-    "applicationDeadline": "2026-03-21",
+    "scholarships": false,
+    "employmentRate": 74,
+    "applicationDeadline": "2026-06-19",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Science",
+      "Management",
       "Medicine"
     ],
     "tags": [
       "Canada",
-      "Social Science"
+      "Management"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-9.pdf",
-    "website": "www.canadauni9.edu",
+    "website": "www.universityofottawa.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "B+",
-      "diversity": "A",
-      "athletics": "C",
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "B+",
       "value": "B+",
-      "campus": "B",
+      "campus": "B+",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1305-1522",
-      "actRange": "27-36",
-      "applicationFee": 41,
+      "applicationDeadline": "January 6",
+      "satRange": "1319-1465",
+      "actRange": "30-35",
+      "applicationFee": 70,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni9.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofottawa.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 49,
-        "total": 335
+        "title": "Best Colleges for Management",
+        "rank": 237,
+        "total": 228
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 14,
-        "total": 123
+        "rank": 12,
+        "total": 67
       }
     ]
   },
@@ -904,44 +903,44 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1848,
-    "students": 6229,
-    "intlPercent": 20,
-    "tuitionFrom": 74222,
-    "acceptanceRate": 72,
-    "rating": 4.6,
-    "reviews": 547,
-    "qsRank": 633,
+    "founded": 1806,
+    "students": 31473,
+    "intlPercent": 27,
+    "tuitionFrom": 120490,
+    "acceptanceRate": 66,
+    "rating": 4.2,
+    "reviews": 4867,
+    "qsRank": 383,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Social Science",
       "Engineering",
-      "Management"
+      "Science",
+      "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-09-26",
+    "employmentRate": 76,
+    "applicationDeadline": "2026-07-19",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
       "Engineering",
-      "Management"
+      "Science",
+      "Social Science"
     ],
     "tags": [
       "Canada",
-      "Social Science"
+      "Engineering"
     ],
     "exams": [
       {
@@ -950,43 +949,43 @@ export const canadaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-canada-10.pdf",
-    "website": "www.canadauni10.edu",
+    "website": "www.universityofcalgary.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A",
+      "overall": "B",
+      "academics": "B+",
       "diversity": "B+",
-      "athletics": "C",
-      "value": "B-",
-      "campus": "B",
-      "partyScene": "C"
+      "athletics": "B",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1276-1448",
-      "actRange": "28-32",
-      "applicationFee": 56,
+      "applicationDeadline": "January 7",
+      "satRange": "1306-1424",
+      "actRange": "29-31",
+      "applicationFee": 54,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni10.edu"
+      "admissionsWebsite": "admissions.universityofcalgary.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 15,
-        "total": 474
+        "title": "Best Colleges for Engineering",
+        "rank": 90,
+        "total": 141
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 5,
-        "total": 50
+        "rank": 3,
+        "total": 72
       }
     ]
   },
@@ -1003,89 +1002,89 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1841,
-    "students": 8826,
-    "intlPercent": 48,
-    "tuitionFrom": 145385,
-    "acceptanceRate": 49,
-    "rating": 4.3,
-    "reviews": 3862,
-    "qsRank": 25,
+    "founded": 1811,
+    "students": 30522,
+    "intlPercent": 5,
+    "tuitionFrom": 111366,
+    "acceptanceRate": 68,
+    "rating": 4.5,
+    "reviews": 4261,
+    "qsRank": 279,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
-      "Management"
+      "Medicine",
+      "Engineering",
+      "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 99,
-    "applicationDeadline": "2026-01-19",
+    "scholarships": true,
+    "employmentRate": 97,
+    "applicationDeadline": "2026-02-23",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Management"
+      "Medicine",
+      "Engineering",
+      "Science"
     ],
     "tags": [
       "Canada",
-      "Science"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-11.pdf",
-    "website": "www.canadauni11.edu",
+    "website": "www.queensuniversity.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A+",
+      "overall": "B+",
+      "academics": "B+",
       "diversity": "A-",
-      "athletics": "C",
-      "value": "A-",
-      "campus": "B",
-      "partyScene": "C+"
+      "athletics": "B+",
+      "value": "B+",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1382-1560",
-      "actRange": "30-32",
+      "applicationDeadline": "January 14",
+      "satRange": "1335-1481",
+      "actRange": "29-36",
       "applicationFee": 71,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni11.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.queensuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 50,
-        "total": 306
+        "title": "Best Colleges for Medicine",
+        "rank": 41,
+        "total": 159
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 3,
-        "total": 131
+        "rank": 14,
+        "total": 135
       }
     ]
   },
@@ -1097,19 +1096,19 @@ export const canadaUniversities: University[] = [
     "city": "City 12",
     "country": "Canada",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1868,
-    "students": 38739,
-    "intlPercent": 47,
-    "tuitionFrom": 137439,
-    "acceptanceRate": 17,
-    "rating": 4,
-    "reviews": 3799,
-    "qsRank": 236,
+    "founded": 1931,
+    "students": 9641,
+    "intlPercent": 40,
+    "tuitionFrom": 75705,
+    "acceptanceRate": 46,
+    "rating": 4.4,
+    "reviews": 1940,
+    "qsRank": 101,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1120,64 +1119,66 @@ export const canadaUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Management"
+      "Medicine",
+      "Social Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 81,
-    "applicationDeadline": "2026-09-22",
+    "scholarships": true,
+    "employmentRate": 89,
+    "applicationDeadline": "2026-07-20",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management"
+      "Medicine",
+      "Social Science"
     ],
     "tags": [
       "Canada",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-12.pdf",
-    "website": "www.canadauni12.edu",
+    "website": "www.dalhousieuniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A+",
-      "diversity": "B+",
-      "athletics": "B-",
-      "value": "B-",
-      "campus": "C+",
+      "overall": "A",
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "B",
+      "value": "A+",
+      "campus": "A-",
       "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1298-1532",
-      "actRange": "28-31",
-      "applicationFee": 71,
+      "applicationDeadline": "January 12",
+      "satRange": "1389-1539",
+      "actRange": "29-36",
+      "applicationFee": 56,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni12.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.dalhousieuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 41,
-        "total": 227
+        "title": "Best Colleges for Medicine",
+        "rank": 100,
+        "total": 401
       },
       {
         "title": "Best Value Colleges in Canada",
@@ -1199,14 +1200,14 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1868,
-    "students": 18581,
-    "intlPercent": 43,
-    "tuitionFrom": 141615,
-    "acceptanceRate": 39,
-    "rating": 3.9,
-    "reviews": 4504,
-    "qsRank": 204,
+    "founded": 1979,
+    "students": 35978,
+    "intlPercent": 50,
+    "tuitionFrom": 80755,
+    "acceptanceRate": 38,
+    "rating": 4.5,
+    "reviews": 2492,
+    "qsRank": 51,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1214,75 +1215,73 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Science",
-      "Arts",
-      "Social Science"
+      "Medicine",
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-02-22",
+    "employmentRate": 97,
+    "applicationDeadline": "2026-08-10",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Arts",
-      "Social Science"
+      "Medicine",
+      "Management"
     ],
     "tags": [
       "Canada",
-      "Science"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-13.pdf",
-    "website": "www.canadauni13.edu",
+    "website": "www.simonfraseruniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A+",
-      "diversity": "B-",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "C+",
-      "partyScene": "C+"
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "A-",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1273-1429",
-      "actRange": "24-34",
-      "applicationFee": 48,
+      "applicationDeadline": "January 7",
+      "satRange": "1371-1424",
+      "actRange": "30-36",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni13.edu"
+      "admissionsWebsite": "admissions.simonfraseruniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 38,
-        "total": 418
+        "title": "Best Colleges for Medicine",
+        "rank": 45,
+        "total": 392
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 18,
-        "total": 115
+        "rank": 3,
+        "total": 169
       }
     ]
   },
@@ -1299,17 +1298,16 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2006,
-    "students": 24220,
-    "intlPercent": 30,
-    "tuitionFrom": 91789,
-    "acceptanceRate": 27,
-    "rating": 4.6,
-    "reviews": 77,
-    "qsRank": 646,
+    "founded": 1840,
+    "students": 15796,
+    "intlPercent": 17,
+    "tuitionFrom": 74365,
+    "acceptanceRate": 63,
+    "rating": 4.2,
+    "reviews": 2061,
+    "qsRank": 337,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
@@ -1322,8 +1320,8 @@ export const canadaUniversities: University[] = [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 86,
-    "applicationDeadline": "2026-05-26",
+    "employmentRate": 78,
+    "applicationDeadline": "2026-03-15",
     "highlights": [
       "Top ranked in Social Science",
       "High employment rate for graduates"
@@ -1337,48 +1335,48 @@ export const canadaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-14.pdf",
-    "website": "www.canadauni14.edu",
+    "website": "www.universityofvictoria.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "B-",
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B",
+      "athletics": "B+",
       "value": "A",
       "campus": "B-",
-      "partyScene": "B-"
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1253-1454",
-      "actRange": "30-32",
-      "applicationFee": 82,
+      "applicationDeadline": "January 8",
+      "satRange": "1331-1594",
+      "actRange": "30-33",
+      "applicationFee": 71,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni14.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofvictoria.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Social Science",
-        "rank": 30,
-        "total": 171
+        "rank": 57,
+        "total": 368
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 6,
-        "total": 67
+        "rank": 8,
+        "total": 184
       }
     ]
   },
@@ -1395,88 +1393,89 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1891,
-    "students": 7719,
-    "intlPercent": 23,
-    "tuitionFrom": 85144,
-    "acceptanceRate": 72,
-    "rating": 3.7,
-    "reviews": 2248,
-    "qsRank": 695,
+    "founded": 1951,
+    "students": 5167,
+    "intlPercent": 6,
+    "tuitionFrom": 81999,
+    "acceptanceRate": 38,
+    "rating": 4.1,
+    "reviews": 3173,
+    "qsRank": 152,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
-      "Social Science"
+      "Engineering",
+      "Medicine",
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 72,
-    "applicationDeadline": "2026-06-26",
+    "employmentRate": 84,
+    "applicationDeadline": "2026-09-19",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Social Science"
+      "Engineering",
+      "Medicine",
+      "Management"
     ],
     "tags": [
       "Canada",
-      "Science"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-15.pdf",
-    "website": "www.canadauni15.edu",
+    "website": "www.lavaluniversity.edu",
     "grades": {
       "overall": "A",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "C+",
-      "value": "B+",
-      "campus": "B",
-      "partyScene": "B"
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1271-1595",
-      "actRange": "27-33",
-      "applicationFee": 90,
+      "applicationDeadline": "January 4",
+      "satRange": "1330-1430",
+      "actRange": "30-34",
+      "applicationFee": 58,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni15.edu"
+      "admissionsWebsite": "admissions.lavaluniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 12,
-        "total": 241
+        "title": "Best Colleges for Engineering",
+        "rank": 68,
+        "total": 341
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 13,
-        "total": 58
+        "rank": 20,
+        "total": 173
       }
     ]
   },
@@ -1488,94 +1487,92 @@ export const canadaUniversities: University[] = [
     "city": "City 16",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1904,
-    "students": 18062,
-    "intlPercent": 18,
-    "tuitionFrom": 92803,
-    "acceptanceRate": 14,
-    "rating": 4.8,
-    "reviews": 1558,
-    "qsRank": 568,
+    "founded": 1835,
+    "students": 21736,
+    "intlPercent": 12,
+    "tuitionFrom": 117209,
+    "acceptanceRate": 52,
+    "rating": 4.5,
+    "reviews": 1844,
+    "qsRank": 331,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Medicine",
-      "Arts"
+      "Management",
+      "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-02-17",
+    "employmentRate": 90,
+    "applicationDeadline": "2026-06-21",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Medicine",
-      "Arts"
+      "Management",
+      "Science"
     ],
     "tags": [
       "Canada",
-      "Engineering"
+      "Management"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-16.pdf",
-    "website": "www.canadauni16.edu",
+    "website": "www.universityofsaskatchewan.edu",
     "grades": {
       "overall": "A-",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "A-",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "B",
       "value": "B+",
-      "campus": "C+",
+      "campus": "B+",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1316-1560",
-      "actRange": "24-32",
-      "applicationFee": 80,
+      "applicationDeadline": "January 4",
+      "satRange": "1309-1481",
+      "actRange": "28-31",
+      "applicationFee": 41,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni16.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofsaskatchewan.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 47,
-        "total": 106
+        "title": "Best Colleges for Management",
+        "rank": 175,
+        "total": 250
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 2,
-        "total": 65
+        "rank": 15,
+        "total": 120
       }
     ]
   },
@@ -1592,40 +1589,36 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1817,
-    "students": 37868,
-    "intlPercent": 34,
-    "tuitionFrom": 17406,
-    "acceptanceRate": 64,
-    "rating": 4.8,
-    "reviews": 4853,
-    "qsRank": 686,
+    "founded": 1841,
+    "students": 29048,
+    "intlPercent": 23,
+    "tuitionFrom": 81283,
+    "acceptanceRate": 56,
+    "rating": 4.2,
+    "reviews": 1988,
+    "qsRank": 366,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Medicine",
-      "Management",
-      "Science"
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 98,
-    "applicationDeadline": "2026-03-28",
+    "employmentRate": 88,
+    "applicationDeadline": "2026-01-13",
     "highlights": [
       "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Management",
-      "Science"
+      "Medicine"
     ],
     "tags": [
       "Canada",
@@ -1633,20 +1626,20 @@ export const canadaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-17.pdf",
-    "website": "www.canadauni17.edu",
+    "website": "www.concordiauniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "B+",
       "academics": "A-",
-      "diversity": "B",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "B+"
+      "diversity": "B-",
+      "athletics": "B+",
+      "value": "B+",
+      "campus": "A-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Urban",
@@ -1657,24 +1650,24 @@ export const canadaUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 12",
-      "satRange": "1321-1588",
-      "actRange": "27-31",
-      "applicationFee": 72,
+      "satRange": "1389-1439",
+      "actRange": "30-33",
+      "applicationFee": 73,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni17.edu"
+      "admissionsWebsite": "admissions.concordiauniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Medicine",
-        "rank": 25,
-        "total": 124
+        "rank": 326,
+        "total": 366
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 7,
-        "total": 169
+        "rank": 6,
+        "total": 89
       }
     ]
   },
@@ -1691,14 +1684,14 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1913,
-    "students": 12025,
-    "intlPercent": 36,
-    "tuitionFrom": 32506,
-    "acceptanceRate": 46,
+    "founded": 1889,
+    "students": 1905,
+    "intlPercent": 14,
+    "tuitionFrom": 128043,
+    "acceptanceRate": 76,
     "rating": 4.4,
-    "reviews": 799,
-    "qsRank": 420,
+    "reviews": 4711,
+    "qsRank": 282,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1706,73 +1699,73 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
+      "Medicine",
       "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-09-24",
+    "employmentRate": 84,
+    "applicationDeadline": "2026-01-27",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
+      "Medicine",
       "Science"
     ],
     "tags": [
       "Canada",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-18.pdf",
-    "website": "www.canadauni18.edu",
+    "website": "www.yorkuniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A",
       "academics": "B+",
-      "diversity": "C+",
+      "diversity": "B",
       "athletics": "B+",
       "value": "A-",
-      "campus": "C+",
-      "partyScene": "A-"
+      "campus": "B+",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1325-1440",
-      "actRange": "25-32",
-      "applicationFee": 41,
+      "applicationDeadline": "January 2",
+      "satRange": "1321-1546",
+      "actRange": "28-35",
+      "applicationFee": 51,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni18.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.yorkuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 36,
-        "total": 106
+        "title": "Best Colleges for Medicine",
+        "rank": 289,
+        "total": 246
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 3,
-        "total": 159
+        "rank": 2,
+        "total": 193
       }
     ]
   },
@@ -1789,87 +1782,87 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1916,
-    "students": 9876,
-    "intlPercent": 22,
-    "tuitionFrom": 141039,
-    "acceptanceRate": 81,
-    "rating": 4.1,
-    "reviews": 3359,
-    "qsRank": 967,
+    "founded": 1840,
+    "students": 20472,
+    "intlPercent": 47,
+    "tuitionFrom": 84127,
+    "acceptanceRate": 83,
+    "rating": 4.3,
+    "reviews": 2216,
+    "qsRank": 268,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management",
+      "Medicine",
       "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-05-17",
+    "scholarships": false,
+    "employmentRate": 85,
+    "applicationDeadline": "2026-05-28",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
+      "Medicine",
       "Science"
     ],
     "tags": [
       "Canada",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-19.pdf",
-    "website": "www.canadauni19.edu",
+    "website": "www.universityofguelph.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B",
+      "overall": "B+",
+      "academics": "A",
       "diversity": "B-",
       "athletics": "C+",
-      "value": "B+",
-      "campus": "A-",
-      "partyScene": "C"
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1286-1572",
-      "actRange": "30-32",
-      "applicationFee": 63,
+      "applicationDeadline": "January 11",
+      "satRange": "1399-1453",
+      "actRange": "28-32",
+      "applicationFee": 85,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni19.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofguelph.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 36,
-        "total": 248
+        "title": "Best Colleges for Medicine",
+        "rank": 171,
+        "total": 247
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 13,
-        "total": 172
+        "rank": 19,
+        "total": 68
       }
     ]
   },
@@ -1886,90 +1879,91 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1980,
-    "students": 23502,
-    "intlPercent": 28,
-    "tuitionFrom": 87411,
-    "acceptanceRate": 22,
-    "rating": 3.8,
-    "reviews": 2698,
-    "qsRank": 905,
+    "founded": 2009,
+    "students": 16884,
+    "intlPercent": 30,
+    "tuitionFrom": 143512,
+    "acceptanceRate": 33,
+    "rating": 4.5,
+    "reviews": 4854,
+    "qsRank": 76,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
+      "Medicine",
       "Management",
-      "Engineering",
       "Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-04-22",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-06-13",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Medicine",
       "Management",
-      "Engineering",
       "Science"
     ],
     "tags": [
       "Canada",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-20.pdf",
-    "website": "www.canadauni20.edu",
+    "website": "www.carletonuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "B",
-      "athletics": "B",
-      "value": "B+",
+      "overall": "A+",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 3",
-      "satRange": "1235-1463",
-      "actRange": "26-33",
-      "applicationFee": 75,
+      "satRange": "1383-1448",
+      "actRange": "30-31",
+      "applicationFee": 47,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni20.edu"
+      "admissionsWebsite": "admissions.carletonuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 22,
-        "total": 373
+        "title": "Best Colleges for Medicine",
+        "rank": 51,
+        "total": 279
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 8,
-        "total": 98
+        "rank": 10,
+        "total": 197
       }
     ]
   },
@@ -1986,14 +1980,14 @@ export const canadaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1839,
-    "students": 32199,
-    "intlPercent": 38,
-    "tuitionFrom": 34078,
-    "acceptanceRate": 26,
-    "rating": 3.7,
-    "reviews": 3132,
-    "qsRank": 852,
+    "founded": 1844,
+    "students": 28075,
+    "intlPercent": 12,
+    "tuitionFrom": 91948,
+    "acceptanceRate": 62,
+    "rating": 4.3,
+    "reviews": 794,
+    "qsRank": 267,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -2002,73 +1996,73 @@ export const canadaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Medicine",
-      "Social Science"
+      "Management",
+      "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-04-16",
+    "employmentRate": 92,
+    "applicationDeadline": "2026-04-28",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Social Science"
+      "Management",
+      "Medicine"
     ],
     "tags": [
       "Canada",
-      "Medicine"
+      "Management"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-21.pdf",
-    "website": "www.canadauni21.edu",
+    "website": "www.universitduqubec.edu",
     "grades": {
-      "overall": "B-",
+      "overall": "A",
       "academics": "B+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "C+",
+      "diversity": "A-",
+      "athletics": "B-",
+      "value": "B",
+      "campus": "B",
       "partyScene": "C"
     },
     "aboutInfo": {
       "setting": "Suburban",
       "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1171-1529",
-      "actRange": "28-32",
-      "applicationFee": 50,
+      "applicationDeadline": "January 1",
+      "satRange": "1332-1462",
+      "actRange": "30-32",
+      "applicationFee": 41,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni21.edu"
+      "admissionsWebsite": "admissions.universitduqubec.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 23,
-        "total": 352
+        "title": "Best Colleges for Management",
+        "rank": 65,
+        "total": 259
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 2,
-        "total": 110
+        "rank": 7,
+        "total": 97
       }
     ]
   },
@@ -2080,94 +2074,95 @@ export const canadaUniversities: University[] = [
     "city": "City 22",
     "country": "Canada",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1913,
-    "students": 7640,
-    "intlPercent": 17,
-    "tuitionFrom": 121466,
-    "acceptanceRate": 48,
-    "rating": 4.2,
-    "reviews": 1454,
-    "qsRank": 772,
+    "founded": 1988,
+    "students": 18372,
+    "intlPercent": 42,
+    "tuitionFrom": 77030,
+    "acceptanceRate": 47,
+    "rating": 4.9,
+    "reviews": 4493,
+    "qsRank": 167,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Medicine",
-      "Science"
+      "Science",
+      "Management",
+      "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-02-13",
+    "employmentRate": 96,
+    "applicationDeadline": "2026-01-17",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Medicine",
-      "Science"
+      "Science",
+      "Management",
+      "Medicine"
     ],
     "tags": [
       "Canada",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-22.pdf",
-    "website": "www.canadauni22.edu",
+    "website": "www.universityofmanitoba.edu",
     "grades": {
       "overall": "A",
-      "academics": "B+",
+      "academics": "A",
       "diversity": "A",
-      "athletics": "B",
-      "value": "B+",
+      "athletics": "B+",
+      "value": "A-",
       "campus": "A",
-      "partyScene": "C+"
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1167-1545",
-      "actRange": "30-36",
-      "applicationFee": 64,
+      "applicationDeadline": "January 3",
+      "satRange": "1318-1468",
+      "actRange": "29-34",
+      "applicationFee": 69,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.canadauni22.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofmanitoba.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 18,
-        "total": 204
+        "title": "Best Colleges for Science",
+        "rank": 34,
+        "total": 108
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 13,
-        "total": 77
+        "rank": 1,
+        "total": 163
       }
     ]
   },
@@ -2179,96 +2174,93 @@ export const canadaUniversities: University[] = [
     "city": "City 23",
     "country": "Canada",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1837,
-    "students": 15825,
-    "intlPercent": 25,
-    "tuitionFrom": 87874,
-    "acceptanceRate": 68,
-    "rating": 4.4,
-    "reviews": 4507,
-    "qsRank": 785,
+    "founded": 1975,
+    "students": 8278,
+    "intlPercent": 41,
+    "tuitionFrom": 85695,
+    "acceptanceRate": 53,
+    "rating": 4.3,
+    "reviews": 3214,
+    "qsRank": 309,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Engineering",
-      "Management",
-      "Medicine"
+      "Social Science",
+      "Management"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 85,
-    "applicationDeadline": "2026-08-19",
+    "employmentRate": 83,
+    "applicationDeadline": "2026-04-13",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Management",
-      "Medicine"
+      "Social Science",
+      "Management"
     ],
     "tags": [
       "Canada",
-      "Engineering"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-23.pdf",
-    "website": "www.canadauni23.edu",
+    "website": "www.memorialuniversityofnewfoundland.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
-      "diversity": "B",
-      "athletics": "C+",
+      "overall": "B+",
+      "academics": "A-",
+      "diversity": "B-",
+      "athletics": "B+",
       "value": "B",
       "campus": "B-",
-      "partyScene": "B+"
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1168-1576",
-      "actRange": "29-31",
-      "applicationFee": 78,
+      "applicationDeadline": "January 14",
+      "satRange": "1315-1450",
+      "actRange": "30-35",
+      "applicationFee": 77,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni23.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.memorialuniversityofnewfoundland.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 12,
-        "total": 283
+        "title": "Best Colleges for Social Science",
+        "rank": 161,
+        "total": 139
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 20,
-        "total": 69
+        "rank": 12,
+        "total": 81
       }
     ]
   },
@@ -2280,28 +2272,27 @@ export const canadaUniversities: University[] = [
     "city": "City 24",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1911,
-    "students": 27002,
-    "intlPercent": 49,
-    "tuitionFrom": 104688,
-    "acceptanceRate": 34,
-    "rating": 4.9,
-    "reviews": 4668,
-    "qsRank": 829,
+    "founded": 1952,
+    "students": 19305,
+    "intlPercent": 9,
+    "tuitionFrom": 162177,
+    "acceptanceRate": 41,
+    "rating": 4.7,
+    "reviews": 3813,
+    "qsRank": 143,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
       "Medicine",
       "Science"
@@ -2309,9 +2300,9 @@ export const canadaUniversities: University[] = [
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-01-14",
+    "scholarships": false,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-04-12",
     "highlights": [
       "Top ranked in Medicine",
       "High employment rate for graduates"
@@ -2326,48 +2317,48 @@ export const canadaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-24.pdf",
-    "website": "www.canadauni24.edu",
+    "website": "www.universitdesherbrooke.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B+",
-      "athletics": "B-",
-      "value": "A",
-      "campus": "B-",
-      "partyScene": "C"
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1263-1469",
-      "actRange": "25-32",
-      "applicationFee": 79,
+      "applicationDeadline": "January 2",
+      "satRange": "1346-1464",
+      "actRange": "30-34",
+      "applicationFee": 72,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni24.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universitdesherbrooke.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Medicine",
-        "rank": 28,
-        "total": 369
+        "rank": 57,
+        "total": 431
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 7,
-        "total": 87
+        "rank": 12,
+        "total": 79
       }
     ]
   },
@@ -2379,95 +2370,94 @@ export const canadaUniversities: University[] = [
     "city": "City 25",
     "country": "Canada",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1863,
-    "students": 26325,
-    "intlPercent": 28,
-    "tuitionFrom": 43227,
-    "acceptanceRate": 56,
-    "rating": 4.1,
-    "reviews": 2893,
-    "qsRank": 185,
+    "founded": 1865,
+    "students": 12510,
+    "intlPercent": 24,
+    "tuitionFrom": 150771,
+    "acceptanceRate": 48,
+    "rating": 4.5,
+    "reviews": 1974,
+    "qsRank": 199,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Engineering",
-      "Social Science",
-      "Science"
+      "Science",
+      "Arts",
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-02-17",
+    "employmentRate": 95,
+    "applicationDeadline": "2026-08-17",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Social Science",
-      "Science"
+      "Science",
+      "Arts",
+      "Engineering"
     ],
     "tags": [
       "Canada",
-      "Engineering"
+      "Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-canada-25.pdf",
-    "website": "www.canadauni25.edu",
+    "website": "www.ryersonuniversitytorontometropolitan.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "B+",
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 6",
-      "satRange": "1136-1451",
-      "actRange": "24-36",
-      "applicationFee": 66,
+      "satRange": "1306-1450",
+      "actRange": "29-31",
+      "applicationFee": 72,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.canadauni25.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.ryersonuniversitytorontometropolitan.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 12,
-        "total": 430
+        "title": "Best Colleges for Science",
+        "rank": 188,
+        "total": 490
       },
       {
         "title": "Best Value Colleges in Canada",
-        "rank": 19,
-        "total": 131
+        "rank": 2,
+        "total": 135
       }
     ]
   }

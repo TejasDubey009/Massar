@@ -9,19 +9,19 @@ export const franceUniversities: University[] = [
     "city": "City 1",
     "country": "France",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1926,
-    "students": 22481,
-    "intlPercent": 35,
-    "tuitionFrom": 92790,
-    "acceptanceRate": 70,
-    "rating": 3.7,
-    "reviews": 4042,
-    "qsRank": 607,
+    "founded": 2002,
+    "students": 16595,
+    "intlPercent": 47,
+    "tuitionFrom": 43038,
+    "acceptanceRate": 27,
+    "rating": 4.1,
+    "reviews": 3977,
+    "qsRank": 24,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -31,71 +31,73 @@ export const franceUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Social Science"
+      "Social Science",
+      "Science",
+      "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 98,
-    "applicationDeadline": "2026-05-15",
+    "employmentRate": 72,
+    "applicationDeadline": "2026-08-22",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Social Science"
+      "Social Science",
+      "Science",
+      "Medicine"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-france-1.pdf",
-    "website": "www.franceuni1.edu",
+    "website": "www.universitpsl.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B-",
-      "athletics": "C+",
-      "value": "A",
-      "campus": "A-",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1210-1539",
-      "actRange": "26-33",
-      "applicationFee": 45,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 11",
+      "satRange": "1338-1443",
+      "actRange": "29-33",
+      "applicationFee": 70,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni1.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universitpsl.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 39,
-        "total": 304
+        "title": "Best Colleges for Social Science",
+        "rank": 17,
+        "total": 361
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 8,
-        "total": 60
+        "rank": 15,
+        "total": 127
       }
     ]
   },
@@ -107,45 +109,46 @@ export const franceUniversities: University[] = [
     "city": "City 2",
     "country": "France",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1987,
-    "students": 23628,
-    "intlPercent": 27,
-    "tuitionFrom": 59237,
-    "acceptanceRate": 19,
-    "rating": 3.7,
-    "reviews": 2643,
-    "qsRank": 930,
+    "founded": 1969,
+    "students": 10144,
+    "intlPercent": 33,
+    "tuitionFrom": 3241,
+    "acceptanceRate": 71,
+    "rating": 4,
+    "reviews": 3362,
+    "qsRank": 402,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
       "Arts",
-      "Engineering"
+      "Social Science",
+      "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 94,
-    "applicationDeadline": "2026-06-22",
+    "scholarships": false,
+    "employmentRate": 99,
+    "applicationDeadline": "2026-03-21",
     "highlights": [
       "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Arts",
-      "Engineering"
+      "Social Science",
+      "Medicine"
     ],
     "tags": [
       "France",
@@ -153,48 +156,48 @@ export const franceUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-france-2.pdf",
-    "website": "www.franceuni2.edu",
+    "website": "www.institutpolytechniquedeparis.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "A",
-      "partyScene": "C+"
+      "overall": "A-",
+      "academics": "A-",
+      "diversity": "B+",
+      "athletics": "C+",
+      "value": "A-",
+      "campus": "B",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1368-1446",
-      "actRange": "25-33",
-      "applicationFee": 75,
+      "applicationDeadline": "January 2",
+      "satRange": "1357-1493",
+      "actRange": "30-31",
+      "applicationFee": 44,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni2.edu"
+      "admissionsWebsite": "admissions.institutpolytechniquedeparis.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Arts",
-        "rank": 44,
-        "total": 409
+        "rank": 121,
+        "total": 358
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 4,
-        "total": 147
+        "rank": 12,
+        "total": 171
       }
     ]
   },
@@ -206,92 +209,96 @@ export const franceUniversities: University[] = [
     "city": "City 3",
     "country": "France",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1985,
-    "students": 19684,
-    "intlPercent": 16,
-    "tuitionFrom": 88556,
-    "acceptanceRate": 73,
-    "rating": 4.5,
-    "reviews": 998,
-    "qsRank": 888,
+    "founded": 1866,
+    "students": 13569,
+    "intlPercent": 28,
+    "tuitionFrom": 7303,
+    "acceptanceRate": 63,
+    "rating": 4.1,
+    "reviews": 4578,
+    "qsRank": 494,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Science",
-      "Management"
+      "Arts",
+      "Management",
+      "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-01-15",
+    "employmentRate": 85,
+    "applicationDeadline": "2026-08-25",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Management"
+      "Arts",
+      "Management",
+      "Social Science"
     ],
     "tags": [
       "France",
-      "Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-france-3.pdf",
-    "website": "www.franceuni3.edu",
+    "website": "www.sorbonneuniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A-",
-      "diversity": "C+",
+      "diversity": "B-",
       "athletics": "B",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C+"
+      "value": "B",
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1156-1485",
-      "actRange": "26-33",
-      "applicationFee": 54,
+      "applicationDeadline": "January 8",
+      "satRange": "1332-1558",
+      "actRange": "28-33",
+      "applicationFee": 45,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni3.edu"
+      "admissionsWebsite": "admissions.sorbonneuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 22,
-        "total": 441
+        "title": "Best Colleges for Arts",
+        "rank": 452,
+        "total": 199
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 9,
-        "total": 142
+        "rank": 6,
+        "total": 87
       }
     ]
   },
@@ -308,88 +315,91 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1970,
-    "students": 26810,
-    "intlPercent": 6,
-    "tuitionFrom": 144642,
-    "acceptanceRate": 27,
-    "rating": 4.6,
-    "reviews": 4094,
-    "qsRank": 376,
+    "founded": 1958,
+    "students": 35112,
+    "intlPercent": 13,
+    "tuitionFrom": 3637,
+    "acceptanceRate": 65,
+    "rating": 4.3,
+    "reviews": 1576,
+    "qsRank": 467,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Science"
+      "Science",
+      "Social Science",
+      "Engineering"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-01-13",
+    "employmentRate": 95,
+    "applicationDeadline": "2026-01-25",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Science"
+      "Science",
+      "Social Science",
+      "Engineering"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-france-4.pdf",
-    "website": "www.franceuni4.edu",
+    "website": "www.universitparissaclay.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "A-",
-      "athletics": "A",
-      "value": "B",
+      "overall": "B",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "B",
+      "value": "B+",
       "campus": "B-",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Urban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1150-1440",
-      "actRange": "26-36",
-      "applicationFee": 40,
+      "applicationDeadline": "January 1",
+      "satRange": "1382-1420",
+      "actRange": "28-31",
+      "applicationFee": 65,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni4.edu"
+      "admissionsWebsite": "admissions.universitparissaclay.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 41,
-        "total": 492
+        "title": "Best Colleges for Science",
+        "rank": 238,
+        "total": 270
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 12,
-        "total": 184
+        "rank": 6,
+        "total": 117
       }
     ]
   },
@@ -406,14 +416,14 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2004,
-    "students": 15738,
-    "intlPercent": 24,
-    "tuitionFrom": 128523,
-    "acceptanceRate": 63,
-    "rating": 3.7,
-    "reviews": 3540,
-    "qsRank": 380,
+    "founded": 1925,
+    "students": 38031,
+    "intlPercent": 27,
+    "tuitionFrom": 13869,
+    "acceptanceRate": 74,
+    "rating": 4.7,
+    "reviews": 3298,
+    "qsRank": 211,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -424,73 +434,71 @@ export const franceUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Medicine",
-      "Engineering",
+      "Arts",
       "Management"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-07-24",
+    "employmentRate": 92,
+    "applicationDeadline": "2026-08-13",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Engineering",
+      "Arts",
       "Management"
     ],
     "tags": [
       "France",
-      "Medicine"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-france-5.pdf",
-    "website": "www.franceuni5.edu",
+    "website": "www.colenormalesuprieuredelyon.edu",
     "grades": {
       "overall": "B+",
       "academics": "A",
-      "diversity": "A-",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "A+",
-      "partyScene": "C+"
+      "diversity": "B-",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "B",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 4",
-      "satRange": "1281-1523",
-      "actRange": "24-32",
-      "applicationFee": 51,
+      "applicationDeadline": "January 14",
+      "satRange": "1392-1463",
+      "actRange": "29-36",
+      "applicationFee": 57,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni5.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.colenormalesuprieuredelyon.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 36,
-        "total": 177
+        "title": "Best Colleges for Arts",
+        "rank": 110,
+        "total": 254
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 14,
-        "total": 185
+        "rank": 4,
+        "total": 175
       }
     ]
   },
@@ -507,44 +515,42 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1934,
-    "students": 33697,
-    "intlPercent": 27,
-    "tuitionFrom": 74015,
-    "acceptanceRate": 47,
-    "rating": 4.3,
-    "reviews": 374,
-    "qsRank": 262,
+    "founded": 1880,
+    "students": 23864,
+    "intlPercent": 32,
+    "tuitionFrom": 14291,
+    "acceptanceRate": 64,
+    "rating": 4.7,
+    "reviews": 4684,
+    "qsRank": 295,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Arts"
+      "Arts",
+      "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-06-18",
+    "scholarships": false,
+    "employmentRate": 72,
+    "applicationDeadline": "2026-07-13",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Arts"
+      "Arts",
+      "Medicine"
     ],
     "tags": [
       "France",
-      "Social Science"
+      "Arts"
     ],
     "exams": [
       {
@@ -553,15 +559,15 @@ export const franceUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-france-6.pdf",
-    "website": "www.franceuni6.edu",
+    "website": "www.ecoledespontsparistech.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A",
       "academics": "A+",
-      "diversity": "B",
-      "athletics": "B+",
-      "value": "B+",
+      "diversity": "B-",
+      "athletics": "C+",
+      "value": "A",
       "campus": "B",
-      "partyScene": "C"
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -571,25 +577,25 @@ export const franceUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1346-1458",
-      "actRange": "27-35",
-      "applicationFee": 73,
+      "applicationDeadline": "January 8",
+      "satRange": "1316-1452",
+      "actRange": "29-34",
+      "applicationFee": 61,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni6.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.ecoledespontsparistech.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 46,
-        "total": 202
+        "title": "Best Colleges for Arts",
+        "rank": 63,
+        "total": 312
       },
       {
         "title": "Best Value Colleges in France",
         "rank": 13,
-        "total": 61
+        "total": 85
       }
     ]
   },
@@ -606,14 +612,14 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1841,
-    "students": 5246,
-    "intlPercent": 49,
-    "tuitionFrom": 17256,
-    "acceptanceRate": 77,
-    "rating": 5,
-    "reviews": 3986,
-    "qsRank": 89,
+    "founded": 1981,
+    "students": 19155,
+    "intlPercent": 24,
+    "tuitionFrom": 3406,
+    "acceptanceRate": 47,
+    "rating": 4.1,
+    "reviews": 1712,
+    "qsRank": 97,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -621,73 +627,71 @@ export const franceUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Management"
+      "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-01-18",
+    "employmentRate": 83,
+    "applicationDeadline": "2026-04-19",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Management"
+      "Science"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-france-7.pdf",
-    "website": "www.franceuni7.edu",
+    "website": "www.sciencespo.edu",
     "grades": {
       "overall": "A",
-      "academics": "A+",
+      "academics": "A",
       "diversity": "A",
-      "athletics": "C+",
+      "athletics": "B",
       "value": "A",
-      "campus": "B",
-      "partyScene": "C"
+      "campus": "A-",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": false,
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1193-1490",
-      "actRange": "27-31",
-      "applicationFee": 54,
+      "applicationDeadline": "January 12",
+      "satRange": "1340-1526",
+      "actRange": "30-32",
+      "applicationFee": 47,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni7.edu"
+      "admissionsWebsite": "admissions.sciencespo.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 29,
-        "total": 497
+        "title": "Best Colleges for Science",
+        "rank": 36,
+        "total": 453
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 17,
-        "total": 82
+        "rank": 1,
+        "total": 57
       }
     ]
   },
@@ -699,93 +703,94 @@ export const franceUniversities: University[] = [
     "city": "City 8",
     "country": "France",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2008,
-    "students": 27549,
-    "intlPercent": 32,
-    "tuitionFrom": 108814,
-    "acceptanceRate": 33,
-    "rating": 3.7,
-    "reviews": 2190,
-    "qsRank": 992,
+    "founded": 1997,
+    "students": 12981,
+    "intlPercent": 10,
+    "tuitionFrom": 63792,
+    "acceptanceRate": 55,
+    "rating": 4.6,
+    "reviews": 2493,
+    "qsRank": 440,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
+      "Social Science",
       "Management",
-      "Social Science"
+      "Medicine"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-04-19",
+    "employmentRate": 89,
+    "applicationDeadline": "2026-09-13",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Social Science",
       "Management",
-      "Social Science"
+      "Medicine"
     ],
     "tags": [
       "France",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-france-8.pdf",
-    "website": "www.franceuni8.edu",
+    "website": "www.universitparis1panthonsorbonne.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "B",
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B+",
       "athletics": "B",
-      "value": "A-",
-      "campus": "B+",
-      "partyScene": "C"
+      "value": "B",
+      "campus": "B-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1277-1566",
-      "actRange": "29-36",
-      "applicationFee": 73,
+      "applicationDeadline": "January 10",
+      "satRange": "1400-1587",
+      "actRange": "28-36",
+      "applicationFee": 44,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni8.edu"
+      "admissionsWebsite": "admissions.universitparis1panthonsorbonne.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 7,
-        "total": 351
+        "title": "Best Colleges for Social Science",
+        "rank": 14,
+        "total": 182
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 3,
-        "total": 131
+        "rank": 19,
+        "total": 94
       }
     ]
   },
@@ -802,91 +807,88 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1856,
-    "students": 4786,
-    "intlPercent": 30,
-    "tuitionFrom": 51725,
-    "acceptanceRate": 10,
-    "rating": 4.2,
-    "reviews": 2960,
-    "qsRank": 828,
+    "founded": 1852,
+    "students": 13524,
+    "intlPercent": 19,
+    "tuitionFrom": 73187,
+    "acceptanceRate": 46,
+    "rating": 4.5,
+    "reviews": 768,
+    "qsRank": 69,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Management",
-      "Medicine"
+      "Medicine",
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 77,
-    "applicationDeadline": "2026-09-21",
+    "scholarships": false,
+    "employmentRate": 81,
+    "applicationDeadline": "2026-03-28",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Management",
-      "Medicine"
+      "Medicine",
+      "Management"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-france-9.pdf",
-    "website": "www.franceuni9.edu",
+    "website": "www.universitdeparispariscit.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A",
-      "diversity": "B-",
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "B+",
       "athletics": "B+",
-      "value": "B-",
+      "value": "A",
       "campus": "A",
-      "partyScene": "C"
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1337-1562",
-      "actRange": "26-36",
-      "applicationFee": 74,
+      "applicationDeadline": "January 3",
+      "satRange": "1382-1566",
+      "actRange": "28-31",
+      "applicationFee": 56,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni9.edu"
+      "admissionsWebsite": "admissions.universitdeparispariscit.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 18,
-        "total": 264
+        "title": "Best Colleges for Medicine",
+        "rank": 9,
+        "total": 155
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 5,
-        "total": 90
+        "rank": 6,
+        "total": 125
       }
     ]
   },
@@ -898,51 +900,49 @@ export const franceUniversities: University[] = [
     "city": "City 10",
     "country": "France",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1927,
-    "students": 38263,
-    "intlPercent": 37,
-    "tuitionFrom": 124017,
-    "acceptanceRate": 76,
-    "rating": 3.6,
-    "reviews": 1372,
-    "qsRank": 448,
+    "founded": 1926,
+    "students": 24505,
+    "intlPercent": 29,
+    "tuitionFrom": 40671,
+    "acceptanceRate": 60,
+    "rating": 4.5,
+    "reviews": 4307,
+    "qsRank": 354,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
+      "Engineering",
       "Arts",
-      "Science",
-      "Engineering"
+      "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-06-21",
+    "employmentRate": 89,
+    "applicationDeadline": "2026-04-26",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Engineering",
       "Arts",
-      "Science",
-      "Engineering"
+      "Science"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
@@ -951,43 +951,43 @@ export const franceUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-france-10.pdf",
-    "website": "www.franceuni10.edu",
+    "website": "www.grenoblealpesuniversity.edu",
     "grades": {
-      "overall": "A+",
+      "overall": "A",
       "academics": "A+",
-      "diversity": "A",
-      "athletics": "B+",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "C"
+      "diversity": "B",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1242-1576",
-      "actRange": "24-31",
-      "applicationFee": 78,
+      "applicationDeadline": "January 9",
+      "satRange": "1319-1584",
+      "actRange": "30-34",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni10.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.grenoblealpesuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 6,
-        "total": 196
+        "title": "Best Colleges for Engineering",
+        "rank": 89,
+        "total": 401
       },
       {
         "title": "Best Value Colleges in France",
         "rank": 13,
-        "total": 107
+        "total": 183
       }
     ]
   },
@@ -1004,14 +1004,14 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1809,
-    "students": 28991,
+    "founded": 1836,
+    "students": 19881,
     "intlPercent": 40,
-    "tuitionFrom": 40030,
-    "acceptanceRate": 55,
-    "rating": 3.6,
-    "reviews": 4697,
-    "qsRank": 652,
+    "tuitionFrom": 52514,
+    "acceptanceRate": 85,
+    "rating": 4.7,
+    "reviews": 1663,
+    "qsRank": 356,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1020,73 +1020,73 @@ export const franceUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Social Science"
+      "Social Science",
+      "Arts"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-02-27",
+    "scholarships": false,
+    "employmentRate": 83,
+    "applicationDeadline": "2026-01-24",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Social Science"
+      "Social Science",
+      "Arts"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-france-11.pdf",
-    "website": "www.franceuni11.edu",
+    "website": "www.strasbourguniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "B-",
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "B",
       "athletics": "B-",
-      "value": "A-",
-      "campus": "B-",
+      "value": "B",
+      "campus": "B",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1144-1560",
-      "actRange": "30-34",
-      "applicationFee": 67,
+      "applicationDeadline": "January 10",
+      "satRange": "1330-1477",
+      "actRange": "30-33",
+      "applicationFee": 73,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni11.edu"
+      "admissionsWebsite": "admissions.strasbourguniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 24,
-        "total": 298
+        "title": "Best Colleges for Social Science",
+        "rank": 74,
+        "total": 303
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 6,
-        "total": 75
+        "rank": 16,
+        "total": 178
       }
     ]
   },
@@ -1098,94 +1098,93 @@ export const franceUniversities: University[] = [
     "city": "City 12",
     "country": "France",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1947,
-    "students": 29697,
-    "intlPercent": 7,
-    "tuitionFrom": 120532,
-    "acceptanceRate": 85,
-    "rating": 5,
-    "reviews": 4992,
-    "qsRank": 353,
+    "founded": 1800,
+    "students": 2067,
+    "intlPercent": 36,
+    "tuitionFrom": 9215,
+    "acceptanceRate": 44,
+    "rating": 4.9,
+    "reviews": 1929,
+    "qsRank": 160,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management",
-      "Engineering"
+      "Social Science",
+      "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 84,
-    "applicationDeadline": "2026-01-13",
+    "employmentRate": 76,
+    "applicationDeadline": "2026-03-28",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Engineering"
+      "Social Science",
+      "Medicine"
     ],
     "tags": [
       "France",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-france-12.pdf",
-    "website": "www.franceuni12.edu",
+    "website": "www.aixmarseilleuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B-",
-      "athletics": "C+",
-      "value": "B-",
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "A-",
+      "value": "A+",
       "campus": "A",
-      "partyScene": "C+"
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 5",
-      "satRange": "1212-1426",
-      "actRange": "26-33",
-      "applicationFee": 81,
+      "satRange": "1393-1455",
+      "actRange": "28-35",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni12.edu"
+      "admissionsWebsite": "admissions.aixmarseilleuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 36,
-        "total": 152
+        "title": "Best Colleges for Social Science",
+        "rank": 51,
+        "total": 470
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 10,
-        "total": 100
+        "rank": 6,
+        "total": 51
       }
     ]
   },
@@ -1202,14 +1201,14 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1942,
-    "students": 25335,
-    "intlPercent": 47,
-    "tuitionFrom": 83020,
-    "acceptanceRate": 38,
-    "rating": 3.5,
-    "reviews": 126,
-    "qsRank": 237,
+    "founded": 1818,
+    "students": 3471,
+    "intlPercent": 25,
+    "tuitionFrom": 11678,
+    "acceptanceRate": 68,
+    "rating": 4.8,
+    "reviews": 3214,
+    "qsRank": 488,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1218,45 +1217,45 @@ export const franceUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Engineering",
-      "Management"
+      "Management",
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-03-23",
+    "employmentRate": 93,
+    "applicationDeadline": "2026-04-24",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Management"
+      "Management",
+      "Medicine"
     ],
     "tags": [
       "France",
-      "Engineering"
+      "Management"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-france-13.pdf",
-    "website": "www.franceuni13.edu",
+    "website": "www.bordeauxuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B+",
-      "athletics": "B+",
+      "overall": "B",
+      "academics": "B+",
+      "diversity": "B-",
+      "athletics": "B",
       "value": "A-",
-      "campus": "B+",
-      "partyScene": "B-"
+      "campus": "A-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Campus city",
@@ -1266,25 +1265,25 @@ export const franceUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1233-1548",
-      "actRange": "28-31",
-      "applicationFee": 61,
+      "applicationDeadline": "January 5",
+      "satRange": "1366-1582",
+      "actRange": "28-32",
+      "applicationFee": 67,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni13.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.bordeauxuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 38,
-        "total": 160
+        "title": "Best Colleges for Management",
+        "rank": 489,
+        "total": 248
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 13,
-        "total": 191
+        "rank": 19,
+        "total": 184
       }
     ]
   },
@@ -1301,88 +1300,89 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1975,
-    "students": 7994,
-    "intlPercent": 47,
-    "tuitionFrom": 10773,
-    "acceptanceRate": 19,
-    "rating": 5,
-    "reviews": 1050,
-    "qsRank": 148,
+    "founded": 1834,
+    "students": 16192,
+    "intlPercent": 45,
+    "tuitionFrom": 9047,
+    "acceptanceRate": 52,
+    "rating": 4.1,
+    "reviews": 4792,
+    "qsRank": 500,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Science",
-      "Arts"
+      "Medicine",
+      "Management",
+      "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-06-18",
+    "employmentRate": 72,
+    "applicationDeadline": "2026-09-12",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Arts"
+      "Medicine",
+      "Management",
+      "Engineering"
     ],
     "tags": [
       "France",
-      "Science"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-france-14.pdf",
-    "website": "www.franceuni14.edu",
+    "website": "www.montpellieruniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A+",
+      "overall": "B-",
+      "academics": "A-",
       "diversity": "C+",
-      "athletics": "C",
-      "value": "A-",
+      "athletics": "B-",
+      "value": "B+",
       "campus": "B",
       "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1111-1415",
-      "actRange": "30-31",
-      "applicationFee": 84,
+      "applicationDeadline": "January 2",
+      "satRange": "1388-1562",
+      "actRange": "29-34",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni14.edu"
+      "admissionsWebsite": "admissions.montpellieruniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 23,
-        "total": 367
+        "title": "Best Colleges for Medicine",
+        "rank": 13,
+        "total": 254
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 1,
-        "total": 124
+        "rank": 13,
+        "total": 147
       }
     ]
   },
@@ -1399,15 +1399,16 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1900,
-    "students": 32327,
-    "intlPercent": 36,
-    "tuitionFrom": 61114,
-    "acceptanceRate": 35,
-    "rating": 4.6,
-    "reviews": 3441,
-    "qsRank": 840,
+    "founded": 1818,
+    "students": 14770,
+    "intlPercent": 12,
+    "tuitionFrom": 12654,
+    "acceptanceRate": 31,
+    "rating": 4.3,
+    "reviews": 2599,
+    "qsRank": 76,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -1416,71 +1417,71 @@ export const franceUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Engineering"
+      "Science",
+      "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-07-22",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-01-12",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Engineering"
+      "Science",
+      "Arts"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-france-15.pdf",
-    "website": "www.franceuni15.edu",
+    "website": "www.claudebernarduniversitylyon1.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
+      "overall": "A+",
+      "academics": "A+",
       "diversity": "A",
       "athletics": "A-",
       "value": "A+",
-      "campus": "C+",
-      "partyScene": "C"
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1176-1574",
-      "actRange": "25-31",
-      "applicationFee": 40,
+      "applicationDeadline": "January 13",
+      "satRange": "1376-1492",
+      "actRange": "29-33",
+      "applicationFee": 42,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni15.edu"
+      "admissionsWebsite": "admissions.claudebernarduniversitylyon1.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 47,
-        "total": 425
+        "title": "Best Colleges for Science",
+        "rank": 71,
+        "total": 263
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 6,
-        "total": 68
+        "rank": 11,
+        "total": 120
       }
     ]
   },
@@ -1492,19 +1493,19 @@ export const franceUniversities: University[] = [
     "city": "City 16",
     "country": "France",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1971,
-    "students": 4176,
-    "intlPercent": 15,
-    "tuitionFrom": 88167,
-    "acceptanceRate": 22,
-    "rating": 3.5,
-    "reviews": 772,
-    "qsRank": 949,
+    "founded": 1992,
+    "students": 32845,
+    "intlPercent": 24,
+    "tuitionFrom": 7850,
+    "acceptanceRate": 69,
+    "rating": 4.6,
+    "reviews": 722,
+    "qsRank": 441,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1512,24 +1513,22 @@ export const franceUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Engineering"
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 95,
-    "applicationDeadline": "2026-05-27",
+    "employmentRate": 90,
+    "applicationDeadline": "2026-01-20",
     "highlights": [
       "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Engineering"
+      "Arts"
     ],
     "tags": [
       "France",
@@ -1537,48 +1536,48 @@ export const franceUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-france-16.pdf",
-    "website": "www.franceuni16.edu",
+    "website": "www.toulouse1universitycapitole.edu",
     "grades": {
       "overall": "B",
       "academics": "A-",
-      "diversity": "B+",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "B",
-      "partyScene": "B+"
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1271-1544",
-      "actRange": "24-35",
-      "applicationFee": 78,
+      "applicationDeadline": "January 14",
+      "satRange": "1339-1429",
+      "actRange": "29-34",
+      "applicationFee": 52,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni16.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.toulouse1universitycapitole.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Arts",
-        "rank": 38,
-        "total": 203
+        "rank": 69,
+        "total": 205
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 6,
-        "total": 83
+        "rank": 3,
+        "total": 182
       }
     ]
   },
@@ -1595,85 +1594,88 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1992,
-    "students": 15755,
-    "intlPercent": 15,
-    "tuitionFrom": 130445,
-    "acceptanceRate": 45,
+    "founded": 1998,
+    "students": 23441,
+    "intlPercent": 22,
+    "tuitionFrom": 55850,
+    "acceptanceRate": 31,
     "rating": 4.6,
-    "reviews": 556,
-    "qsRank": 462,
+    "reviews": 103,
+    "qsRank": 137,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering"
+      "Arts",
+      "Management"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-09-22",
+    "employmentRate": 98,
+    "applicationDeadline": "2026-05-13",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering"
+      "Arts",
+      "Management"
     ],
     "tags": [
       "France",
-      "Engineering"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-france-17.pdf",
-    "website": "www.franceuni17.edu",
+    "website": "www.lilleuniversity.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "A",
-      "campus": "B",
-      "partyScene": "B"
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1156-1582",
-      "actRange": "28-34",
-      "applicationFee": 65,
+      "applicationDeadline": "January 1",
+      "satRange": "1350-1444",
+      "actRange": "28-33",
+      "applicationFee": 63,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni17.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.lilleuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 27,
-        "total": 190
+        "title": "Best Colleges for Arts",
+        "rank": 66,
+        "total": 174
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 12,
-        "total": 170
+        "rank": 3,
+        "total": 168
       }
     ]
   },
@@ -1690,116 +1692,18 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1992,
-    "students": 15447,
-    "intlPercent": 8,
-    "tuitionFrom": 28965,
-    "acceptanceRate": 34,
-    "rating": 4.3,
-    "reviews": 4077,
-    "qsRank": 253,
+    "founded": 1852,
+    "students": 20066,
+    "intlPercent": 35,
+    "tuitionFrom": 4599,
+    "acceptanceRate": 64,
+    "rating": 4.6,
+    "reviews": 1987,
+    "qsRank": 371,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Medicine",
-      "Arts",
-      "Social Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": false,
-    "employmentRate": 81,
-    "applicationDeadline": "2026-07-18",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Arts",
-      "Social Science"
-    ],
-    "tags": [
-      "France",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "EmSAT",
-        "minimumScore": "1250"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-france-18.pdf",
-    "website": "www.franceuni18.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B+",
-      "athletics": "B",
-      "value": "B+",
-      "campus": "A-",
-      "partyScene": "B"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1232-1519",
-      "actRange": "25-34",
-      "applicationFee": 59,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni18.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 29,
-        "total": 360
-      },
-      {
-        "title": "Best Value Colleges in France",
-        "rank": 3,
-        "total": 132
-      }
-    ]
-  },
-  {
-    "id": "u-france-19",
-    "slug": "nantes-university",
-    "name": "Nantes University",
-    "shortName": "Nantes Uni",
-    "city": "City 19",
-    "country": "France",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1994,
-    "students": 21320,
-    "intlPercent": 40,
-    "tuitionFrom": 94120,
-    "acceptanceRate": 76,
-    "rating": 4.7,
-    "reviews": 3853,
-    "qsRank": 859,
-    "degreeLevels": [
-      "Bachelor's"
     ],
     "languages": [
       "English"
@@ -1807,21 +1711,23 @@ export const franceUniversities: University[] = [
     "campusSetting": "Campus city",
     "topFields": [
       "Engineering",
-      "Management"
+      "Science",
+      "Arts"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 99,
-    "applicationDeadline": "2026-07-25",
+    "employmentRate": 89,
+    "applicationDeadline": "2026-09-21",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Engineering",
-      "Management"
+      "Science",
+      "Arts"
     ],
     "tags": [
       "France",
@@ -1833,19 +1739,19 @@ export const franceUniversities: University[] = [
         "minimumScore": "80"
       }
     ],
-    "cdsLink": "https://example.com/cds-france-19.pdf",
-    "website": "www.franceuni19.edu",
+    "cdsLink": "https://example.com/cds-france-18.pdf",
+    "website": "www.rennes1university.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "B-",
-      "partyScene": "C+"
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "B-",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
@@ -1853,24 +1759,122 @@ export const franceUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 7",
-      "satRange": "1225-1439",
-      "actRange": "26-34",
-      "applicationFee": 43,
+      "satRange": "1304-1420",
+      "actRange": "28-34",
+      "applicationFee": 66,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni19.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.rennes1university.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 25,
-        "total": 234
+        "rank": 256,
+        "total": 455
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 7,
-        "total": 79
+        "rank": 17,
+        "total": 155
+      }
+    ]
+  },
+  {
+    "id": "u-france-19",
+    "slug": "nantes-university",
+    "name": "Nantes University",
+    "shortName": "Nantes Uni",
+    "city": "City 19",
+    "country": "France",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1918,
+    "students": 13217,
+    "intlPercent": 22,
+    "tuitionFrom": 45559,
+    "acceptanceRate": 85,
+    "rating": 4.3,
+    "reviews": 2008,
+    "qsRank": 248,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Campus city",
+    "topFields": [
+      "Arts",
+      "Medicine"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 98,
+    "applicationDeadline": "2026-04-27",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Medicine"
+    ],
+    "tags": [
+      "France",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-france-19.pdf",
+    "website": "www.nantesuniversity.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A-",
+      "diversity": "A-",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B+",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 6",
+      "satRange": "1312-1472",
+      "actRange": "29-36",
+      "applicationFee": 71,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.nantesuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 39,
+        "total": 303
+      },
+      {
+        "title": "Best Value Colleges in France",
+        "rank": 2,
+        "total": 102
       }
     ]
   },
@@ -1882,142 +1886,47 @@ export const franceUniversities: University[] = [
     "city": "City 20",
     "country": "France",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1931,
-    "students": 9022,
-    "intlPercent": 12,
-    "tuitionFrom": 93419,
-    "acceptanceRate": 78,
-    "rating": 4.1,
-    "reviews": 820,
-    "qsRank": 65,
+    "founded": 1899,
+    "students": 7081,
+    "intlPercent": 10,
+    "tuitionFrom": 53454,
+    "acceptanceRate": 42,
+    "rating": 4.8,
+    "reviews": 4997,
+    "qsRank": 80,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Science",
-      "Engineering"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-03-20",
-    "highlights": [
-      "Top ranked in Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Science",
-      "Engineering"
-    ],
-    "tags": [
-      "France",
-      "Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-france-20.pdf",
-    "website": "www.franceuni20.edu",
-    "grades": {
-      "overall": "A+",
-      "academics": "A",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "C+"
-    },
-    "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1357-1486",
-      "actRange": "25-36",
-      "applicationFee": 46,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni20.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Science",
-        "rank": 46,
-        "total": 131
-      },
-      {
-        "title": "Best Value Colleges in France",
-        "rank": 5,
-        "total": 74
-      }
-    ]
-  },
-  {
-    "id": "u-france-21",
-    "slug": "c-te-d-azur-university",
-    "name": "Côte d'Azur University",
-    "shortName": "Côte Uni",
-    "city": "City 21",
-    "country": "France",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1986,
-    "students": 2738,
-    "intlPercent": 23,
-    "tuitionFrom": 124570,
-    "acceptanceRate": 55,
-    "rating": 3.8,
-    "reviews": 4864,
-    "qsRank": 572,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
       "Management",
-      "Medicine"
+      "Medicine",
+      "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-08-27",
+    "employmentRate": 90,
+    "applicationDeadline": "2026-01-27",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Medicine"
+      "Medicine",
+      "Engineering"
     ],
     "tags": [
       "France",
@@ -2029,19 +1938,19 @@ export const franceUniversities: University[] = [
         "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-france-21.pdf",
-    "website": "www.franceuni21.edu",
+    "cdsLink": "https://example.com/cds-france-20.pdf",
+    "website": "www.lorraineuniversity.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A-",
       "academics": "A",
       "diversity": "B+",
-      "athletics": "B-",
-      "value": "A",
+      "athletics": "A-",
+      "value": "A+",
       "campus": "B+",
-      "partyScene": "C+"
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
@@ -2049,24 +1958,121 @@ export const franceUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 2",
-      "satRange": "1246-1443",
-      "actRange": "25-35",
-      "applicationFee": 77,
+      "satRange": "1386-1464",
+      "actRange": "28-34",
+      "applicationFee": 50,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni21.edu"
+      "admissionsWebsite": "admissions.lorraineuniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 7,
-        "total": 363
+        "rank": 18,
+        "total": 114
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 13,
-        "total": 144
+        "rank": 6,
+        "total": 90
+      }
+    ]
+  },
+  {
+    "id": "u-france-21",
+    "slug": "c-te-d-azur-university",
+    "name": "Côte d'Azur University",
+    "shortName": "Côte Uni",
+    "city": "City 21",
+    "country": "France",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1824,
+    "students": 11907,
+    "intlPercent": 10,
+    "tuitionFrom": 57171,
+    "acceptanceRate": 68,
+    "rating": 4.4,
+    "reviews": 1800,
+    "qsRank": 326,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Science"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 99,
+    "applicationDeadline": "2026-02-19",
+    "highlights": [
+      "Top ranked in Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Science"
+    ],
+    "tags": [
+      "France",
+      "Science"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-france-21.pdf",
+    "website": "www.ctedazuruniversity.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "B",
+      "value": "B+",
+      "campus": "B-",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 15",
+      "satRange": "1320-1595",
+      "actRange": "28-33",
+      "applicationFee": 87,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.ctedazuruniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Science",
+        "rank": 83,
+        "total": 132
+      },
+      {
+        "title": "Best Value Colleges in France",
+        "rank": 7,
+        "total": 187
       }
     ]
   },
@@ -2083,87 +2089,88 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1860,
-    "students": 35293,
-    "intlPercent": 18,
-    "tuitionFrom": 28270,
-    "acceptanceRate": 77,
-    "rating": 3.9,
-    "reviews": 1977,
-    "qsRank": 40,
+    "founded": 1867,
+    "students": 38434,
+    "intlPercent": 24,
+    "tuitionFrom": 14309,
+    "acceptanceRate": 49,
+    "rating": 4.1,
+    "reviews": 4120,
+    "qsRank": 78,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Engineering",
-      "Science"
+      "Science",
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-08-28",
+    "employmentRate": 71,
+    "applicationDeadline": "2026-07-18",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Science"
+      "Science",
+      "Arts"
     ],
     "tags": [
       "France",
-      "Engineering"
+      "Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-france-22.pdf",
-    "website": "www.franceuni22.edu",
+    "website": "www.clermontauvergneuniversity.edu",
     "grades": {
-      "overall": "A",
-      "academics": "A",
-      "diversity": "B-",
-      "athletics": "C",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "B"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1314-1485",
-      "actRange": "24-31",
-      "applicationFee": 59,
+      "applicationDeadline": "January 6",
+      "satRange": "1324-1553",
+      "actRange": "30-36",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni22.edu"
+      "admissionsWebsite": "admissions.clermontauvergneuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 2,
-        "total": 141
+        "title": "Best Colleges for Science",
+        "rank": 55,
+        "total": 274
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 13,
-        "total": 145
+        "rank": 19,
+        "total": 109
       }
     ]
   },
@@ -2180,14 +2187,14 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1911,
-    "students": 26774,
-    "intlPercent": 9,
-    "tuitionFrom": 131585,
-    "acceptanceRate": 23,
-    "rating": 4,
-    "reviews": 2006,
-    "qsRank": 69,
+    "founded": 1922,
+    "students": 6718,
+    "intlPercent": 7,
+    "tuitionFrom": 50675,
+    "acceptanceRate": 50,
+    "rating": 4.4,
+    "reviews": 4031,
+    "qsRank": 359,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -2196,75 +2203,71 @@ export const franceUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Medicine",
-      "Science",
-      "Engineering"
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-08-11",
+    "scholarships": false,
+    "employmentRate": 94,
+    "applicationDeadline": "2026-08-22",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Science",
-      "Engineering"
+      "Arts"
     ],
     "tags": [
       "France",
-      "Medicine"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-france-23.pdf",
-    "website": "www.franceuni23.edu",
+    "website": "www.cycergyparisuniversity.edu",
     "grades": {
       "overall": "B",
-      "academics": "A+",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "A",
-      "campus": "B-",
-      "partyScene": "C+"
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1376-1526",
-      "actRange": "25-32",
-      "applicationFee": 71,
+      "applicationDeadline": "January 6",
+      "satRange": "1301-1548",
+      "actRange": "28-36",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.franceuni23.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.cycergyparisuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 22,
-        "total": 273
+        "title": "Best Colleges for Arts",
+        "rank": 269,
+        "total": 494
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 17,
-        "total": 82
+        "rank": 16,
+        "total": 85
       }
     ]
   },
@@ -2281,16 +2284,15 @@ export const franceUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1896,
-    "students": 11873,
-    "intlPercent": 45,
-    "tuitionFrom": 28924,
-    "acceptanceRate": 13,
-    "rating": 3.7,
-    "reviews": 3122,
-    "qsRank": 936,
+    "founded": 1940,
+    "students": 17988,
+    "intlPercent": 37,
+    "tuitionFrom": 3876,
+    "acceptanceRate": 54,
+    "rating": 4.1,
+    "reviews": 56,
+    "qsRank": 377,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -2299,26 +2301,26 @@ export const franceUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Social Science",
-      "Management"
+      "Management",
+      "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-03-13",
+    "employmentRate": 98,
+    "applicationDeadline": "2026-02-22",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Management"
+      "Management",
+      "Science"
     ],
     "tags": [
       "France",
-      "Social Science"
+      "Management"
     ],
     "exams": [
       {
@@ -2327,43 +2329,43 @@ export const franceUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-france-24.pdf",
-    "website": "www.franceuni24.edu",
+    "website": "www.universityoftours.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A",
       "academics": "A+",
-      "diversity": "B-",
+      "diversity": "B",
       "athletics": "B-",
       "value": "B",
-      "campus": "B",
-      "partyScene": "C"
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1264-1524",
-      "actRange": "28-31",
-      "applicationFee": 43,
+      "applicationDeadline": "January 7",
+      "satRange": "1346-1552",
+      "actRange": "29-34",
+      "applicationFee": 40,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni24.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityoftours.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 29,
-        "total": 434
+        "title": "Best Colleges for Management",
+        "rank": 254,
+        "total": 102
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 7,
-        "total": 148
+        "rank": 15,
+        "total": 78
       }
     ]
   },
@@ -2375,49 +2377,51 @@ export const franceUniversities: University[] = [
     "city": "City 25",
     "country": "France",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1969,
-    "students": 17427,
-    "intlPercent": 36,
-    "tuitionFrom": 62331,
-    "acceptanceRate": 58,
-    "rating": 4.7,
-    "reviews": 2462,
-    "qsRank": 230,
+    "founded": 1825,
+    "students": 7369,
+    "intlPercent": 39,
+    "tuitionFrom": 9887,
+    "acceptanceRate": 33,
+    "rating": 4.9,
+    "reviews": 4336,
+    "qsRank": 96,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Science",
-      "Medicine"
+      "Social Science",
+      "Management",
+      "Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-06-11",
+    "employmentRate": 81,
+    "applicationDeadline": "2026-04-18",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Science",
-      "Medicine"
+      "Social Science",
+      "Management",
+      "Science"
     ],
     "tags": [
       "France",
-      "Arts"
+      "Social Science"
     ],
     "exams": [
       {
@@ -2426,43 +2430,43 @@ export const franceUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-france-25.pdf",
-    "website": "www.franceuni25.edu",
+    "website": "www.universityofpoitiers.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A",
       "academics": "A+",
-      "diversity": "A",
-      "athletics": "B+",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "C+"
+      "diversity": "A-",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 4",
-      "satRange": "1293-1434",
-      "actRange": "24-35",
-      "applicationFee": 81,
+      "satRange": "1371-1482",
+      "actRange": "30-34",
+      "applicationFee": 62,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.franceuni25.edu"
+      "admissionsWebsite": "admissions.universityofpoitiers.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 14,
-        "total": 321
+        "title": "Best Colleges for Social Science",
+        "rank": 96,
+        "total": 307
       },
       {
         "title": "Best Value Colleges in France",
-        "rank": 9,
-        "total": 102
+        "rank": 8,
+        "total": 127
       }
     ]
   }

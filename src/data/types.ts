@@ -6,7 +6,7 @@
  * are indicative and meant to demonstrate the product, not to be quoted as fact.
  */
 
-export type Level = "middle" | "high" | "undergrad";
+export type Level = "middle" | "high" | "undergrad" | "postgrad";
 
 export type Emirate =
   | "Abu Dhabi"

@@ -14,38 +14,38 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1861,
-    "students": 1875,
-    "intlPercent": 36,
-    "tuitionFrom": 49204,
-    "acceptanceRate": 42,
-    "rating": 4.5,
-    "reviews": 3191,
-    "qsRank": 385,
+    "founded": 1820,
+    "students": 3072,
+    "intlPercent": 21,
+    "tuitionFrom": 57898,
+    "acceptanceRate": 30,
+    "rating": 4.7,
+    "reviews": 4124,
+    "qsRank": 28,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Social Science"
+      "Social Science",
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-04-22",
+    "employmentRate": 88,
+    "applicationDeadline": "2026-01-12",
     "highlights": [
       "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science"
+      "Social Science",
+      "Medicine"
     ],
     "tags": [
       "Germany",
@@ -53,48 +53,48 @@ export const germanyUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-1.pdf",
-    "website": "www.germanyuni1.edu",
+    "website": "www.technicaluniversityofmunichtum.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A-",
-      "diversity": "A-",
-      "athletics": "B",
-      "value": "B+",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1167-1573",
-      "actRange": "26-36",
-      "applicationFee": 44,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 5",
+      "satRange": "1375-1500",
+      "actRange": "29-36",
+      "applicationFee": 49,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni1.edu"
+      "admissionsWebsite": "admissions.technicaluniversityofmunichtum.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Social Science",
-        "rank": 4,
-        "total": 414
+        "rank": 34,
+        "total": 287
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 15,
-        "total": 81
+        "rank": 9,
+        "total": 94
       }
     ]
   },
@@ -111,14 +111,14 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1962,
-    "students": 9139,
-    "intlPercent": 44,
-    "tuitionFrom": 117975,
-    "acceptanceRate": 13,
-    "rating": 4.6,
-    "reviews": 3153,
-    "qsRank": 2,
+    "founded": 1852,
+    "students": 14297,
+    "intlPercent": 28,
+    "tuitionFrom": 9223,
+    "acceptanceRate": 60,
+    "rating": 4.7,
+    "reviews": 2368,
+    "qsRank": 305,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -127,73 +127,73 @@ export const germanyUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
+      "Social Science",
       "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-08-14",
+    "scholarships": false,
+    "employmentRate": 83,
+    "applicationDeadline": "2026-07-24",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
+      "Social Science",
       "Arts"
     ],
     "tags": [
       "Germany",
-      "Engineering"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-2.pdf",
-    "website": "www.germanyuni2.edu",
+    "website": "www.ludwigmaximiliansuniversittmnchenlmu.edu",
     "grades": {
       "overall": "B",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "A-",
-      "partyScene": "C"
+      "academics": "A-",
+      "diversity": "B-",
+      "athletics": "C+",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 3",
-      "satRange": "1322-1411",
-      "actRange": "26-33",
-      "applicationFee": 63,
+      "satRange": "1312-1547",
+      "actRange": "30-32",
+      "applicationFee": 69,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni2.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.ludwigmaximiliansuniversittmnchenlmu.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 48,
-        "total": 220
+        "title": "Best Colleges for Social Science",
+        "rank": 116,
+        "total": 277
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 8,
-        "total": 100
+        "rank": 2,
+        "total": 153
       }
     ]
   },
@@ -210,14 +210,14 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1830,
-    "students": 14806,
-    "intlPercent": 11,
-    "tuitionFrom": 62712,
-    "acceptanceRate": 16,
-    "rating": 4.2,
-    "reviews": 4829,
-    "qsRank": 43,
+    "founded": 1872,
+    "students": 31922,
+    "intlPercent": 48,
+    "tuitionFrom": 61851,
+    "acceptanceRate": 50,
+    "rating": 4.7,
+    "reviews": 1063,
+    "qsRank": 122,
     "degreeLevels": [
       "Bachelor's"
     ],
@@ -227,21 +227,21 @@ export const germanyUniversities: University[] = [
     "campusSetting": "Urban",
     "topFields": [
       "Science",
-      "Arts"
+      "Social Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-09-24",
+    "employmentRate": 96,
+    "applicationDeadline": "2026-08-11",
     "highlights": [
       "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Science",
-      "Arts"
+      "Social Science"
     ],
     "tags": [
       "Germany",
@@ -249,48 +249,48 @@ export const germanyUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-3.pdf",
-    "website": "www.germanyuni3.edu",
+    "website": "www.heidelberguniversity.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B+",
-      "partyScene": "C+"
+      "overall": "A",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "A-",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1352-1479",
-      "actRange": "27-34",
-      "applicationFee": 48,
+      "applicationDeadline": "January 14",
+      "satRange": "1380-1557",
+      "actRange": "28-32",
+      "applicationFee": 40,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni3.edu"
+      "admissionsWebsite": "admissions.heidelberguniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Science",
-        "rank": 42,
-        "total": 498
+        "rank": 59,
+        "total": 434
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 20,
-        "total": 72
+        "rank": 11,
+        "total": 61
       }
     ]
   },
@@ -302,21 +302,20 @@ export const germanyUniversities: University[] = [
     "city": "City 4",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1949,
-    "students": 8549,
-    "intlPercent": 47,
-    "tuitionFrom": 110696,
-    "acceptanceRate": 10,
-    "rating": 4.2,
-    "reviews": 3250,
-    "qsRank": 208,
+    "founded": 1908,
+    "students": 32151,
+    "intlPercent": 6,
+    "tuitionFrom": 2404,
+    "acceptanceRate": 67,
+    "rating": 4.9,
+    "reviews": 1792,
+    "qsRank": 496,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -325,73 +324,71 @@ export const germanyUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
       "Engineering",
       "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-08-10",
+    "scholarships": false,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-01-28",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
       "Engineering",
       "Science"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-4.pdf",
-    "website": "www.germanyuni4.edu",
+    "website": "www.freieuniversittberlin.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A-",
-      "diversity": "C+",
-      "athletics": "A-",
-      "value": "B",
-      "campus": "B-",
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "A-",
       "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1338-1593",
-      "actRange": "27-34",
-      "applicationFee": 54,
+      "applicationDeadline": "January 13",
+      "satRange": "1300-1583",
+      "actRange": "29-31",
+      "applicationFee": 90,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni4.edu"
+      "admissionsWebsite": "admissions.freieuniversittberlin.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 4,
-        "total": 416
+        "title": "Best Colleges for Engineering",
+        "rank": 431,
+        "total": 420
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 3,
-        "total": 82
+        "rank": 19,
+        "total": 79
       }
     ]
   },
@@ -408,14 +405,14 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1805,
-    "students": 35780,
-    "intlPercent": 25,
-    "tuitionFrom": 48640,
-    "acceptanceRate": 81,
-    "rating": 4.3,
-    "reviews": 1652,
-    "qsRank": 554,
+    "founded": 1849,
+    "students": 35579,
+    "intlPercent": 5,
+    "tuitionFrom": 70824,
+    "acceptanceRate": 56,
+    "rating": 4.6,
+    "reviews": 1814,
+    "qsRank": 492,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -423,75 +420,73 @@ export const germanyUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Science",
-      "Engineering"
+      "Management",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-06-19",
+    "scholarships": false,
+    "employmentRate": 88,
+    "applicationDeadline": "2026-09-14",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Science",
-      "Engineering"
+      "Management",
+      "Science"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Management"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-5.pdf",
-    "website": "www.germanyuni5.edu",
+    "website": "www.rwthaachenuniversity.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "B+",
-      "diversity": "B+",
-      "athletics": "C",
-      "value": "B-",
+      "overall": "B+",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "C+",
+      "value": "A-",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1396-1554",
-      "actRange": "25-32",
-      "applicationFee": 43,
+      "applicationDeadline": "January 5",
+      "satRange": "1335-1429",
+      "actRange": "28-34",
+      "applicationFee": 63,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni5.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.rwthaachenuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 4,
-        "total": 197
+        "title": "Best Colleges for Management",
+        "rank": 23,
+        "total": 118
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 10,
-        "total": 135
+        "rank": 17,
+        "total": 76
       }
     ]
   },
@@ -508,87 +503,88 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1973,
-    "students": 25267,
-    "intlPercent": 23,
-    "tuitionFrom": 139801,
-    "acceptanceRate": 62,
-    "rating": 3.7,
-    "reviews": 1890,
-    "qsRank": 564,
+    "founded": 1863,
+    "students": 19378,
+    "intlPercent": 13,
+    "tuitionFrom": 1527,
+    "acceptanceRate": 49,
+    "rating": 4,
+    "reviews": 3130,
+    "qsRank": 118,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Science",
-      "Management"
+      "Social Science",
+      "Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-05-23",
+    "scholarships": false,
+    "employmentRate": 96,
+    "applicationDeadline": "2026-09-17",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Management"
+      "Social Science",
+      "Science"
     ],
     "tags": [
       "Germany",
-      "Science"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-6.pdf",
-    "website": "www.germanyuni6.edu",
+    "website": "www.humboldtuniversittzuberlin.edu",
     "grades": {
-      "overall": "A+",
+      "overall": "A",
       "academics": "A+",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B-",
-      "campus": "B",
-      "partyScene": "C"
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1240-1469",
-      "actRange": "29-31",
-      "applicationFee": 87,
+      "applicationDeadline": "January 6",
+      "satRange": "1368-1458",
+      "actRange": "28-35",
+      "applicationFee": 67,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni6.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.humboldtuniversittzuberlin.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 7,
-        "total": 174
+        "title": "Best Colleges for Social Science",
+        "rank": 72,
+        "total": 402
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 15,
-        "total": 196
+        "rank": 9,
+        "total": 200
       }
     ]
   },
@@ -600,19 +596,19 @@ export const germanyUniversities: University[] = [
     "city": "City 7",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1882,
-    "students": 7060,
-    "intlPercent": 46,
-    "tuitionFrom": 80008,
-    "acceptanceRate": 28,
-    "rating": 4.3,
-    "reviews": 1137,
-    "qsRank": 14,
+    "founded": 1852,
+    "students": 10454,
+    "intlPercent": 13,
+    "tuitionFrom": 3520,
+    "acceptanceRate": 66,
+    "rating": 4.9,
+    "reviews": 2507,
+    "qsRank": 308,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -623,21 +619,21 @@ export const germanyUniversities: University[] = [
     "campusSetting": "Suburban",
     "topFields": [
       "Arts",
-      "Medicine"
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-02-10",
+    "scholarships": false,
+    "employmentRate": 86,
+    "applicationDeadline": "2026-04-26",
     "highlights": [
       "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Arts",
-      "Medicine"
+      "Science"
     ],
     "tags": [
       "Germany",
@@ -650,43 +646,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-7.pdf",
-    "website": "www.germanyuni7.edu",
+    "website": "www.karlsruheinstituteoftechnologykit.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "A+",
-      "partyScene": "C"
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "A-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1288-1451",
-      "actRange": "28-34",
-      "applicationFee": 43,
+      "applicationDeadline": "January 2",
+      "satRange": "1345-1527",
+      "actRange": "28-36",
+      "applicationFee": 56,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni7.edu"
+      "admissionsWebsite": "admissions.karlsruheinstituteoftechnologykit.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Arts",
-        "rank": 29,
-        "total": 339
+        "rank": 121,
+        "total": 313
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 13,
-        "total": 53
+        "rank": 10,
+        "total": 174
       }
     ]
   },
@@ -698,20 +694,21 @@ export const germanyUniversities: University[] = [
     "city": "City 8",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1905,
-    "students": 37406,
-    "intlPercent": 17,
-    "tuitionFrom": 116760,
-    "acceptanceRate": 48,
-    "rating": 4.1,
-    "reviews": 1244,
-    "qsRank": 939,
+    "founded": 1939,
+    "students": 10798,
+    "intlPercent": 14,
+    "tuitionFrom": 4771,
+    "acceptanceRate": 40,
+    "rating": 4.6,
+    "reviews": 414,
+    "qsRank": 185,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -720,73 +717,71 @@ export const germanyUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Arts",
-      "Management"
+      "Engineering",
+      "Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 89,
-    "applicationDeadline": "2026-08-12",
+    "scholarships": true,
+    "employmentRate": 86,
+    "applicationDeadline": "2026-04-11",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Arts",
-      "Management"
+      "Engineering",
+      "Science"
     ],
     "tags": [
       "Germany",
-      "Social Science"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-8.pdf",
-    "website": "www.germanyuni8.edu",
+    "website": "www.technischeuniversittberlintuberlin.edu",
     "grades": {
-      "overall": "A",
-      "academics": "B",
-      "diversity": "C+",
-      "athletics": "C",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1215-1568",
-      "actRange": "29-31",
-      "applicationFee": 60,
+      "applicationDeadline": "January 7",
+      "satRange": "1302-1428",
+      "actRange": "30-35",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni8.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.technischeuniversittberlintuberlin.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 36,
-        "total": 406
+        "title": "Best Colleges for Engineering",
+        "rank": 70,
+        "total": 147
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 12,
-        "total": 77
+        "rank": 18,
+        "total": 89
       }
     ]
   },
@@ -798,21 +793,20 @@ export const germanyUniversities: University[] = [
     "city": "City 9",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1931,
-    "students": 11965,
-    "intlPercent": 38,
-    "tuitionFrom": 70312,
-    "acceptanceRate": 78,
-    "rating": 3.8,
-    "reviews": 3580,
-    "qsRank": 533,
+    "founded": 1923,
+    "students": 32104,
+    "intlPercent": 25,
+    "tuitionFrom": 4092,
+    "acceptanceRate": 55,
+    "rating": 4.5,
+    "reviews": 2353,
+    "qsRank": 280,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -821,26 +815,26 @@ export const germanyUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Science"
+      "Science",
+      "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-07-12",
+    "employmentRate": 81,
+    "applicationDeadline": "2026-06-23",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Science"
+      "Science",
+      "Engineering"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
@@ -849,43 +843,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-9.pdf",
-    "website": "www.germanyuni9.edu",
+    "website": "www.albertludwigsuniversitaetfreiburg.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "A-",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "B+",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1324-1472",
-      "actRange": "25-36",
-      "applicationFee": 47,
+      "applicationDeadline": "January 11",
+      "satRange": "1366-1505",
+      "actRange": "29-36",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni9.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.albertludwigsuniversitaetfreiburg.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 35,
-        "total": 134
+        "title": "Best Colleges for Science",
+        "rank": 89,
+        "total": 216
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 12,
-        "total": 98
+        "rank": 13,
+        "total": 129
       }
     ]
   },
@@ -897,47 +891,49 @@ export const germanyUniversities: University[] = [
     "city": "City 10",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1961,
-    "students": 2253,
-    "intlPercent": 26,
-    "tuitionFrom": 20498,
-    "acceptanceRate": 55,
+    "founded": 2000,
+    "students": 34162,
+    "intlPercent": 50,
+    "tuitionFrom": 6044,
+    "acceptanceRate": 60,
     "rating": 5,
-    "reviews": 3712,
-    "qsRank": 452,
+    "reviews": 782,
+    "qsRank": 399,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Social Science"
+      "Engineering",
+      "Management"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 91,
-    "applicationDeadline": "2026-04-12",
+    "employmentRate": 95,
+    "applicationDeadline": "2026-07-28",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Social Science"
+      "Engineering",
+      "Management"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
@@ -946,43 +942,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-10.pdf",
-    "website": "www.germanyuni10.edu",
+    "website": "www.universityofhamburg.edu",
     "grades": {
-      "overall": "B",
+      "overall": "B+",
       "academics": "A-",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C"
+      "diversity": "B+",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B+",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1303-1560",
-      "actRange": "26-33",
-      "applicationFee": 59,
+      "applicationDeadline": "January 5",
+      "satRange": "1317-1534",
+      "actRange": "29-31",
+      "applicationFee": 54,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni10.edu"
+      "admissionsWebsite": "admissions.universityofhamburg.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 42,
-        "total": 268
+        "title": "Best Colleges for Engineering",
+        "rank": 69,
+        "total": 368
       },
       {
         "title": "Best Value Colleges in Germany",
         "rank": 11,
-        "total": 168
+        "total": 114
       }
     ]
   },
@@ -999,14 +995,14 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1863,
-    "students": 35145,
-    "intlPercent": 6,
-    "tuitionFrom": 62981,
-    "acceptanceRate": 60,
-    "rating": 3.7,
-    "reviews": 1283,
-    "qsRank": 63,
+    "founded": 1981,
+    "students": 37147,
+    "intlPercent": 42,
+    "tuitionFrom": 10034,
+    "acceptanceRate": 75,
+    "rating": 4.8,
+    "reviews": 2783,
+    "qsRank": 251,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1017,71 +1013,71 @@ export const germanyUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Medicine",
+      "Science",
       "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-04-28",
+    "scholarships": false,
+    "employmentRate": 85,
+    "applicationDeadline": "2026-09-17",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
+      "Science",
       "Engineering"
     ],
     "tags": [
       "Germany",
-      "Medicine"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-11.pdf",
-    "website": "www.germanyuni11.edu",
+    "website": "www.universityoftbingen.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B-",
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "C+",
+      "value": "B+",
       "campus": "B",
-      "partyScene": "B"
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
       "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1148-1542",
-      "actRange": "27-34",
-      "applicationFee": 85,
+      "applicationDeadline": "January 11",
+      "satRange": "1319-1412",
+      "actRange": "29-34",
+      "applicationFee": 61,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni11.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityoftbingen.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 48,
-        "total": 136
+        "title": "Best Colleges for Science",
+        "rank": 77,
+        "total": 210
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 11,
-        "total": 185
+        "rank": 7,
+        "total": 149
       }
     ]
   },
@@ -1093,19 +1089,19 @@ export const germanyUniversities: University[] = [
     "city": "City 12",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1891,
-    "students": 38483,
-    "intlPercent": 11,
-    "tuitionFrom": 125737,
-    "acceptanceRate": 23,
-    "rating": 4.5,
-    "reviews": 4485,
-    "qsRank": 740,
+    "founded": 1848,
+    "students": 32736,
+    "intlPercent": 42,
+    "tuitionFrom": 10838,
+    "acceptanceRate": 56,
+    "rating": 4.2,
+    "reviews": 231,
+    "qsRank": 433,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1116,71 +1112,69 @@ export const germanyUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Science",
-      "Medicine"
+      "Social Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-09-26",
+    "employmentRate": 80,
+    "applicationDeadline": "2026-03-17",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Medicine"
+      "Social Science"
     ],
     "tags": [
       "Germany",
-      "Science"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-12.pdf",
-    "website": "www.germanyuni12.edu",
+    "website": "www.universityofbonn.edu",
     "grades": {
-      "overall": "A",
-      "academics": "B+",
+      "overall": "B+",
+      "academics": "A+",
       "diversity": "A-",
-      "athletics": "B-",
+      "athletics": "B",
       "value": "A-",
-      "campus": "C+",
-      "partyScene": "C"
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1133-1449",
-      "actRange": "29-32",
-      "applicationFee": 67,
+      "applicationDeadline": "January 12",
+      "satRange": "1310-1501",
+      "actRange": "30-32",
+      "applicationFee": 56,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni12.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofbonn.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 48,
-        "total": 377
+        "title": "Best Colleges for Social Science",
+        "rank": 433,
+        "total": 113
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 18,
-        "total": 127
+        "rank": 12,
+        "total": 99
       }
     ]
   },
@@ -1197,42 +1191,45 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1936,
-    "students": 35924,
-    "intlPercent": 12,
-    "tuitionFrom": 139911,
-    "acceptanceRate": 19,
-    "rating": 4.2,
-    "reviews": 1361,
-    "qsRank": 430,
+    "founded": 1946,
+    "students": 35574,
+    "intlPercent": 18,
+    "tuitionFrom": 3402,
+    "acceptanceRate": 52,
+    "rating": 4.3,
+    "reviews": 2854,
+    "qsRank": 304,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Social Science"
+      "Engineering",
+      "Medicine",
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 96,
-    "applicationDeadline": "2026-03-10",
+    "scholarships": true,
+    "employmentRate": 85,
+    "applicationDeadline": "2026-05-19",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Social Science"
+      "Engineering",
+      "Medicine",
+      "Management"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
@@ -1241,43 +1238,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-13.pdf",
-    "website": "www.germanyuni13.edu",
+    "website": "www.universityofgttingen.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A",
-      "diversity": "C+",
-      "athletics": "B",
-      "value": "B-",
-      "campus": "B",
-      "partyScene": "C+"
+      "diversity": "B+",
+      "athletics": "B-",
+      "value": "B+",
+      "campus": "B-",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1229-1510",
-      "actRange": "29-35",
-      "applicationFee": 85,
+      "applicationDeadline": "January 9",
+      "satRange": "1365-1457",
+      "actRange": "30-34",
+      "applicationFee": 48,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni13.edu"
+      "admissionsWebsite": "admissions.universityofgttingen.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 2,
-        "total": 474
+        "title": "Best Colleges for Engineering",
+        "rank": 122,
+        "total": 359
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 2,
-        "total": 60
+        "rank": 15,
+        "total": 185
       }
     ]
   },
@@ -1294,43 +1291,42 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1921,
-    "students": 25853,
-    "intlPercent": 43,
-    "tuitionFrom": 78425,
-    "acceptanceRate": 12,
-    "rating": 4.7,
-    "reviews": 751,
-    "qsRank": 197,
+    "founded": 1857,
+    "students": 32289,
+    "intlPercent": 28,
+    "tuitionFrom": 43379,
+    "acceptanceRate": 73,
+    "rating": 4.6,
+    "reviews": 3452,
+    "qsRank": 221,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Social Science",
-      "Science"
+      "Science",
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 87,
-    "applicationDeadline": "2026-06-19",
+    "employmentRate": 72,
+    "applicationDeadline": "2026-04-11",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Science"
+      "Science",
+      "Engineering"
     ],
     "tags": [
       "Germany",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
@@ -1339,43 +1335,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-14.pdf",
-    "website": "www.germanyuni14.edu",
+    "website": "www.universityoffrankfurt.edu",
     "grades": {
-      "overall": "B-",
+      "overall": "A-",
       "academics": "B+",
-      "diversity": "B",
-      "athletics": "C+",
-      "value": "A",
+      "diversity": "B-",
+      "athletics": "B+",
+      "value": "B",
       "campus": "B-",
-      "partyScene": "B-"
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1124-1485",
-      "actRange": "25-31",
-      "applicationFee": 53,
+      "applicationDeadline": "January 7",
+      "satRange": "1335-1437",
+      "actRange": "29-33",
+      "applicationFee": 86,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni14.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityoffrankfurt.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 31,
-        "total": 132
+        "title": "Best Colleges for Science",
+        "rank": 137,
+        "total": 192
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 14,
-        "total": 177
+        "rank": 12,
+        "total": 101
       }
     ]
   },
@@ -1392,61 +1388,60 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1988,
-    "students": 36103,
-    "intlPercent": 48,
-    "tuitionFrom": 145277,
-    "acceptanceRate": 31,
-    "rating": 3.8,
-    "reviews": 4315,
-    "qsRank": 802,
+    "founded": 1993,
+    "students": 38010,
+    "intlPercent": 23,
+    "tuitionFrom": 43981,
+    "acceptanceRate": 79,
+    "rating": 4.2,
+    "reviews": 2094,
+    "qsRank": 407,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Management",
-      "Engineering",
-      "Medicine"
+      "Arts",
+      "Management"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-03-20",
+    "employmentRate": 81,
+    "applicationDeadline": "2026-09-22",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Engineering",
-      "Medicine"
+      "Arts",
+      "Management"
     ],
     "tags": [
       "Germany",
-      "Management"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-15.pdf",
-    "website": "www.germanyuni15.edu",
+    "website": "www.universityofstuttgart.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "C+",
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "B-",
+      "athletics": "B",
       "value": "B",
-      "campus": "C+",
-      "partyScene": "B+"
+      "campus": "B+",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Campus city",
@@ -1456,25 +1451,25 @@ export const germanyUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1356-1492",
-      "actRange": "27-36",
-      "applicationFee": 55,
+      "applicationDeadline": "January 10",
+      "satRange": "1369-1531",
+      "actRange": "28-33",
+      "applicationFee": 40,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni15.edu"
+      "admissionsWebsite": "admissions.universityofstuttgart.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 8,
-        "total": 414
+        "title": "Best Colleges for Arts",
+        "rank": 384,
+        "total": 117
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 6,
-        "total": 111
+        "rank": 4,
+        "total": 70
       }
     ]
   },
@@ -1491,44 +1486,45 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1884,
-    "students": 2564,
-    "intlPercent": 46,
-    "tuitionFrom": 135914,
-    "acceptanceRate": 38,
-    "rating": 5,
-    "reviews": 1905,
-    "qsRank": 488,
+    "founded": 1816,
+    "students": 3087,
+    "intlPercent": 33,
+    "tuitionFrom": 39654,
+    "acceptanceRate": 60,
+    "rating": 4.7,
+    "reviews": 1038,
+    "qsRank": 383,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
+      "Arts",
       "Social Science",
-      "Medicine"
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 76,
-    "applicationDeadline": "2026-05-24",
+    "scholarships": false,
+    "employmentRate": 97,
+    "applicationDeadline": "2026-05-27",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Arts",
       "Social Science",
-      "Medicine"
+      "Engineering"
     ],
     "tags": [
       "Germany",
-      "Social Science"
+      "Arts"
     ],
     "exams": [
       {
@@ -1537,43 +1533,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-16.pdf",
-    "website": "www.germanyuni16.edu",
+    "website": "www.technischeuniversittdresden.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "A+",
-      "diversity": "C+",
-      "athletics": "C",
-      "value": "A+",
-      "campus": "C+",
-      "partyScene": "B"
+      "diversity": "B-",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B+",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 6",
-      "satRange": "1162-1546",
-      "actRange": "25-35",
-      "applicationFee": 58,
+      "satRange": "1331-1581",
+      "actRange": "28-31",
+      "applicationFee": 79,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni16.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.technischeuniversittdresden.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 10,
-        "total": 166
+        "title": "Best Colleges for Arts",
+        "rank": 53,
+        "total": 252
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 20,
-        "total": 138
+        "rank": 7,
+        "total": 98
       }
     ]
   },
@@ -1585,47 +1581,48 @@ export const germanyUniversities: University[] = [
     "city": "City 17",
     "country": "Germany",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1874,
-    "students": 34285,
-    "intlPercent": 42,
-    "tuitionFrom": 106315,
-    "acceptanceRate": 41,
-    "rating": 3.9,
-    "reviews": 1958,
-    "qsRank": 563,
+    "founded": 1966,
+    "students": 12733,
+    "intlPercent": 12,
+    "tuitionFrom": 69847,
+    "acceptanceRate": 73,
+    "rating": 5,
+    "reviews": 4668,
+    "qsRank": 343,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Management",
-      "Arts"
+      "Social Science",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 76,
-    "applicationDeadline": "2026-03-10",
+    "scholarships": false,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-09-20",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Arts"
+      "Social Science",
+      "Science"
     ],
     "tags": [
       "Germany",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
@@ -1634,43 +1631,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-17.pdf",
-    "website": "www.germanyuni17.edu",
+    "website": "www.universityoferlangennuremberg.edu",
     "grades": {
       "overall": "A",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "C"
+      "academics": "B+",
+      "diversity": "B",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1117-1585",
-      "actRange": "26-33",
-      "applicationFee": 66,
+      "applicationDeadline": "January 3",
+      "satRange": "1398-1564",
+      "actRange": "30-31",
+      "applicationFee": 74,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni17.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityoferlangennuremberg.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 9,
-        "total": 106
+        "title": "Best Colleges for Social Science",
+        "rank": 219,
+        "total": 329
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 15,
-        "total": 194
+        "rank": 10,
+        "total": 84
       }
     ]
   },
@@ -1687,44 +1684,44 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1996,
-    "students": 15192,
-    "intlPercent": 10,
-    "tuitionFrom": 9503,
-    "acceptanceRate": 19,
-    "rating": 4.3,
-    "reviews": 1782,
-    "qsRank": 156,
+    "founded": 1977,
+    "students": 22281,
+    "intlPercent": 37,
+    "tuitionFrom": 5197,
+    "acceptanceRate": 50,
+    "rating": 5,
+    "reviews": 2810,
+    "qsRank": 256,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Management",
+      "Medicine",
+      "Science",
       "Arts"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-08-18",
+    "employmentRate": 77,
+    "applicationDeadline": "2026-09-13",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
+      "Medicine",
+      "Science",
       "Arts"
     ],
     "tags": [
       "Germany",
-      "Management"
+      "Medicine"
     ],
     "exams": [
       {
@@ -1733,43 +1730,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-18.pdf",
-    "website": "www.germanyuni18.edu",
+    "website": "www.universityofmnster.edu",
     "grades": {
-      "overall": "A",
-      "academics": "B+",
-      "diversity": "C+",
-      "athletics": "C+",
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "B-",
       "value": "B",
-      "campus": "C+",
-      "partyScene": "C+"
+      "campus": "B",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1166-1455",
-      "actRange": "27-34",
-      "applicationFee": 51,
+      "applicationDeadline": "January 9",
+      "satRange": "1344-1459",
+      "actRange": "28-31",
+      "applicationFee": 49,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni18.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofmnster.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 49,
-        "total": 412
+        "title": "Best Colleges for Medicine",
+        "rank": 59,
+        "total": 206
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 6,
-        "total": 59
+        "rank": 1,
+        "total": 88
       }
     ]
   },
@@ -1786,89 +1783,89 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1819,
-    "students": 36201,
-    "intlPercent": 24,
-    "tuitionFrom": 51758,
-    "acceptanceRate": 48,
-    "rating": 4.9,
-    "reviews": 3565,
-    "qsRank": 198,
+    "founded": 1933,
+    "students": 36795,
+    "intlPercent": 34,
+    "tuitionFrom": 10408,
+    "acceptanceRate": 55,
+    "rating": 4.2,
+    "reviews": 3339,
+    "qsRank": 238,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
+      "Science",
+      "Medicine",
       "Social Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 89,
-    "applicationDeadline": "2026-01-28",
+    "employmentRate": 74,
+    "applicationDeadline": "2026-08-27",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
+      "Science",
+      "Medicine",
       "Social Science"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-19.pdf",
-    "website": "www.germanyuni19.edu",
+    "website": "www.universityofcologne.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "A",
-      "athletics": "C+",
-      "value": "B+",
-      "campus": "B+",
-      "partyScene": "C"
+      "overall": "B",
+      "academics": "A+",
+      "diversity": "B",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "B",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1321-1454",
-      "actRange": "25-35",
-      "applicationFee": 64,
+      "applicationDeadline": "January 4",
+      "satRange": "1300-1425",
+      "actRange": "30-35",
+      "applicationFee": 51,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni19.edu"
+      "admissionsWebsite": "admissions.universityofcologne.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 25,
-        "total": 324
+        "title": "Best Colleges for Science",
+        "rank": 201,
+        "total": 279
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 9,
-        "total": 77
+        "rank": 10,
+        "total": 192
       }
     ]
   },
@@ -1880,90 +1877,94 @@ export const germanyUniversities: University[] = [
     "city": "City 20",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1820,
-    "students": 4223,
-    "intlPercent": 48,
-    "tuitionFrom": 146018,
+    "founded": 1991,
+    "students": 28971,
+    "intlPercent": 9,
+    "tuitionFrom": 1270,
     "acceptanceRate": 80,
-    "rating": 4.9,
-    "reviews": 3725,
-    "qsRank": 985,
+    "rating": 4.3,
+    "reviews": 1737,
+    "qsRank": 217,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Arts"
+      "Medicine",
+      "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-01-28",
+    "employmentRate": 78,
+    "applicationDeadline": "2026-03-18",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts"
+      "Medicine",
+      "Engineering"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-20.pdf",
-    "website": "www.germanyuni20.edu",
+    "website": "www.ruhruniversitybochum.edu",
     "grades": {
       "overall": "A-",
       "academics": "A-",
-      "diversity": "C+",
-      "athletics": "C+",
+      "diversity": "B+",
+      "athletics": "B",
       "value": "B",
-      "campus": "B",
-      "partyScene": "C"
+      "campus": "B-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1160-1568",
-      "actRange": "27-31",
-      "applicationFee": 41,
+      "applicationDeadline": "January 4",
+      "satRange": "1311-1499",
+      "actRange": "29-33",
+      "applicationFee": 43,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni20.edu"
+      "admissionsWebsite": "admissions.ruhruniversitybochum.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 31,
-        "total": 393
+        "title": "Best Colleges for Medicine",
+        "rank": 189,
+        "total": 309
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 13,
-        "total": 56
+        "rank": 2,
+        "total": 61
       }
     ]
   },
@@ -1980,113 +1981,16 @@ export const germanyUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1936,
-    "students": 39222,
-    "intlPercent": 28,
-    "tuitionFrom": 61408,
-    "acceptanceRate": 70,
-    "rating": 3.8,
-    "reviews": 738,
-    "qsRank": 693,
+    "founded": 1841,
+    "students": 4423,
+    "intlPercent": 5,
+    "tuitionFrom": 50294,
+    "acceptanceRate": 75,
+    "rating": 4.4,
+    "reviews": 2477,
+    "qsRank": 443,
     "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Medicine",
-      "Social Science"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": false,
-    "employmentRate": 72,
-    "applicationDeadline": "2026-02-18",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Social Science"
-    ],
-    "tags": [
-      "Germany",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-germany-21.pdf",
-    "website": "www.germanyuni21.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "A+",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "A",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1281-1572",
-      "actRange": "29-33",
-      "applicationFee": 57,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni21.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 28,
-        "total": 205
-      },
-      {
-        "title": "Best Value Colleges in Germany",
-        "rank": 6,
-        "total": 78
-      }
-    ]
-  },
-  {
-    "id": "u-germany-22",
-    "slug": "university-of-kiel",
-    "name": "University of Kiel",
-    "shortName": "University Uni",
-    "city": "City 22",
-    "country": "Germany",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1963,
-    "students": 10612,
-    "intlPercent": 21,
-    "tuitionFrom": 27676,
-    "acceptanceRate": 63,
-    "rating": 4.9,
-    "reviews": 2346,
-    "qsRank": 62,
-    "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -2096,23 +2000,21 @@ export const germanyUniversities: University[] = [
     "campusSetting": "Suburban",
     "topFields": [
       "Engineering",
-      "Social Science",
-      "Science"
+      "Arts"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 76,
-    "applicationDeadline": "2026-05-23",
+    "scholarships": true,
+    "employmentRate": 98,
+    "applicationDeadline": "2026-08-20",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Engineering",
-      "Social Science",
-      "Science"
+      "Arts"
     ],
     "tags": [
       "Germany",
@@ -2124,44 +2026,141 @@ export const germanyUniversities: University[] = [
         "minimumScore": "1250"
       }
     ],
-    "cdsLink": "https://example.com/cds-germany-22.pdf",
-    "website": "www.germanyuni22.edu",
+    "cdsLink": "https://example.com/cds-germany-21.pdf",
+    "website": "www.universityofwrzburg.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "A-",
-      "athletics": "B",
-      "value": "B+",
-      "campus": "B+",
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "C+",
+      "value": "A-",
+      "campus": "B-",
       "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 15",
+      "satRange": "1358-1570",
+      "actRange": "28-31",
+      "applicationFee": 51,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofwrzburg.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Engineering",
+        "rank": 367,
+        "total": 339
+      },
+      {
+        "title": "Best Value Colleges in Germany",
+        "rank": 18,
+        "total": 190
+      }
+    ]
+  },
+  {
+    "id": "u-germany-22",
+    "slug": "university-of-kiel",
+    "name": "University of Kiel",
+    "shortName": "University Uni",
+    "city": "City 22",
+    "country": "Germany",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1948,
+    "students": 33315,
+    "intlPercent": 37,
+    "tuitionFrom": 48793,
+    "acceptanceRate": 47,
+    "rating": 4.9,
+    "reviews": 1169,
+    "qsRank": 112,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Social Science",
+      "Medicine"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-09-28",
+    "highlights": [
+      "Top ranked in Social Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Social Science",
+      "Medicine"
+    ],
+    "tags": [
+      "Germany",
+      "Social Science"
+    ],
+    "exams": [
+      {
+        "name": "SAT",
+        "minimumScore": "1200"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-germany-22.pdf",
+    "website": "www.universityofkiel.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1154-1554",
-      "actRange": "28-34",
-      "applicationFee": 78,
+      "applicationDeadline": "January 13",
+      "satRange": "1350-1487",
+      "actRange": "29-36",
+      "applicationFee": 61,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni22.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofkiel.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 1,
-        "total": 202
+        "title": "Best Colleges for Social Science",
+        "rank": 107,
+        "total": 453
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 7,
-        "total": 63
+        "rank": 19,
+        "total": 123
       }
     ]
   },
@@ -2173,19 +2172,19 @@ export const germanyUniversities: University[] = [
     "city": "City 23",
     "country": "Germany",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1880,
-    "students": 10150,
-    "intlPercent": 35,
-    "tuitionFrom": 80800,
-    "acceptanceRate": 49,
-    "rating": 4.3,
-    "reviews": 2235,
-    "qsRank": 769,
+    "founded": 1857,
+    "students": 3753,
+    "intlPercent": 34,
+    "tuitionFrom": 44513,
+    "acceptanceRate": 44,
+    "rating": 4.1,
+    "reviews": 1734,
+    "qsRank": 154,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -2195,26 +2194,26 @@ export const germanyUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Management",
-      "Medicine"
+      "Social Science",
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 99,
-    "applicationDeadline": "2026-01-17",
+    "scholarships": true,
+    "employmentRate": 71,
+    "applicationDeadline": "2026-08-24",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Medicine"
+      "Social Science",
+      "Arts"
     ],
     "tags": [
       "Germany",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
@@ -2223,43 +2222,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-23.pdf",
-    "website": "www.germanyuni23.edu",
+    "website": "www.universityofmainz.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B+",
-      "athletics": "B+",
-      "value": "A",
-      "campus": "C+",
-      "partyScene": "C"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1108-1452",
-      "actRange": "24-32",
-      "applicationFee": 77,
+      "applicationDeadline": "January 8",
+      "satRange": "1376-1473",
+      "actRange": "29-32",
+      "applicationFee": 80,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni23.edu"
+      "admissionsWebsite": "admissions.universityofmainz.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 39,
-        "total": 328
+        "title": "Best Colleges for Social Science",
+        "rank": 90,
+        "total": 179
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 1,
-        "total": 118
+        "rank": 17,
+        "total": 195
       }
     ]
   },
@@ -2271,49 +2270,45 @@ export const germanyUniversities: University[] = [
     "city": "City 24",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1979,
-    "students": 31116,
-    "intlPercent": 9,
-    "tuitionFrom": 66620,
-    "acceptanceRate": 66,
-    "rating": 4.4,
-    "reviews": 4294,
-    "qsRank": 588,
+    "founded": 1924,
+    "students": 26080,
+    "intlPercent": 22,
+    "tuitionFrom": 1802,
+    "acceptanceRate": 56,
+    "rating": 4.3,
+    "reviews": 4219,
+    "qsRank": 237,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Medicine"
+      "Engineering"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-06-17",
+    "scholarships": true,
+    "employmentRate": 91,
+    "applicationDeadline": "2026-04-21",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Medicine"
+      "Engineering"
     ],
     "tags": [
       "Germany",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
@@ -2322,43 +2317,43 @@ export const germanyUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-germany-24.pdf",
-    "website": "www.germanyuni24.edu",
+    "website": "www.universityofleipzig.edu",
     "grades": {
       "overall": "B+",
-      "academics": "A+",
-      "diversity": "B-",
-      "athletics": "C+",
-      "value": "A+",
+      "academics": "A-",
+      "diversity": "B",
+      "athletics": "B+",
+      "value": "B+",
       "campus": "B+",
-      "partyScene": "C"
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1391-1437",
-      "actRange": "27-33",
-      "applicationFee": 57,
+      "applicationDeadline": "January 14",
+      "satRange": "1333-1426",
+      "actRange": "29-34",
+      "applicationFee": 71,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.germanyuni24.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofleipzig.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 22,
-        "total": 497
+        "title": "Best Colleges for Engineering",
+        "rank": 190,
+        "total": 148
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 13,
-        "total": 194
+        "rank": 20,
+        "total": 137
       }
     ]
   },
@@ -2370,64 +2365,67 @@ export const germanyUniversities: University[] = [
     "city": "City 25",
     "country": "Germany",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1853,
-    "students": 28544,
-    "intlPercent": 11,
-    "tuitionFrom": 120996,
-    "acceptanceRate": 56,
-    "rating": 3.7,
-    "reviews": 4264,
-    "qsRank": 575,
+    "founded": 1852,
+    "students": 12465,
+    "intlPercent": 46,
+    "tuitionFrom": 3464,
+    "acceptanceRate": 78,
+    "rating": 4.7,
+    "reviews": 3853,
+    "qsRank": 226,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
-      "Medicine"
+      "Arts",
+      "Medicine",
+      "Engineering"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 99,
-    "applicationDeadline": "2026-03-28",
+    "employmentRate": 75,
+    "applicationDeadline": "2026-03-17",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Medicine"
+      "Arts",
+      "Medicine",
+      "Engineering"
     ],
     "tags": [
       "Germany",
-      "Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-germany-25.pdf",
-    "website": "www.germanyuni25.edu",
+    "website": "www.hannovermedicalschool.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A+",
-      "diversity": "C+",
-      "athletics": "C",
-      "value": "B",
-      "campus": "C+",
-      "partyScene": "B-"
+      "overall": "A-",
+      "academics": "A-",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "A-",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -2437,25 +2435,25 @@ export const germanyUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1183-1495",
-      "actRange": "27-33",
-      "applicationFee": 51,
+      "applicationDeadline": "January 9",
+      "satRange": "1329-1520",
+      "actRange": "29-35",
+      "applicationFee": 41,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.germanyuni25.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.hannovermedicalschool.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 6,
-        "total": 385
+        "title": "Best Colleges for Arts",
+        "rank": 52,
+        "total": 355
       },
       {
         "title": "Best Value Colleges in Germany",
-        "rank": 12,
-        "total": 76
+        "rank": 9,
+        "total": 190
       }
     ]
   }

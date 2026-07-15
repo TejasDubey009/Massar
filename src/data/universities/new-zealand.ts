@@ -9,19 +9,19 @@ export const newzealandUniversities: University[] = [
     "city": "City 1",
     "country": "New Zealand",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1815,
-    "students": 23868,
-    "intlPercent": 30,
-    "tuitionFrom": 45689,
-    "acceptanceRate": 65,
-    "rating": 3.8,
-    "reviews": 3856,
-    "qsRank": 181,
+    "founded": 1850,
+    "students": 25173,
+    "intlPercent": 29,
+    "tuitionFrom": 79360,
+    "acceptanceRate": 81,
+    "rating": 4.8,
+    "reviews": 3625,
+    "qsRank": 428,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -30,45 +30,47 @@ export const newzealandUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
+      "Medicine",
       "Arts",
-      "Science"
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 95,
-    "applicationDeadline": "2026-09-10",
+    "scholarships": false,
+    "employmentRate": 77,
+    "applicationDeadline": "2026-08-25",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Medicine",
       "Arts",
-      "Science"
+      "Engineering"
     ],
     "tags": [
       "New Zealand",
-      "Arts"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-1.pdf",
-    "website": "www.newzealanduni1.edu",
+    "website": "www.theuniversityofauckland.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "A-",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B",
+      "athletics": "C+",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -79,24 +81,24 @@ export const newzealandUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 5",
-      "satRange": "1284-1536",
-      "actRange": "30-33",
-      "applicationFee": 57,
+      "satRange": "1348-1587",
+      "actRange": "28-33",
+      "applicationFee": 90,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.newzealanduni1.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.theuniversityofauckland.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 17,
-        "total": 437
+        "title": "Best Colleges for Medicine",
+        "rank": 300,
+        "total": 164
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 20,
-        "total": 185
+        "rank": 2,
+        "total": 142
       }
     ]
   },
@@ -113,42 +115,46 @@ export const newzealandUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1847,
-    "students": 13715,
-    "intlPercent": 50,
-    "tuitionFrom": 122540,
-    "acceptanceRate": 49,
-    "rating": 4.6,
-    "reviews": 1380,
-    "qsRank": 207,
+    "founded": 1871,
+    "students": 15049,
+    "intlPercent": 12,
+    "tuitionFrom": 87974,
+    "acceptanceRate": 73,
+    "rating": 4.7,
+    "reviews": 4318,
+    "qsRank": 400,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Engineering"
+      "Engineering",
+      "Medicine",
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-01-19",
+    "employmentRate": 85,
+    "applicationDeadline": "2026-09-26",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Engineering"
+      "Engineering",
+      "Medicine",
+      "Arts"
     ],
     "tags": [
       "New Zealand",
-      "Arts"
+      "Engineering"
     ],
     "exams": [
       {
@@ -157,43 +163,43 @@ export const newzealandUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-2.pdf",
-    "website": "www.newzealanduni2.edu",
+    "website": "www.universityofotago.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A-",
-      "diversity": "A-",
-      "athletics": "B-",
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "C+",
       "value": "A-",
-      "campus": "B-",
-      "partyScene": "B+"
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1168-1518",
-      "actRange": "25-31",
-      "applicationFee": 78,
+      "applicationDeadline": "January 11",
+      "satRange": "1372-1447",
+      "actRange": "29-33",
+      "applicationFee": 46,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.newzealanduni2.edu"
+      "admissionsWebsite": "admissions.universityofotago.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 32,
-        "total": 487
+        "title": "Best Colleges for Engineering",
+        "rank": 172,
+        "total": 129
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 8,
-        "total": 163
+        "rank": 13,
+        "total": 64
       }
     ]
   },
@@ -205,21 +211,20 @@ export const newzealandUniversities: University[] = [
     "city": "City 3",
     "country": "New Zealand",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1947,
-    "students": 38921,
-    "intlPercent": 18,
-    "tuitionFrom": 127812,
-    "acceptanceRate": 80,
-    "rating": 3.7,
-    "reviews": 1254,
-    "qsRank": 710,
+    "founded": 1989,
+    "students": 23105,
+    "intlPercent": 12,
+    "tuitionFrom": 70057,
+    "acceptanceRate": 36,
+    "rating": 4.9,
+    "reviews": 165,
+    "qsRank": 160,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -228,69 +233,71 @@ export const newzealandUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Management"
+      "Social Science",
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 96,
-    "applicationDeadline": "2026-05-14",
+    "scholarships": false,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-06-21",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management"
+      "Social Science",
+      "Medicine"
     ],
     "tags": [
       "New Zealand",
-      "Management"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-3.pdf",
-    "website": "www.newzealanduni3.edu",
+    "website": "www.masseyuniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "C+",
-      "value": "A",
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A+",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": false,
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1363-1560",
-      "actRange": "28-33",
-      "applicationFee": 64,
+      "applicationDeadline": "January 12",
+      "satRange": "1380-1574",
+      "actRange": "28-36",
+      "applicationFee": 76,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.newzealanduni3.edu"
+      "admissionsWebsite": "admissions.masseyuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 25,
-        "total": 138
+        "title": "Best Colleges for Social Science",
+        "rank": 75,
+        "total": 107
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 11,
-        "total": 172
+        "rank": 5,
+        "total": 192
       }
     ]
   },
@@ -302,44 +309,43 @@ export const newzealandUniversities: University[] = [
     "city": "City 4",
     "country": "New Zealand",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1967,
-    "students": 18501,
-    "intlPercent": 50,
-    "tuitionFrom": 101856,
-    "acceptanceRate": 83,
-    "rating": 4.1,
-    "reviews": 461,
-    "qsRank": 539,
+    "founded": 1976,
+    "students": 30474,
+    "intlPercent": 45,
+    "tuitionFrom": 67745,
+    "acceptanceRate": 77,
+    "rating": 5,
+    "reviews": 1647,
+    "qsRank": 281,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
       "Arts",
-      "Management"
+      "Medicine"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-08-10",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-03-24",
     "highlights": [
       "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Arts",
-      "Management"
+      "Medicine"
     ],
     "tags": [
       "New Zealand",
@@ -352,43 +358,43 @@ export const newzealandUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-4.pdf",
-    "website": "www.newzealanduni4.edu",
+    "website": "www.victoriauniversityofwellington.edu",
     "grades": {
       "overall": "B",
       "academics": "A-",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "A",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "A-",
       "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1313-1410",
-      "actRange": "28-34",
-      "applicationFee": 72,
+      "applicationDeadline": "January 7",
+      "satRange": "1357-1515",
+      "actRange": "29-35",
+      "applicationFee": 40,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.newzealanduni4.edu"
+      "admissionsWebsite": "admissions.victoriauniversityofwellington.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Arts",
-        "rank": 38,
-        "total": 466
+        "rank": 287,
+        "total": 331
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 2,
-        "total": 107
+        "rank": 17,
+        "total": 100
       }
     ]
   },
@@ -405,16 +411,17 @@ export const newzealandUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1936,
-    "students": 22763,
-    "intlPercent": 40,
-    "tuitionFrom": 39366,
-    "acceptanceRate": 30,
-    "rating": 4,
-    "reviews": 1871,
-    "qsRank": 505,
+    "founded": 1842,
+    "students": 21777,
+    "intlPercent": 12,
+    "tuitionFrom": 75925,
+    "acceptanceRate": 32,
+    "rating": 4.7,
+    "reviews": 690,
+    "qsRank": 165,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
@@ -422,21 +429,23 @@ export const newzealandUniversities: University[] = [
     "campusSetting": "Urban",
     "topFields": [
       "Engineering",
-      "Arts"
+      "Management",
+      "Social Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 83,
-    "applicationDeadline": "2026-08-20",
+    "scholarships": true,
+    "employmentRate": 70,
+    "applicationDeadline": "2026-08-11",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Engineering",
-      "Arts"
+      "Management",
+      "Social Science"
     ],
     "tags": [
       "New Zealand",
@@ -444,48 +453,48 @@ export const newzealandUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-5.pdf",
-    "website": "www.newzealanduni5.edu",
+    "website": "www.universityofwaikato.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "B+",
-      "athletics": "B-",
-      "value": "B",
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A-",
+      "value": "A-",
       "campus": "A-",
-      "partyScene": "C+"
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1230-1467",
-      "actRange": "29-33",
-      "applicationFee": 53,
+      "applicationDeadline": "January 5",
+      "satRange": "1304-1414",
+      "actRange": "28-36",
+      "applicationFee": 59,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.newzealanduni5.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofwaikato.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 12,
-        "total": 125
+        "rank": 9,
+        "total": 415
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 18,
-        "total": 107
+        "rank": 13,
+        "total": 133
       }
     ]
   },
@@ -502,87 +511,90 @@ export const newzealandUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1894,
-    "students": 30011,
-    "intlPercent": 33,
-    "tuitionFrom": 122390,
-    "acceptanceRate": 20,
-    "rating": 4.4,
-    "reviews": 2514,
-    "qsRank": 20,
+    "founded": 1801,
+    "students": 4080,
+    "intlPercent": 20,
+    "tuitionFrom": 80120,
+    "acceptanceRate": 84,
+    "rating": 4.8,
+    "reviews": 2669,
+    "qsRank": 215,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Science"
+      "Medicine",
+      "Science",
+      "Engineering"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-06-14",
+    "scholarships": true,
+    "employmentRate": 74,
+    "applicationDeadline": "2026-02-28",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science"
+      "Medicine",
+      "Science",
+      "Engineering"
     ],
     "tags": [
       "New Zealand",
-      "Science"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-6.pdf",
-    "website": "www.newzealanduni6.edu",
+    "website": "www.universityofcanterbury.edu",
     "grades": {
       "overall": "A",
-      "academics": "A-",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B-",
-      "campus": "B",
-      "partyScene": "C"
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1143-1469",
-      "actRange": "27-32",
-      "applicationFee": 71,
+      "applicationDeadline": "January 14",
+      "satRange": "1379-1491",
+      "actRange": "28-35",
+      "applicationFee": 86,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.newzealanduni6.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofcanterbury.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 5,
-        "total": 475
+        "title": "Best Colleges for Medicine",
+        "rank": 157,
+        "total": 467
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 6,
-        "total": 144
+        "rank": 2,
+        "total": 179
       }
     ]
   },
@@ -599,16 +611,15 @@ export const newzealandUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1946,
-    "students": 8105,
-    "intlPercent": 32,
-    "tuitionFrom": 87618,
-    "acceptanceRate": 57,
-    "rating": 3.6,
-    "reviews": 3570,
-    "qsRank": 469,
+    "founded": 1829,
+    "students": 34752,
+    "intlPercent": 29,
+    "tuitionFrom": 75018,
+    "acceptanceRate": 56,
+    "rating": 4.3,
+    "reviews": 1833,
+    "qsRank": 357,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -617,73 +628,71 @@ export const newzealandUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Science",
-      "Arts",
-      "Management"
+      "Social Science",
+      "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-06-26",
+    "employmentRate": 70,
+    "applicationDeadline": "2026-09-27",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Arts",
-      "Management"
+      "Social Science",
+      "Arts"
     ],
     "tags": [
       "New Zealand",
-      "Science"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-7.pdf",
-    "website": "www.newzealanduni7.edu",
+    "website": "www.lincolnuniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A-",
       "academics": "B+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "B+",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "B",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1116-1446",
-      "actRange": "29-35",
-      "applicationFee": 44,
+      "applicationDeadline": "January 15",
+      "satRange": "1333-1507",
+      "actRange": "30-35",
+      "applicationFee": 48,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.newzealanduni7.edu"
+      "admissionsWebsite": "admissions.lincolnuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 27,
-        "total": 479
+        "title": "Best Colleges for Social Science",
+        "rank": 327,
+        "total": 100
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 10,
-        "total": 89
+        "rank": 4,
+        "total": 75
       }
     ]
   },
@@ -695,92 +704,95 @@ export const newzealandUniversities: University[] = [
     "city": "City 8",
     "country": "New Zealand",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1914,
-    "students": 25401,
-    "intlPercent": 38,
-    "tuitionFrom": 135964,
-    "acceptanceRate": 77,
-    "rating": 4.8,
-    "reviews": 2591,
-    "qsRank": 875,
+    "founded": 1998,
+    "students": 1607,
+    "intlPercent": 40,
+    "tuitionFrom": 81283,
+    "acceptanceRate": 69,
+    "rating": 4.3,
+    "reviews": 1341,
+    "qsRank": 244,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Arts"
+      "Medicine",
+      "Science",
+      "Social Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 78,
-    "applicationDeadline": "2026-03-24",
+    "scholarships": true,
+    "employmentRate": 93,
+    "applicationDeadline": "2026-06-27",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Arts"
+      "Medicine",
+      "Science",
+      "Social Science"
     ],
     "tags": [
       "New Zealand",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-new-zealand-8.pdf",
-    "website": "www.newzealanduni8.edu",
+    "website": "www.aucklanduniversityoftechnologyaut.edu",
     "grades": {
       "overall": "A",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "C+",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "B-",
       "value": "B",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1346-1472",
-      "actRange": "25-31",
-      "applicationFee": 51,
+      "applicationDeadline": "January 3",
+      "satRange": "1315-1500",
+      "actRange": "30-35",
+      "applicationFee": 76,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.newzealanduni8.edu"
+      "admissionsWebsite": "admissions.aucklanduniversityoftechnologyaut.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 8,
-        "total": 380
+        "title": "Best Colleges for Medicine",
+        "rank": 244,
+        "total": 157
       },
       {
         "title": "Best Value Colleges in New Zealand",
-        "rank": 20,
-        "total": 154
+        "rank": 16,
+        "total": 158
       }
     ]
   }

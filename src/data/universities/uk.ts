@@ -9,91 +9,92 @@ export const ukUniversities: University[] = [
     "city": "City 1",
     "country": "UK",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1890,
-    "students": 31448,
-    "intlPercent": 10,
-    "tuitionFrom": 47684,
-    "acceptanceRate": 19,
-    "rating": 4.1,
-    "reviews": 2560,
-    "qsRank": 900,
+    "founded": 1809,
+    "students": 37174,
+    "intlPercent": 36,
+    "tuitionFrom": 136381,
+    "acceptanceRate": 13,
+    "rating": 5,
+    "reviews": 1296,
+    "qsRank": 5,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
+      "Medicine",
       "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-03-13",
+    "scholarships": true,
+    "employmentRate": 89,
+    "applicationDeadline": "2026-03-26",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Medicine",
       "Science"
     ],
     "tags": [
       "UK",
-      "Science"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-1.pdf",
-    "website": "www.ukuni1.edu",
+    "website": "www.universityofcambridge.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B+",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1224-1417",
-      "actRange": "30-36",
-      "applicationFee": 71,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 3",
+      "satRange": "1350-1489",
+      "actRange": "30-32",
+      "applicationFee": 74,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni1.edu"
+      "admissionsWebsite": "admissions.universityofcambridge.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 19,
-        "total": 154
+        "title": "Best Colleges for Medicine",
+        "rank": 12,
+        "total": 211
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 9,
-        "total": 70
+        "rank": 17,
+        "total": 148
       }
     ]
   },
@@ -105,92 +106,93 @@ export const ukUniversities: University[] = [
     "city": "City 2",
     "country": "UK",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1911,
-    "students": 32404,
-    "intlPercent": 16,
-    "tuitionFrom": 2018,
-    "acceptanceRate": 67,
-    "rating": 4.7,
-    "reviews": 2782,
-    "qsRank": 899,
+    "founded": 1955,
+    "students": 27000,
+    "intlPercent": 11,
+    "tuitionFrom": 96220,
+    "acceptanceRate": 4,
+    "rating": 4.2,
+    "reviews": 4135,
+    "qsRank": 3,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Management",
+      "Science",
       "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 73,
-    "applicationDeadline": "2026-05-17",
+    "scholarships": false,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-03-17",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
+      "Science",
       "Arts"
     ],
     "tags": [
       "UK",
-      "Management"
+      "Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-2.pdf",
-    "website": "www.ukuni2.edu",
+    "website": "www.universityofoxford.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "A",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "A-"
     },
     "aboutInfo": {
       "setting": "Suburban",
-      "acceptsCommonApp": false,
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1339-1537",
-      "actRange": "26-32",
-      "applicationFee": 77,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 13",
+      "satRange": "1349-1599",
+      "actRange": "30-34",
+      "applicationFee": 81,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni2.edu"
+      "admissionsWebsite": "admissions.universityofoxford.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 12,
-        "total": 261
+        "title": "Best Colleges for Science",
+        "rank": 4,
+        "total": 160
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 20,
-        "total": 136
+        "rank": 19,
+        "total": 86
       }
     ]
   },
@@ -207,15 +209,16 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1858,
-    "students": 11784,
-    "intlPercent": 46,
-    "tuitionFrom": 50889,
-    "acceptanceRate": 15,
-    "rating": 5,
-    "reviews": 1868,
-    "qsRank": 97,
+    "founded": 1960,
+    "students": 1267,
+    "intlPercent": 8,
+    "tuitionFrom": 116214,
+    "acceptanceRate": 6,
+    "rating": 4.1,
+    "reviews": 4228,
+    "qsRank": 2,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -225,22 +228,20 @@ export const ukUniversities: University[] = [
     "campusSetting": "Urban",
     "topFields": [
       "Management",
-      "Medicine",
       "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 80,
-    "applicationDeadline": "2026-04-11",
+    "employmentRate": 82,
+    "applicationDeadline": "2026-04-27",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Medicine",
       "Science"
     ],
     "tags": [
@@ -249,48 +250,48 @@ export const ukUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-3.pdf",
-    "website": "www.ukuni3.edu",
+    "website": "www.imperialcollegelondon.edu",
     "grades": {
-      "overall": "A",
-      "academics": "B",
-      "diversity": "A-",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "B+",
-      "partyScene": "C+"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1145-1478",
-      "actRange": "28-34",
-      "applicationFee": 68,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 1",
+      "satRange": "1335-1524",
+      "actRange": "29-34",
+      "applicationFee": 71,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni3.edu"
+      "admissionsWebsite": "admissions.imperialcollegelondon.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 7,
-        "total": 185
+        "rank": 8,
+        "total": 341
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 17,
-        "total": 95
+        "rank": 9,
+        "total": 196
       }
     ]
   },
@@ -307,307 +308,14 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1887,
-    "students": 30187,
-    "intlPercent": 45,
-    "tuitionFrom": 66169,
-    "acceptanceRate": 62,
+    "founded": 1888,
+    "students": 20528,
+    "intlPercent": 7,
+    "tuitionFrom": 132091,
+    "acceptanceRate": 13,
     "rating": 4.2,
-    "reviews": 3040,
-    "qsRank": 258,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Medicine",
-      "Social Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-03-24",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Social Science"
-    ],
-    "tags": [
-      "UK",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uk-4.pdf",
-    "website": "www.ukuni4.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "A",
-      "diversity": "A-",
-      "athletics": "B",
-      "value": "B-",
-      "campus": "B+",
-      "partyScene": "B-"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1393-1442",
-      "actRange": "25-31",
-      "applicationFee": 45,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni4.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 28,
-        "total": 393
-      },
-      {
-        "title": "Best Value Colleges in UK",
-        "rank": 1,
-        "total": 55
-      }
-    ]
-  },
-  {
-    "id": "u-uk-5",
-    "slug": "university-of-edinburgh",
-    "name": "University of Edinburgh",
-    "shortName": "University Uni",
-    "city": "City 5",
-    "country": "UK",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1918,
-    "students": 25113,
-    "intlPercent": 49,
-    "tuitionFrom": 47447,
-    "acceptanceRate": 85,
-    "rating": 4.8,
-    "reviews": 2260,
-    "qsRank": 381,
-    "degreeLevels": [
-      "Bachelor's"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Social Science",
-      "Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 98,
-    "applicationDeadline": "2026-07-21",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Science"
-    ],
-    "tags": [
-      "UK",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uk-5.pdf",
-    "website": "www.ukuni5.edu",
-    "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "A-",
-      "athletics": "B",
-      "value": "B+",
-      "campus": "B-",
-      "partyScene": "C+"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1301-1506",
-      "actRange": "25-36",
-      "applicationFee": 76,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni5.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 8,
-        "total": 129
-      },
-      {
-        "title": "Best Value Colleges in UK",
-        "rank": 12,
-        "total": 55
-      }
-    ]
-  },
-  {
-    "id": "u-uk-6",
-    "slug": "the-university-of-manchester",
-    "name": "The University of Manchester",
-    "shortName": "The Uni",
-    "city": "City 6",
-    "country": "UK",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1816,
-    "students": 18326,
-    "intlPercent": 23,
-    "tuitionFrom": 79326,
-    "acceptanceRate": 57,
-    "rating": 4.2,
-    "reviews": 4892,
-    "qsRank": 418,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Suburban",
-    "topFields": [
-      "Medicine",
-      "Management"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-03-23",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Management"
-    ],
-    "tags": [
-      "UK",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uk-6.pdf",
-    "website": "www.ukuni6.edu",
-    "grades": {
-      "overall": "A-",
-      "academics": "B+",
-      "diversity": "C+",
-      "athletics": "A-",
-      "value": "B-",
-      "campus": "B+",
-      "partyScene": "B"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1192-1513",
-      "actRange": "26-36",
-      "applicationFee": 75,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni6.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 9,
-        "total": 389
-      },
-      {
-        "title": "Best Value Colleges in UK",
-        "rank": 11,
-        "total": 140
-      }
-    ]
-  },
-  {
-    "id": "u-uk-7",
-    "slug": "king-s-college-london",
-    "name": "King's College London",
-    "shortName": "King's",
-    "city": "City 7",
-    "country": "UK",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1807,
-    "students": 3923,
-    "intlPercent": 29,
-    "tuitionFrom": 96126,
-    "acceptanceRate": 53,
-    "rating": 4.6,
-    "reviews": 1879,
-    "qsRank": 859,
+    "reviews": 4665,
+    "qsRank": 9,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -619,21 +327,21 @@ export const ukUniversities: University[] = [
     "campusSetting": "Urban",
     "topFields": [
       "Management",
-      "Arts"
+      "Social Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-06-13",
+    "scholarships": true,
+    "employmentRate": 82,
+    "applicationDeadline": "2026-03-20",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Arts"
+      "Social Science"
     ],
     "tags": [
       "UK",
@@ -641,48 +349,344 @@ export const ukUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-uk-7.pdf",
-    "website": "www.ukuni7.edu",
+    "cdsLink": "https://example.com/cds-uk-4.pdf",
+    "website": "www.ucluniversitycollegelondon.edu",
     "grades": {
-      "overall": "A",
-      "academics": "A-",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "A-",
-      "partyScene": "C+"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Campus city",
       "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 8",
+      "satRange": "1305-1458",
+      "actRange": "30-31",
+      "applicationFee": 43,
+      "satActRequired": "Required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.ucluniversitycollegelondon.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 11,
+        "total": 409
+      },
+      {
+        "title": "Best Value Colleges in UK",
+        "rank": 7,
+        "total": 148
+      }
+    ]
+  },
+  {
+    "id": "u-uk-5",
+    "slug": "university-of-edinburgh",
+    "name": "University of Edinburgh",
+    "shortName": "University Uni",
+    "city": "City 5",
+    "country": "UK",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1843,
+    "students": 13451,
+    "intlPercent": 11,
+    "tuitionFrom": 116049,
+    "acceptanceRate": 70,
+    "rating": 4.8,
+    "reviews": 2780,
+    "qsRank": 455,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Science",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 87,
+    "applicationDeadline": "2026-03-22",
+    "highlights": [
+      "Top ranked in Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Science",
+      "Engineering"
+    ],
+    "tags": [
+      "UK",
+      "Science"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uk-5.pdf",
+    "website": "www.universityofedinburgh.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B",
+      "partyScene": "B"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 6",
+      "satRange": "1301-1417",
+      "actRange": "28-33",
+      "applicationFee": 75,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofedinburgh.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Science",
+        "rank": 273,
+        "total": 398
+      },
+      {
+        "title": "Best Value Colleges in UK",
+        "rank": 7,
+        "total": 160
+      }
+    ]
+  },
+  {
+    "id": "u-uk-6",
+    "slug": "the-university-of-manchester",
+    "name": "The University of Manchester",
+    "shortName": "The Uni",
+    "city": "City 6",
+    "country": "UK",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1803,
+    "students": 15139,
+    "intlPercent": 9,
+    "tuitionFrom": 91875,
+    "acceptanceRate": 84,
+    "rating": 4.8,
+    "reviews": 4748,
+    "qsRank": 267,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Arts",
+      "Management",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": false,
+    "employmentRate": 80,
+    "applicationDeadline": "2026-06-23",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Management",
+      "Engineering"
+    ],
+    "tags": [
+      "UK",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "SAT",
+        "minimumScore": "1200"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uk-6.pdf",
+    "website": "www.theuniversityofmanchester.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A+",
+      "diversity": "B",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 8",
+      "satRange": "1387-1571",
+      "actRange": "30-32",
+      "applicationFee": 85,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.theuniversityofmanchester.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 157,
+        "total": 405
+      },
+      {
+        "title": "Best Value Colleges in UK",
+        "rank": 6,
+        "total": 110
+      }
+    ]
+  },
+  {
+    "id": "u-uk-7",
+    "slug": "king-s-college-london",
+    "name": "King's College London",
+    "shortName": "King's",
+    "city": "City 7",
+    "country": "UK",
+    "region": "Global",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1804,
+    "students": 34337,
+    "intlPercent": 10,
+    "tuitionFrom": 135162,
+    "acceptanceRate": 23,
+    "rating": 4.6,
+    "reviews": 1806,
+    "qsRank": 40,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Social Science",
+      "Science",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": false,
+    "employmentRate": 82,
+    "applicationDeadline": "2026-09-24",
+    "highlights": [
+      "Top ranked in Social Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Social Science",
+      "Science",
+      "Engineering"
+    ],
+    "tags": [
+      "UK",
+      "Social Science"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uk-7.pdf",
+    "website": "www.kingscollegelondon.edu",
+    "grades": {
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "B+"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1106-1445",
-      "actRange": "25-36",
-      "applicationFee": 48,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 1",
+      "satRange": "1327-1580",
+      "actRange": "29-32",
+      "applicationFee": 64,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni7.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.kingscollegelondon.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 6,
-        "total": 481
+        "title": "Best Colleges for Social Science",
+        "rank": 29,
+        "total": 198
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 12,
-        "total": 117
+        "rank": 20,
+        "total": 139
       }
     ]
   },
@@ -699,86 +703,89 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1891,
-    "students": 32583,
-    "intlPercent": 23,
-    "tuitionFrom": 128159,
-    "acceptanceRate": 28,
-    "rating": 4.2,
-    "reviews": 2075,
-    "qsRank": 313,
+    "founded": 1908,
+    "students": 13148,
+    "intlPercent": 34,
+    "tuitionFrom": 97644,
+    "acceptanceRate": 75,
+    "rating": 4.4,
+    "reviews": 4801,
+    "qsRank": 288,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science"
+      "Science",
+      "Engineering",
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-05-22",
+    "employmentRate": 96,
+    "applicationDeadline": "2026-02-13",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science"
+      "Science",
+      "Engineering",
+      "Medicine"
     ],
     "tags": [
       "UK",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-8.pdf",
-    "website": "www.ukuni8.edu",
+    "website": "www.londonschoolofeconomicsandpoliticalsciencelse.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "B",
-      "value": "A-",
-      "campus": "B+",
+      "overall": "B+",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B-",
+      "value": "B+",
+      "campus": "B-",
       "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1351-1572",
-      "actRange": "30-31",
-      "applicationFee": 75,
+      "applicationDeadline": "January 12",
+      "satRange": "1320-1515",
+      "actRange": "28-32",
+      "applicationFee": 56,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni8.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.londonschoolofeconomicsandpoliticalsciencelse.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 2,
-        "total": 178
+        "title": "Best Colleges for Science",
+        "rank": 27,
+        "total": 315
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 8,
-        "total": 166
+        "rank": 15,
+        "total": 68
       }
     ]
   },
@@ -795,16 +802,15 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1941,
-    "students": 15069,
-    "intlPercent": 16,
-    "tuitionFrom": 73028,
-    "acceptanceRate": 30,
-    "rating": 4.5,
-    "reviews": 1169,
-    "qsRank": 496,
+    "founded": 1989,
+    "students": 2980,
+    "intlPercent": 7,
+    "tuitionFrom": 121092,
+    "acceptanceRate": 82,
+    "rating": 4.3,
+    "reviews": 1679,
+    "qsRank": 414,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -813,20 +819,24 @@ export const ukUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Engineering"
+      "Engineering",
+      "Science",
+      "Arts"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
+    "scholarships": true,
     "employmentRate": 84,
-    "applicationDeadline": "2026-05-17",
+    "applicationDeadline": "2026-06-17",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering"
+      "Engineering",
+      "Science",
+      "Arts"
     ],
     "tags": [
       "UK",
@@ -834,18 +844,18 @@ export const ukUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-9.pdf",
-    "website": "www.ukuni9.edu",
+    "website": "www.universityofbristol.edu",
     "grades": {
       "overall": "A-",
       "academics": "A-",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B-",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
       "campus": "B-",
       "partyScene": "C"
     },
@@ -857,25 +867,25 @@ export const ukUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1200-1555",
-      "actRange": "29-31",
-      "applicationFee": 57,
+      "applicationDeadline": "January 1",
+      "satRange": "1303-1477",
+      "actRange": "28-35",
+      "applicationFee": 82,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni9.edu"
+      "admissionsWebsite": "admissions.universityofbristol.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 26,
-        "total": 264
+        "rank": 354,
+        "total": 119
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 10,
-        "total": 199
+        "rank": 15,
+        "total": 55
       }
     ]
   },
@@ -892,87 +902,88 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1866,
-    "students": 23285,
-    "intlPercent": 21,
-    "tuitionFrom": 115349,
-    "acceptanceRate": 77,
-    "rating": 4.9,
-    "reviews": 4204,
-    "qsRank": 490,
+    "founded": 1963,
+    "students": 23913,
+    "intlPercent": 10,
+    "tuitionFrom": 145053,
+    "acceptanceRate": 51,
+    "rating": 4.5,
+    "reviews": 2815,
+    "qsRank": 264,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
-      "Medicine",
-      "Management"
+      "Management",
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 91,
-    "applicationDeadline": "2026-06-19",
+    "employmentRate": 93,
+    "applicationDeadline": "2026-09-24",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Management"
+      "Management",
+      "Medicine"
     ],
     "tags": [
       "UK",
-      "Medicine"
+      "Management"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-10.pdf",
-    "website": "www.ukuni10.edu",
+    "website": "www.universityofwarwick.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A",
-      "diversity": "B-",
-      "athletics": "B-",
+      "overall": "B",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B+",
       "value": "B+",
-      "campus": "B-",
-      "partyScene": "C+"
+      "campus": "B",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1113-1511",
-      "actRange": "27-32",
-      "applicationFee": 73,
+      "applicationDeadline": "January 7",
+      "satRange": "1301-1549",
+      "actRange": "29-31",
+      "applicationFee": 46,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni10.edu"
+      "admissionsWebsite": "admissions.universityofwarwick.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 12,
-        "total": 149
+        "title": "Best Colleges for Management",
+        "rank": 92,
+        "total": 317
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 14,
-        "total": 98
+        "rank": 16,
+        "total": 131
       }
     ]
   },
@@ -989,89 +1000,88 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1956,
-    "students": 17914,
-    "intlPercent": 36,
-    "tuitionFrom": 78452,
-    "acceptanceRate": 60,
-    "rating": 4,
-    "reviews": 2958,
-    "qsRank": 327,
+    "founded": 1930,
+    "students": 20507,
+    "intlPercent": 34,
+    "tuitionFrom": 103678,
+    "acceptanceRate": 85,
+    "rating": 4.3,
+    "reviews": 2010,
+    "qsRank": 493,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Science",
-      "Social Science",
-      "Management"
+      "Management",
+      "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-07-25",
+    "scholarships": true,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-07-26",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Social Science",
-      "Management"
+      "Management",
+      "Social Science"
     ],
     "tags": [
       "UK",
-      "Science"
+      "Management"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-11.pdf",
-    "website": "www.ukuni11.edu",
+    "website": "www.universityofglasgow.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A+",
-      "diversity": "B+",
-      "athletics": "B",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "C+"
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "B",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1151-1558",
-      "actRange": "28-32",
-      "applicationFee": 88,
+      "applicationDeadline": "January 3",
+      "satRange": "1307-1556",
+      "actRange": "30-36",
+      "applicationFee": 70,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni11.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofglasgow.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 6,
-        "total": 449
+        "title": "Best Colleges for Management",
+        "rank": 277,
+        "total": 175
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 18,
-        "total": 176
+        "rank": 14,
+        "total": 72
       }
     ]
   },
@@ -1088,42 +1098,44 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1919,
-    "students": 24754,
-    "intlPercent": 7,
-    "tuitionFrom": 144588,
-    "acceptanceRate": 60,
-    "rating": 3.6,
-    "reviews": 3206,
-    "qsRank": 153,
+    "founded": 1912,
+    "students": 30344,
+    "intlPercent": 22,
+    "tuitionFrom": 95266,
+    "acceptanceRate": 59,
+    "rating": 4.4,
+    "reviews": 3788,
+    "qsRank": 484,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Medicine"
+      "Management",
+      "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-02-25",
+    "employmentRate": 83,
+    "applicationDeadline": "2026-07-12",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Medicine"
+      "Management",
+      "Social Science"
     ],
     "tags": [
       "UK",
-      "Social Science"
+      "Management"
     ],
     "exams": [
       {
@@ -1132,15 +1144,15 @@ export const ukUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-uk-12.pdf",
-    "website": "www.ukuni12.edu",
+    "website": "www.universityofsouthampton.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A",
-      "diversity": "B-",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "A-",
-      "partyScene": "B"
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "B",
+      "athletics": "C+",
+      "value": "A",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -1150,25 +1162,25 @@ export const ukUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1363-1451",
-      "actRange": "29-34",
-      "applicationFee": 46,
+      "applicationDeadline": "January 12",
+      "satRange": "1392-1437",
+      "actRange": "28-32",
+      "applicationFee": 55,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni12.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofsouthampton.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 49,
-        "total": 348
+        "title": "Best Colleges for Management",
+        "rank": 91,
+        "total": 310
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 2,
-        "total": 68
+        "rank": 13,
+        "total": 156
       }
     ]
   },
@@ -1180,94 +1192,93 @@ export const ukUniversities: University[] = [
     "city": "City 13",
     "country": "UK",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1806,
-    "students": 34877,
-    "intlPercent": 19,
-    "tuitionFrom": 97748,
-    "acceptanceRate": 14,
-    "rating": 3.8,
-    "reviews": 2198,
-    "qsRank": 588,
+    "founded": 2008,
+    "students": 14788,
+    "intlPercent": 24,
+    "tuitionFrom": 118313,
+    "acceptanceRate": 55,
+    "rating": 4.7,
+    "reviews": 2552,
+    "qsRank": 240,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Medicine",
-      "Engineering",
-      "Social Science"
+      "Arts",
+      "Management"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 72,
-    "applicationDeadline": "2026-04-20",
+    "scholarships": true,
+    "employmentRate": 81,
+    "applicationDeadline": "2026-05-14",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Engineering",
-      "Social Science"
+      "Arts",
+      "Management"
     ],
     "tags": [
       "UK",
-      "Medicine"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-13.pdf",
-    "website": "www.ukuni13.edu",
+    "website": "www.universityofbirmingham.edu",
     "grades": {
-      "overall": "A",
-      "academics": "A-",
-      "diversity": "C+",
+      "overall": "B+",
+      "academics": "B+",
+      "diversity": "B",
       "athletics": "C+",
-      "value": "A-",
+      "value": "A",
       "campus": "B",
-      "partyScene": "C+"
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1127-1415",
-      "actRange": "30-31",
-      "applicationFee": 51,
+      "applicationDeadline": "January 9",
+      "satRange": "1348-1540",
+      "actRange": "30-33",
+      "applicationFee": 65,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni13.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofbirmingham.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 25,
-        "total": 300
+        "title": "Best Colleges for Arts",
+        "rank": 14,
+        "total": 123
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 10,
-        "total": 174
+        "rank": 6,
+        "total": 74
       }
     ]
   },
@@ -1284,88 +1295,89 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1872,
-    "students": 4423,
-    "intlPercent": 20,
-    "tuitionFrom": 133765,
-    "acceptanceRate": 80,
-    "rating": 4.7,
-    "reviews": 3675,
-    "qsRank": 668,
+    "founded": 1963,
+    "students": 3266,
+    "intlPercent": 16,
+    "tuitionFrom": 108566,
+    "acceptanceRate": 52,
+    "rating": 4.5,
+    "reviews": 1084,
+    "qsRank": 339,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
-      "Engineering"
+      "Science",
+      "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 81,
-    "applicationDeadline": "2026-06-23",
+    "employmentRate": 87,
+    "applicationDeadline": "2026-05-18",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Engineering"
+      "Science",
+      "Social Science"
     ],
     "tags": [
       "UK",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-14.pdf",
-    "website": "www.ukuni14.edu",
+    "website": "www.universityofsheffield.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "B",
-      "value": "A",
-      "campus": "B-",
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "A-",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B",
       "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1105-1481",
-      "actRange": "28-36",
-      "applicationFee": 56,
+      "applicationDeadline": "January 5",
+      "satRange": "1309-1578",
+      "actRange": "30-34",
+      "applicationFee": 84,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni14.edu"
+      "admissionsWebsite": "admissions.universityofsheffield.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 42,
-        "total": 401
+        "title": "Best Colleges for Science",
+        "rank": 215,
+        "total": 293
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 3,
-        "total": 114
+        "rank": 9,
+        "total": 179
       }
     ]
   },
@@ -1382,14 +1394,14 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1875,
-    "students": 1233,
-    "intlPercent": 25,
-    "tuitionFrom": 14633,
-    "acceptanceRate": 65,
-    "rating": 4.4,
-    "reviews": 3389,
-    "qsRank": 437,
+    "founded": 1961,
+    "students": 9595,
+    "intlPercent": 23,
+    "tuitionFrom": 110474,
+    "acceptanceRate": 70,
+    "rating": 4.7,
+    "reviews": 4754,
+    "qsRank": 209,
     "degreeLevels": [
       "Bachelor's"
     ],
@@ -1398,71 +1410,69 @@ export const ukUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Arts",
-      "Science"
+      "Social Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 90,
-    "applicationDeadline": "2026-02-24",
+    "employmentRate": 74,
+    "applicationDeadline": "2026-08-19",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Science"
+      "Social Science"
     ],
     "tags": [
       "UK",
-      "Arts"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-15.pdf",
-    "website": "www.ukuni15.edu",
+    "website": "www.universityofnottingham.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "C",
-      "value": "B-",
-      "campus": "A",
-      "partyScene": "C+"
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "B+",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 3",
-      "satRange": "1127-1578",
-      "actRange": "28-31",
-      "applicationFee": 64,
+      "satRange": "1338-1460",
+      "actRange": "30-33",
+      "applicationFee": 72,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni15.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofnottingham.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 2,
-        "total": 322
+        "title": "Best Colleges for Social Science",
+        "rank": 106,
+        "total": 313
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 11,
-        "total": 124
+        "rank": 17,
+        "total": 79
       }
     ]
   },
@@ -1479,14 +1489,14 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1928,
-    "students": 24992,
-    "intlPercent": 13,
-    "tuitionFrom": 85861,
-    "acceptanceRate": 49,
-    "rating": 3.9,
-    "reviews": 940,
-    "qsRank": 736,
+    "founded": 1973,
+    "students": 22886,
+    "intlPercent": 19,
+    "tuitionFrom": 105990,
+    "acceptanceRate": 69,
+    "rating": 4.1,
+    "reviews": 350,
+    "qsRank": 440,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1494,30 +1504,28 @@ export const ukUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Medicine",
-      "Arts",
-      "Social Science"
+      "Engineering",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-08-24",
+    "scholarships": false,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-02-22",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Arts",
-      "Social Science"
+      "Engineering",
+      "Science"
     ],
     "tags": [
       "UK",
-      "Medicine"
+      "Engineering"
     ],
     "exams": [
       {
@@ -1526,43 +1534,43 @@ export const ukUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-uk-16.pdf",
-    "website": "www.ukuni16.edu",
+    "website": "www.universityofleeds.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A+",
-      "diversity": "A-",
-      "athletics": "C",
-      "value": "A+",
-      "campus": "B-",
-      "partyScene": "B-"
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "C+",
+      "value": "B",
+      "campus": "B",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1196-1597",
-      "actRange": "28-34",
+      "applicationDeadline": "January 7",
+      "satRange": "1304-1433",
+      "actRange": "28-31",
       "applicationFee": 52,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni16.edu"
+      "admissionsWebsite": "admissions.universityofleeds.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 6,
-        "total": 286
+        "title": "Best Colleges for Engineering",
+        "rank": 120,
+        "total": 334
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 18,
-        "total": 157
+        "rank": 5,
+        "total": 84
       }
     ]
   },
@@ -1579,88 +1587,89 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1940,
-    "students": 25304,
-    "intlPercent": 23,
-    "tuitionFrom": 141695,
-    "acceptanceRate": 70,
+    "founded": 1958,
+    "students": 24912,
+    "intlPercent": 7,
+    "tuitionFrom": 112541,
+    "acceptanceRate": 50,
     "rating": 4.2,
-    "reviews": 2371,
-    "qsRank": 913,
+    "reviews": 392,
+    "qsRank": 325,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Engineering"
+      "Social Science",
+      "Engineering",
+      "Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 96,
-    "applicationDeadline": "2026-01-21",
+    "scholarships": true,
+    "employmentRate": 75,
+    "applicationDeadline": "2026-05-15",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
-      "Engineering"
+      "Social Science",
+      "Engineering",
+      "Science"
     ],
     "tags": [
       "UK",
-      "Arts"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-17.pdf",
-    "website": "www.ukuni17.edu",
+    "website": "www.newcastleuniversity.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A",
-      "diversity": "B-",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C+"
+      "overall": "B",
+      "academics": "A-",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "A-",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1320-1465",
-      "actRange": "25-31",
-      "applicationFee": 89,
+      "applicationDeadline": "January 12",
+      "satRange": "1391-1427",
+      "actRange": "29-33",
+      "applicationFee": 65,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni17.edu"
+      "admissionsWebsite": "admissions.newcastleuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 5,
-        "total": 393
+        "title": "Best Colleges for Social Science",
+        "rank": 6,
+        "total": 160
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 5,
-        "total": 108
+        "rank": 7,
+        "total": 59
       }
     ]
   },
@@ -1677,39 +1686,38 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1956,
-    "students": 29367,
-    "intlPercent": 36,
-    "tuitionFrom": 16843,
-    "acceptanceRate": 43,
-    "rating": 3.8,
-    "reviews": 3092,
-    "qsRank": 411,
+    "founded": 1884,
+    "students": 26593,
+    "intlPercent": 11,
+    "tuitionFrom": 138278,
+    "acceptanceRate": 82,
+    "rating": 4.3,
+    "reviews": 4902,
+    "qsRank": 463,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
       "Management",
-      "Social Science",
       "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 80,
-    "applicationDeadline": "2026-05-23",
+    "scholarships": false,
+    "employmentRate": 99,
+    "applicationDeadline": "2026-05-20",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Social Science",
       "Medicine"
     ],
     "tags": [
@@ -1718,23 +1726,23 @@ export const ukUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-18.pdf",
-    "website": "www.ukuni18.edu",
+    "website": "www.queenmaryuniversityoflondon.edu",
     "grades": {
-      "overall": "A+",
+      "overall": "A",
       "academics": "B+",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B",
+      "diversity": "B-",
+      "athletics": "B-",
+      "value": "A",
       "campus": "A-",
-      "partyScene": "C"
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
@@ -1742,24 +1750,24 @@ export const ukUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 7",
-      "satRange": "1379-1562",
-      "actRange": "24-36",
-      "applicationFee": 58,
+      "satRange": "1374-1576",
+      "actRange": "29-36",
+      "applicationFee": 79,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni18.edu"
+      "admissionsWebsite": "admissions.queenmaryuniversityoflondon.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 46,
-        "total": 122
+        "rank": 26,
+        "total": 466
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 8,
-        "total": 69
+        "rank": 4,
+        "total": 93
       }
     ]
   },
@@ -1771,19 +1779,19 @@ export const ukUniversities: University[] = [
     "city": "City 19",
     "country": "UK",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1940,
-    "students": 34107,
-    "intlPercent": 9,
-    "tuitionFrom": 28908,
-    "acceptanceRate": 57,
-    "rating": 4.1,
-    "reviews": 612,
-    "qsRank": 223,
+    "founded": 1978,
+    "students": 39217,
+    "intlPercent": 22,
+    "tuitionFrom": 99776,
+    "acceptanceRate": 59,
+    "rating": 4.6,
+    "reviews": 583,
+    "qsRank": 334,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1792,75 +1800,73 @@ export const ukUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Social Science",
-      "Engineering",
+      "Arts",
       "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-01-17",
+    "employmentRate": 83,
+    "applicationDeadline": "2026-04-16",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Engineering",
+      "Arts",
       "Science"
     ],
     "tags": [
       "UK",
-      "Social Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-19.pdf",
-    "website": "www.ukuni19.edu",
+    "website": "www.lancasteruniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B+",
-      "diversity": "C+",
+      "overall": "A",
+      "academics": "A+",
+      "diversity": "B-",
       "athletics": "B-",
-      "value": "B-",
+      "value": "B",
       "campus": "B+",
-      "partyScene": "B-"
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Campus city",
       "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1185-1562",
-      "actRange": "26-36",
-      "applicationFee": 78,
+      "applicationDeadline": "January 2",
+      "satRange": "1336-1474",
+      "actRange": "29-35",
+      "applicationFee": 85,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni19.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.lancasteruniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 8,
-        "total": 445
+        "title": "Best Colleges for Arts",
+        "rank": 168,
+        "total": 103
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 6,
-        "total": 62
+        "rank": 2,
+        "total": 152
       }
     ]
   },
@@ -1877,16 +1883,214 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1924,
-    "students": 39970,
-    "intlPercent": 41,
-    "tuitionFrom": 99141,
-    "acceptanceRate": 16,
-    "rating": 4.9,
-    "reviews": 3300,
-    "qsRank": 405,
+    "founded": 1937,
+    "students": 6971,
+    "intlPercent": 34,
+    "tuitionFrom": 94205,
+    "acceptanceRate": 46,
+    "rating": 4,
+    "reviews": 4384,
+    "qsRank": 112,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Campus city",
+    "topFields": [
+      "Engineering",
+      "Medicine"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 91,
+    "applicationDeadline": "2026-09-25",
+    "highlights": [
+      "Top ranked in Engineering",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Engineering",
+      "Medicine"
+    ],
+    "tags": [
+      "UK",
+      "Engineering"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uk-20.pdf",
+    "website": "www.universityofyork.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 12",
+      "satRange": "1397-1501",
+      "actRange": "29-35",
+      "applicationFee": 84,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofyork.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Engineering",
+        "rank": 55,
+        "total": 360
+      },
+      {
+        "title": "Best Value Colleges in UK",
+        "rank": 16,
+        "total": 51
+      }
+    ]
+  },
+  {
+    "id": "u-uk-21",
+    "slug": "exeter-university",
+    "name": "Exeter University",
+    "shortName": "Exeter Uni",
+    "city": "City 21",
+    "country": "UK",
+    "region": "Global",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1947,
+    "students": 28225,
+    "intlPercent": 33,
+    "tuitionFrom": 137350,
+    "acceptanceRate": 59,
+    "rating": 5,
+    "reviews": 2720,
+    "qsRank": 223,
     "degreeLevels": [
       "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Management",
+      "Engineering",
+      "Arts"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 96,
+    "applicationDeadline": "2026-03-10",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management",
+      "Engineering",
+      "Arts"
+    ],
+    "tags": [
+      "UK",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "SAT",
+        "minimumScore": "1200"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uk-21.pdf",
+    "website": "www.exeteruniversity.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "B-",
+      "value": "B",
+      "campus": "A-",
+      "partyScene": "C+"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 9",
+      "satRange": "1348-1580",
+      "actRange": "28-31",
+      "applicationFee": 70,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.exeteruniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 154,
+        "total": 444
+      },
+      {
+        "title": "Best Value Colleges in UK",
+        "rank": 9,
+        "total": 75
+      }
+    ]
+  },
+  {
+    "id": "u-uk-22",
+    "slug": "cardiff-university",
+    "name": "Cardiff University",
+    "shortName": "Cardiff Uni",
+    "city": "City 22",
+    "country": "UK",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1965,
+    "students": 26314,
+    "intlPercent": 16,
+    "tuitionFrom": 127837,
+    "acceptanceRate": 39,
+    "rating": 4.8,
+    "reviews": 1811,
+    "qsRank": 148,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
@@ -1900,8 +2104,8 @@ export const ukUniversities: University[] = [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 94,
-    "applicationDeadline": "2026-03-21",
+    "employmentRate": 98,
+    "applicationDeadline": "2026-03-17",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
@@ -1920,240 +2124,43 @@ export const ukUniversities: University[] = [
         "minimumScore": "1250"
       }
     ],
-    "cdsLink": "https://example.com/cds-uk-20.pdf",
-    "website": "www.ukuni20.edu",
+    "cdsLink": "https://example.com/cds-uk-22.pdf",
+    "website": "www.cardiffuniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B",
-      "campus": "C+",
-      "partyScene": "C"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1362-1532",
-      "actRange": "30-32",
-      "applicationFee": 70,
+      "applicationDeadline": "January 10",
+      "satRange": "1300-1481",
+      "actRange": "30-34",
+      "applicationFee": 54,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni20.edu"
+      "admissionsWebsite": "admissions.cardiffuniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 10,
-        "total": 149
+        "rank": 153,
+        "total": 341
       },
       {
         "title": "Best Value Colleges in UK",
         "rank": 9,
-        "total": 103
-      }
-    ]
-  },
-  {
-    "id": "u-uk-21",
-    "slug": "exeter-university",
-    "name": "Exeter University",
-    "shortName": "Exeter Uni",
-    "city": "City 21",
-    "country": "UK",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1985,
-    "students": 22035,
-    "intlPercent": 47,
-    "tuitionFrom": 144053,
-    "acceptanceRate": 37,
-    "rating": 4.3,
-    "reviews": 1747,
-    "qsRank": 511,
-    "degreeLevels": [
-      "Bachelor's"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Suburban",
-    "topFields": [
-      "Arts",
-      "Management"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-07-22",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Management"
-    ],
-    "tags": [
-      "UK",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "EmSAT",
-        "minimumScore": "1250"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uk-21.pdf",
-    "website": "www.ukuni21.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "B+",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "A",
-      "campus": "B+",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1363-1436",
-      "actRange": "24-34",
-      "applicationFee": 48,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni21.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 23,
-        "total": 191
-      },
-      {
-        "title": "Best Value Colleges in UK",
-        "rank": 18,
-        "total": 151
-      }
-    ]
-  },
-  {
-    "id": "u-uk-22",
-    "slug": "cardiff-university",
-    "name": "Cardiff University",
-    "shortName": "Cardiff Uni",
-    "city": "City 22",
-    "country": "UK",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1972,
-    "students": 10666,
-    "intlPercent": 12,
-    "tuitionFrom": 113048,
-    "acceptanceRate": 54,
-    "rating": 4.6,
-    "reviews": 4974,
-    "qsRank": 77,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Social Science",
-      "Medicine",
-      "Arts"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 80,
-    "applicationDeadline": "2026-08-22",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Medicine",
-      "Arts"
-    ],
-    "tags": [
-      "UK",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uk-22.pdf",
-    "website": "www.ukuni22.edu",
-    "grades": {
-      "overall": "A",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "C+",
-      "value": "A+",
-      "campus": "A",
-      "partyScene": "B-"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1278-1458",
-      "actRange": "27-31",
-      "applicationFee": 89,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.ukuni22.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 46,
-        "total": 189
-      },
-      {
-        "title": "Best Value Colleges in UK",
-        "rank": 5,
         "total": 149
       }
     ]
@@ -2166,64 +2173,65 @@ export const ukUniversities: University[] = [
     "city": "City 23",
     "country": "UK",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1849,
-    "students": 24944,
-    "intlPercent": 45,
-    "tuitionFrom": 96371,
-    "acceptanceRate": 80,
-    "rating": 5,
-    "reviews": 539,
-    "qsRank": 91,
+    "founded": 1870,
+    "students": 7228,
+    "intlPercent": 6,
+    "tuitionFrom": 118512,
+    "acceptanceRate": 31,
+    "rating": 4.1,
+    "reviews": 3580,
+    "qsRank": 105,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Medicine",
-      "Social Science"
+      "Engineering",
+      "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
+    "scholarships": true,
     "employmentRate": 83,
-    "applicationDeadline": "2026-02-11",
+    "applicationDeadline": "2026-08-19",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Social Science"
+      "Engineering",
+      "Science"
     ],
     "tags": [
       "UK",
-      "Medicine"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-23.pdf",
-    "website": "www.ukuni23.edu",
+    "website": "www.universityofbath.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "A+",
-      "athletics": "B+",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "B"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Campus city",
@@ -2233,25 +2241,25 @@ export const ukUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1143-1542",
-      "actRange": "24-33",
-      "applicationFee": 40,
+      "applicationDeadline": "January 1",
+      "satRange": "1303-1439",
+      "actRange": "30-35",
+      "applicationFee": 63,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni23.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofbath.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 4,
-        "total": 286
+        "title": "Best Colleges for Engineering",
+        "rank": 78,
+        "total": 172
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 18,
-        "total": 95
+        "rank": 7,
+        "total": 185
       }
     ]
   },
@@ -2268,88 +2276,89 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1838,
-    "students": 13188,
-    "intlPercent": 22,
-    "tuitionFrom": 16770,
-    "acceptanceRate": 69,
-    "rating": 3.8,
-    "reviews": 2679,
-    "qsRank": 241,
+    "founded": 1909,
+    "students": 34814,
+    "intlPercent": 41,
+    "tuitionFrom": 119147,
+    "acceptanceRate": 74,
+    "rating": 4.1,
+    "reviews": 1303,
+    "qsRank": 211,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Social Science",
-      "Arts"
+      "Management",
+      "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 76,
-    "applicationDeadline": "2026-05-25",
+    "scholarships": false,
+    "employmentRate": 88,
+    "applicationDeadline": "2026-06-12",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Arts"
+      "Management",
+      "Medicine"
     ],
     "tags": [
       "UK",
-      "Social Science"
+      "Management"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-24.pdf",
-    "website": "www.ukuni24.edu",
+    "website": "www.universityofliverpool.edu",
     "grades": {
       "overall": "B+",
       "academics": "B+",
-      "diversity": "B",
-      "athletics": "C",
+      "diversity": "B-",
+      "athletics": "B+",
       "value": "B+",
-      "campus": "B",
-      "partyScene": "B+"
+      "campus": "A-",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1241-1516",
-      "actRange": "26-31",
-      "applicationFee": 85,
+      "applicationDeadline": "January 1",
+      "satRange": "1353-1506",
+      "actRange": "30-35",
+      "applicationFee": 41,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni24.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofliverpool.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 45,
-        "total": 404
+        "title": "Best Colleges for Management",
+        "rank": 47,
+        "total": 225
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 7,
-        "total": 120
+        "rank": 5,
+        "total": 108
       }
     ]
   },
@@ -2366,16 +2375,18 @@ export const ukUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1864,
-    "students": 24111,
-    "intlPercent": 26,
-    "tuitionFrom": 146044,
-    "acceptanceRate": 16,
-    "rating": 4.6,
-    "reviews": 2275,
-    "qsRank": 553,
+    "founded": 1926,
+    "students": 2268,
+    "intlPercent": 48,
+    "tuitionFrom": 105880,
+    "acceptanceRate": 48,
+    "rating": 5,
+    "reviews": 3168,
+    "qsRank": 196,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
@@ -2383,21 +2394,21 @@ export const ukUniversities: University[] = [
     "campusSetting": "Suburban",
     "topFields": [
       "Engineering",
-      "Arts"
+      "Medicine"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": false,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-01-28",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-09-24",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Engineering",
-      "Arts"
+      "Medicine"
     ],
     "tags": [
       "UK",
@@ -2405,48 +2416,48 @@ export const ukUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-uk-25.pdf",
-    "website": "www.ukuni25.edu",
+    "website": "www.universityofreading.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "B",
-      "value": "A+",
-      "campus": "B-",
-      "partyScene": "B-"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Urban",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1291-1596",
-      "actRange": "26-32",
-      "applicationFee": 78,
+      "applicationDeadline": "January 7",
+      "satRange": "1371-1578",
+      "actRange": "28-33",
+      "applicationFee": 61,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.ukuni25.edu"
+      "admissionsWebsite": "admissions.universityofreading.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 20,
-        "total": 159
+        "rank": 88,
+        "total": 122
       },
       {
         "title": "Best Value Colleges in UK",
-        "rank": 2,
-        "total": 79
+        "rank": 6,
+        "total": 82
       }
     ]
   }

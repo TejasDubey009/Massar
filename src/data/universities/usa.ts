@@ -9,43 +9,47 @@ export const usaUniversities: University[] = [
     "city": "City 1",
     "country": "USA",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1906,
-    "students": 38364,
-    "intlPercent": 39,
-    "tuitionFrom": 95130,
-    "acceptanceRate": 48,
-    "rating": 3.7,
-    "reviews": 908,
-    "qsRank": 756,
+    "founded": 2002,
+    "students": 12958,
+    "intlPercent": 11,
+    "tuitionFrom": 225844,
+    "acceptanceRate": 5,
+    "rating": 4.5,
+    "reviews": 564,
+    "qsRank": 1,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
       "Engineering",
-      "Medicine"
+      "Arts",
+      "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 83,
-    "applicationDeadline": "2026-08-20",
+    "scholarships": true,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-07-26",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Engineering",
-      "Medicine"
+      "Arts",
+      "Science"
     ],
     "tags": [
       "USA",
@@ -58,43 +62,43 @@ export const usaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-usa-1.pdf",
-    "website": "www.usauni1.edu",
+    "website": "www.massachusettsinstituteoftechnologymit.edu",
     "grades": {
-      "overall": "B-",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B-",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "A-",
-      "partyScene": "C"
+      "diversity": "A+",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1119-1506",
-      "actRange": "27-35",
-      "applicationFee": 48,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 4",
+      "satRange": "1370-1538",
+      "actRange": "28-33",
+      "applicationFee": 62,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni1.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.massachusettsinstituteoftechnologymit.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 37,
-        "total": 279
+        "rank": 5,
+        "total": 201
       },
       {
         "title": "Best Value Colleges in USA",
         "rank": 20,
-        "total": 155
+        "total": 90
       }
     ]
   },
@@ -111,87 +115,86 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1921,
-    "students": 37609,
-    "intlPercent": 16,
-    "tuitionFrom": 14650,
-    "acceptanceRate": 71,
-    "rating": 3.9,
-    "reviews": 1487,
-    "qsRank": 922,
+    "founded": 1940,
+    "students": 23493,
+    "intlPercent": 18,
+    "tuitionFrom": 102914,
+    "acceptanceRate": 9,
+    "rating": 4,
+    "reviews": 181,
+    "qsRank": 6,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Management",
-      "Arts"
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 83,
-    "applicationDeadline": "2026-09-27",
+    "scholarships": false,
+    "employmentRate": 73,
+    "applicationDeadline": "2026-07-15",
     "highlights": [
-      "Top ranked in Management",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Management",
-      "Arts"
+      "Engineering"
     ],
     "tags": [
       "USA",
-      "Management"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-2.pdf",
-    "website": "www.usauni2.edu",
+    "website": "www.stanforduniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "A-",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Campus city",
       "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 7",
-      "satRange": "1111-1559",
-      "actRange": "27-32",
-      "applicationFee": 87,
-      "satActRequired": "Considered but not required",
+      "satRange": "1379-1447",
+      "actRange": "30-36",
+      "applicationFee": 74,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni2.edu"
+      "admissionsWebsite": "admissions.stanforduniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 20,
-        "total": 306
+        "title": "Best Colleges for Engineering",
+        "rank": 15,
+        "total": 254
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 3,
-        "total": 167
+        "rank": 13,
+        "total": 151
       }
     ]
   },
@@ -208,14 +211,14 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1801,
-    "students": 25391,
-    "intlPercent": 47,
-    "tuitionFrom": 33083,
-    "acceptanceRate": 37,
-    "rating": 4.8,
-    "reviews": 3476,
-    "qsRank": 187,
+    "founded": 1913,
+    "students": 36341,
+    "intlPercent": 16,
+    "tuitionFrom": 236829,
+    "acceptanceRate": 14,
+    "rating": 5,
+    "reviews": 789,
+    "qsRank": 4,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -224,73 +227,73 @@ export const usaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
+      "Science",
       "Engineering"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-07-19",
+    "employmentRate": 79,
+    "applicationDeadline": "2026-08-16",
     "highlights": [
-      "Top ranked in Arts",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Arts",
+      "Science",
       "Engineering"
     ],
     "tags": [
       "USA",
-      "Arts"
+      "Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-3.pdf",
-    "website": "www.usauni3.edu",
+    "website": "www.harvarduniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "A-",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "B"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1168-1562",
-      "actRange": "30-31",
-      "applicationFee": 75,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 12",
+      "satRange": "1344-1508",
+      "actRange": "28-34",
+      "applicationFee": 44,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni3.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.harvarduniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Arts",
-        "rank": 36,
-        "total": 348
+        "title": "Best Colleges for Science",
+        "rank": 2,
+        "total": 291
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 8,
-        "total": 154
+        "rank": 11,
+        "total": 173
       }
     ]
   },
@@ -307,15 +310,16 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1810,
-    "students": 27414,
-    "intlPercent": 27,
-    "tuitionFrom": 74255,
-    "acceptanceRate": 57,
-    "rating": 4.1,
-    "reviews": 1651,
-    "qsRank": 917,
+    "founded": 1982,
+    "students": 5834,
+    "intlPercent": 47,
+    "tuitionFrom": 206071,
+    "acceptanceRate": 5,
+    "rating": 4.2,
+    "reviews": 973,
+    "qsRank": 10,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -324,69 +328,71 @@ export const usaUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Social Science"
+      "Management",
+      "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-07-17",
+    "employmentRate": 74,
+    "applicationDeadline": "2026-09-26",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science"
+      "Management",
+      "Engineering"
     ],
     "tags": [
       "USA",
-      "Social Science"
+      "Management"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-4.pdf",
-    "website": "www.usauni4.edu",
+    "website": "www.californiainstituteoftechnologycaltech.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A",
-      "diversity": "A-",
-      "athletics": "C+",
-      "value": "B+",
-      "campus": "B-",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1333-1514",
-      "actRange": "26-32",
-      "applicationFee": 67,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 4",
+      "satRange": "1377-1529",
+      "actRange": "28-36",
+      "applicationFee": 73,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni4.edu"
+      "admissionsWebsite": "admissions.californiainstituteoftechnologycaltech.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 3,
-        "total": 339
+        "title": "Best Colleges for Management",
+        "rank": 14,
+        "total": 410
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 4,
-        "total": 88
+        "rank": 7,
+        "total": 120
       }
     ]
   },
@@ -398,91 +404,94 @@ export const usaUniversities: University[] = [
     "city": "City 5",
     "country": "USA",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1846,
-    "students": 11626,
-    "intlPercent": 38,
-    "tuitionFrom": 134930,
-    "acceptanceRate": 27,
-    "rating": 4,
-    "reviews": 1845,
-    "qsRank": 287,
+    "founded": 1859,
+    "students": 12482,
+    "intlPercent": 50,
+    "tuitionFrom": 197171,
+    "acceptanceRate": 19,
+    "rating": 4.4,
+    "reviews": 2947,
+    "qsRank": 21,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
+      "Arts",
       "Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": false,
+    "scholarships": true,
     "employmentRate": 74,
-    "applicationDeadline": "2026-03-18",
+    "applicationDeadline": "2026-09-10",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Arts",
       "Science"
     ],
     "tags": [
       "USA",
-      "Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-5.pdf",
-    "website": "www.usauni5.edu",
+    "website": "www.universityofchicago.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "B-",
-      "partyScene": "C+"
+      "diversity": "A+",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1267-1562",
-      "actRange": "29-31",
-      "applicationFee": 81,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 15",
+      "satRange": "1335-1426",
+      "actRange": "30-31",
+      "applicationFee": 87,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni5.edu"
+      "admissionsWebsite": "admissions.universityofchicago.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 37,
-        "total": 405
+        "title": "Best Colleges for Arts",
+        "rank": 10,
+        "total": 396
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 8,
-        "total": 81
+        "rank": 2,
+        "total": 156
       }
     ]
   },
@@ -499,14 +508,14 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1883,
-    "students": 18670,
-    "intlPercent": 50,
-    "tuitionFrom": 4659,
-    "acceptanceRate": 11,
-    "rating": 3.6,
-    "reviews": 1204,
-    "qsRank": 443,
+    "founded": 1929,
+    "students": 6004,
+    "intlPercent": 34,
+    "tuitionFrom": 215660,
+    "acceptanceRate": 12,
+    "rating": 5,
+    "reviews": 1581,
+    "qsRank": 11,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -517,26 +526,28 @@ export const usaUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Medicine",
-      "Management"
+      "Engineering",
+      "Social Science",
+      "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-08-24",
+    "employmentRate": 87,
+    "applicationDeadline": "2026-03-25",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
-      "Management"
+      "Engineering",
+      "Social Science",
+      "Arts"
     ],
     "tags": [
       "USA",
-      "Medicine"
+      "Engineering"
     ],
     "exams": [
       {
@@ -545,43 +556,43 @@ export const usaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-usa-6.pdf",
-    "website": "www.usauni6.edu",
+    "website": "www.universityofpennsylvania.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1239-1585",
-      "actRange": "28-36",
-      "applicationFee": 59,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 14",
+      "satRange": "1361-1528",
+      "actRange": "30-33",
+      "applicationFee": 58,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni6.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofpennsylvania.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 11,
-        "total": 258
+        "title": "Best Colleges for Engineering",
+        "rank": 14,
+        "total": 471
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 9,
-        "total": 196
+        "rank": 13,
+        "total": 194
       }
     ]
   },
@@ -598,44 +609,41 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1902,
-    "students": 1851,
-    "intlPercent": 42,
-    "tuitionFrom": 109497,
-    "acceptanceRate": 56,
-    "rating": 4.8,
-    "reviews": 3936,
-    "qsRank": 981,
+    "founded": 1906,
+    "students": 18162,
+    "intlPercent": 6,
+    "tuitionFrom": 141787,
+    "acceptanceRate": 17,
+    "rating": 4.7,
+    "reviews": 4695,
+    "qsRank": 22,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Engineering",
-      "Management",
-      "Science"
+      "Social Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 77,
-    "applicationDeadline": "2026-09-12",
+    "employmentRate": 97,
+    "applicationDeadline": "2026-09-18",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Management",
-      "Science"
+      "Social Science"
     ],
     "tags": [
       "USA",
-      "Engineering"
+      "Social Science"
     ],
     "exams": [
       {
@@ -644,43 +652,43 @@ export const usaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-usa-7.pdf",
-    "website": "www.usauni7.edu",
+    "website": "www.princetonuniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A",
-      "diversity": "A",
-      "athletics": "B-",
-      "value": "B-",
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A",
+      "value": "A+",
       "campus": "A",
-      "partyScene": "B-"
+      "partyScene": "A-"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1226-1546",
-      "actRange": "24-35",
-      "applicationFee": 88,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 8",
+      "satRange": "1313-1506",
+      "actRange": "30-34",
+      "applicationFee": 45,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni7.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.princetonuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 23,
-        "total": 451
+        "title": "Best Colleges for Social Science",
+        "rank": 17,
+        "total": 365
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 1,
-        "total": 51
+        "rank": 9,
+        "total": 109
       }
     ]
   },
@@ -692,20 +700,21 @@ export const usaUniversities: University[] = [
     "city": "City 8",
     "country": "USA",
     "region": "Global",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1938,
-    "students": 18152,
-    "intlPercent": 42,
-    "tuitionFrom": 108584,
-    "acceptanceRate": 19,
-    "rating": 4.1,
-    "reviews": 1947,
-    "qsRank": 589,
+    "founded": 1904,
+    "students": 2398,
+    "intlPercent": 44,
+    "tuitionFrom": 151788,
+    "acceptanceRate": 30,
+    "rating": 4.2,
+    "reviews": 2337,
+    "qsRank": 23,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -714,71 +723,71 @@ export const usaUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Arts"
+      "Arts",
+      "Management"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 83,
-    "applicationDeadline": "2026-01-21",
+    "employmentRate": 77,
+    "applicationDeadline": "2026-06-11",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Arts"
+      "Arts",
+      "Management"
     ],
     "tags": [
       "USA",
-      "Engineering"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-8.pdf",
-    "website": "www.usauni8.edu",
+    "website": "www.yaleuniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A",
-      "diversity": "A-",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "B-",
-      "partyScene": "B"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1221-1509",
-      "actRange": "27-33",
-      "applicationFee": 49,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 13",
+      "satRange": "1305-1422",
+      "actRange": "28-33",
+      "applicationFee": 77,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni8.edu"
+      "admissionsWebsite": "admissions.yaleuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 33,
-        "total": 405
+        "title": "Best Colleges for Arts",
+        "rank": 5,
+        "total": 302
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 10,
-        "total": 184
+        "rank": 4,
+        "total": 166
       }
     ]
   },
@@ -795,45 +804,46 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1815,
-    "students": 7700,
-    "intlPercent": 29,
-    "tuitionFrom": 71260,
-    "acceptanceRate": 71,
-    "rating": 4,
-    "reviews": 4139,
-    "qsRank": 64,
+    "founded": 1942,
+    "students": 19832,
+    "intlPercent": 32,
+    "tuitionFrom": 202602,
+    "acceptanceRate": 7,
+    "rating": 4.8,
+    "reviews": 4259,
+    "qsRank": 16,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
+      "Management",
       "Social Science",
-      "Management"
+      "Arts"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 86,
-    "applicationDeadline": "2026-04-22",
+    "scholarships": false,
+    "employmentRate": 85,
+    "applicationDeadline": "2026-05-22",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
+      "Management",
       "Social Science",
-      "Management"
+      "Arts"
     ],
     "tags": [
       "USA",
-      "Science"
+      "Management"
     ],
     "exams": [
       {
@@ -842,43 +852,43 @@ export const usaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-usa-9.pdf",
-    "website": "www.usauni9.edu",
+    "website": "www.cornelluniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "B",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "A",
-      "campus": "C+",
-      "partyScene": "C+"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1196-1500",
-      "actRange": "24-31",
-      "applicationFee": 83,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 12",
+      "satRange": "1374-1555",
+      "actRange": "29-36",
+      "applicationFee": 77,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni9.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.cornelluniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 7,
-        "total": 146
+        "title": "Best Colleges for Management",
+        "rank": 16,
+        "total": 232
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 16,
-        "total": 125
+        "rank": 13,
+        "total": 99
       }
     ]
   },
@@ -890,240 +900,46 @@ export const usaUniversities: University[] = [
     "city": "City 10",
     "country": "USA",
     "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1948,
-    "students": 6886,
-    "intlPercent": 28,
-    "tuitionFrom": 27225,
-    "acceptanceRate": 68,
-    "rating": 4.5,
-    "reviews": 2632,
-    "qsRank": 340,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Arts",
-      "Medicine"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-08-26",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Medicine"
-    ],
-    "tags": [
-      "USA",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-10.pdf",
-    "website": "www.usauni10.edu",
-    "grades": {
-      "overall": "B-",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "B+",
-      "value": "B-",
-      "campus": "B+",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1101-1544",
-      "actRange": "30-34",
-      "applicationFee": 68,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni10.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 46,
-        "total": 109
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 5,
-        "total": 138
-      }
-    ]
-  },
-  {
-    "id": "u-usa-11",
-    "slug": "johns-hopkins-university",
-    "name": "Johns Hopkins University",
-    "shortName": "Johns Uni",
-    "city": "City 11",
-    "country": "USA",
-    "region": "Global",
     "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2001,
-    "students": 9364,
-    "intlPercent": 22,
-    "tuitionFrom": 58073,
-    "acceptanceRate": 84,
-    "rating": 5,
-    "reviews": 754,
-    "qsRank": 850,
+    "founded": 1869,
+    "students": 18247,
+    "intlPercent": 33,
+    "tuitionFrom": 112808,
+    "acceptanceRate": 26,
+    "rating": 4.7,
+    "reviews": 2311,
+    "qsRank": 34,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Science",
-      "Engineering"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-09-12",
-    "highlights": [
-      "Top ranked in Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Science",
-      "Engineering"
-    ],
-    "tags": [
-      "USA",
-      "Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-11.pdf",
-    "website": "www.usauni11.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "B+",
-      "diversity": "A",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1220-1481",
-      "actRange": "30-33",
-      "applicationFee": 57,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni11.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Science",
-        "rank": 6,
-        "total": 418
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 3,
-        "total": 83
-      }
-    ]
-  },
-  {
-    "id": "u-usa-12",
-    "slug": "university-of-michigan-ann-arbor",
-    "name": "University of Michigan-Ann Arbor",
-    "shortName": "University Uni",
-    "city": "City 12",
-    "country": "USA",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1813,
-    "students": 33449,
-    "intlPercent": 6,
-    "tuitionFrom": 4513,
-    "acceptanceRate": 66,
-    "rating": 4.9,
-    "reviews": 1031,
-    "qsRank": 921,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
       "Engineering",
-      "Social Science"
+      "Management",
+      "Arts"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 72,
-    "applicationDeadline": "2026-01-10",
+    "employmentRate": 93,
+    "applicationDeadline": "2026-01-17",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Engineering",
-      "Social Science"
+      "Management",
+      "Arts"
     ],
     "tags": [
       "USA",
@@ -1135,16 +951,215 @@ export const usaUniversities: University[] = [
         "minimumScore": "1200"
       }
     ],
-    "cdsLink": "https://example.com/cds-usa-12.pdf",
-    "website": "www.usauni12.edu",
+    "cdsLink": "https://example.com/cds-usa-10.pdf",
+    "website": "www.columbiauniversity.edu",
     "grades": {
-      "overall": "B-",
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 3",
+      "satRange": "1384-1519",
+      "actRange": "28-33",
+      "applicationFee": 84,
+      "satActRequired": "Required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.columbiauniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Engineering",
+        "rank": 4,
+        "total": 445
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 13,
+        "total": 168
+      }
+    ]
+  },
+  {
+    "id": "u-usa-11",
+    "slug": "johns-hopkins-university",
+    "name": "Johns Hopkins University",
+    "shortName": "Johns Uni",
+    "city": "City 11",
+    "country": "USA",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1916,
+    "students": 33320,
+    "intlPercent": 39,
+    "tuitionFrom": 197112,
+    "acceptanceRate": 29,
+    "rating": 4.2,
+    "reviews": 2406,
+    "qsRank": 32,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Management",
+      "Social Science",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 83,
+    "applicationDeadline": "2026-07-28",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management",
+      "Social Science",
+      "Engineering"
+    ],
+    "tags": [
+      "USA",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "SAT",
+        "minimumScore": "1200"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-11.pdf",
+    "website": "www.johnshopkinsuniversity.edu",
+    "grades": {
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "B+"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 15",
+      "satRange": "1360-1420",
+      "actRange": "29-35",
+      "applicationFee": 79,
+      "satActRequired": "Required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.johnshopkinsuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 35,
+        "total": 144
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 7,
+        "total": 127
+      }
+    ]
+  },
+  {
+    "id": "u-usa-12",
+    "slug": "university-of-michigan-ann-arbor",
+    "name": "University of Michigan-Ann Arbor",
+    "shortName": "University Uni",
+    "city": "City 12",
+    "country": "USA",
+    "region": "Global",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1901,
+    "students": 33865,
+    "intlPercent": 20,
+    "tuitionFrom": 117212,
+    "acceptanceRate": 55,
+    "rating": 5,
+    "reviews": 3899,
+    "qsRank": 442,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Medicine",
+      "Social Science"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 81,
+    "applicationDeadline": "2026-03-26",
+    "highlights": [
+      "Top ranked in Medicine",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Medicine",
+      "Social Science"
+    ],
+    "tags": [
+      "USA",
+      "Medicine"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-12.pdf",
+    "website": "www.universityofmichiganannarbor.edu",
+    "grades": {
+      "overall": "B+",
       "academics": "B+",
       "diversity": "B-",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "B+",
-      "partyScene": "C"
+      "athletics": "C+",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
       "setting": "Suburban",
@@ -1154,25 +1169,25 @@ export const usaUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1170-1541",
-      "actRange": "26-33",
-      "applicationFee": 45,
+      "applicationDeadline": "January 13",
+      "satRange": "1363-1527",
+      "actRange": "30-34",
+      "applicationFee": 52,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni12.edu"
+      "admissionsWebsite": "admissions.universityofmichiganannarbor.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 33,
-        "total": 189
+        "title": "Best Colleges for Medicine",
+        "rank": 230,
+        "total": 204
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 6,
-        "total": 85
+        "rank": 7,
+        "total": 115
       }
     ]
   },
@@ -1189,33 +1204,31 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1821,
-    "students": 1198,
-    "intlPercent": 9,
-    "tuitionFrom": 77546,
+    "founded": 1946,
+    "students": 3127,
+    "intlPercent": 44,
+    "tuitionFrom": 125360,
     "acceptanceRate": 14,
-    "rating": 4.5,
-    "reviews": 1553,
-    "qsRank": 238,
+    "rating": 4.4,
+    "reviews": 3709,
+    "qsRank": 12,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
       "Science",
       "Engineering"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 76,
-    "applicationDeadline": "2026-08-18",
+    "scholarships": false,
+    "employmentRate": 97,
+    "applicationDeadline": "2026-06-11",
     "highlights": [
       "Top ranked in Science",
       "High employment rate for graduates"
@@ -1230,48 +1243,48 @@ export const usaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-13.pdf",
-    "website": "www.usauni13.edu",
+    "website": "www.universityofcaliforniaberkeleyucb.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "B"
+      "diversity": "A",
+      "athletics": "A",
+      "value": "A+",
+      "campus": "A+",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1104-1416",
-      "actRange": "25-35",
-      "applicationFee": 68,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 8",
+      "satRange": "1331-1520",
+      "actRange": "29-31",
+      "applicationFee": 40,
+      "satActRequired": "Required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni13.edu"
+      "admissionsWebsite": "admissions.universityofcaliforniaberkeleyucb.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Science",
-        "rank": 44,
-        "total": 333
+        "rank": 15,
+        "total": 396
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 1,
-        "total": 198
+        "rank": 7,
+        "total": 114
       }
     ]
   },
@@ -1283,21 +1296,20 @@ export const usaUniversities: University[] = [
     "city": "City 14",
     "country": "USA",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1944,
-    "students": 28100,
-    "intlPercent": 28,
-    "tuitionFrom": 30235,
-    "acceptanceRate": 68,
-    "rating": 3.6,
-    "reviews": 2214,
-    "qsRank": 808,
+    "founded": 1942,
+    "students": 36763,
+    "intlPercent": 7,
+    "tuitionFrom": 211359,
+    "acceptanceRate": 30,
+    "rating": 4.6,
+    "reviews": 1048,
+    "qsRank": 189,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -1306,26 +1318,26 @@ export const usaUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Medicine",
+      "Science",
       "Arts"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 81,
-    "applicationDeadline": "2026-01-22",
+    "employmentRate": 90,
+    "applicationDeadline": "2026-05-26",
     "highlights": [
-      "Top ranked in Medicine",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Medicine",
+      "Science",
       "Arts"
     ],
     "tags": [
       "USA",
-      "Medicine"
+      "Science"
     ],
     "exams": [
       {
@@ -1334,43 +1346,43 @@ export const usaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-usa-14.pdf",
-    "website": "www.usauni14.edu",
+    "website": "www.northwesternuniversity.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A+",
-      "diversity": "B-",
-      "athletics": "C",
-      "value": "A",
-      "campus": "C+",
-      "partyScene": "C+"
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1119-1412",
-      "actRange": "24-32",
-      "applicationFee": 72,
+      "applicationDeadline": "January 11",
+      "satRange": "1306-1467",
+      "actRange": "29-31",
+      "applicationFee": 51,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni14.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.northwesternuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Medicine",
-        "rank": 4,
-        "total": 264
+        "title": "Best Colleges for Science",
+        "rank": 71,
+        "total": 272
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 20,
-        "total": 89
+        "rank": 13,
+        "total": 154
       }
     ]
   },
@@ -1387,14 +1399,14 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1933,
-    "students": 22657,
-    "intlPercent": 40,
-    "tuitionFrom": 17317,
-    "acceptanceRate": 13,
-    "rating": 4.5,
-    "reviews": 550,
-    "qsRank": 784,
+    "founded": 1902,
+    "students": 38699,
+    "intlPercent": 41,
+    "tuitionFrom": 214739,
+    "acceptanceRate": 19,
+    "rating": 4.7,
+    "reviews": 3158,
+    "qsRank": 43,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1402,73 +1414,73 @@ export const usaUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Engineering",
-      "Arts"
+      "Medicine",
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 96,
-    "applicationDeadline": "2026-02-26",
+    "scholarships": true,
+    "employmentRate": 97,
+    "applicationDeadline": "2026-07-11",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Arts"
+      "Medicine",
+      "Engineering"
     ],
     "tags": [
       "USA",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-15.pdf",
-    "website": "www.usauni15.edu",
+    "website": "www.newyorkuniversitynyu.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "A-",
-      "diversity": "A-",
-      "athletics": "B",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C+"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "A-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1109-1433",
-      "actRange": "26-34",
-      "applicationFee": 49,
-      "satActRequired": "Considered but not required",
+      "applicationDeadline": "January 11",
+      "satRange": "1384-1485",
+      "actRange": "30-36",
+      "applicationFee": 74,
+      "satActRequired": "Required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni15.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.newyorkuniversitynyu.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 38,
-        "total": 146
+        "title": "Best Colleges for Medicine",
+        "rank": 34,
+        "total": 232
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 15,
-        "total": 106
+        "rank": 20,
+        "total": 81
       }
     ]
   },
@@ -1485,16 +1497,15 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2000,
-    "students": 6299,
-    "intlPercent": 47,
-    "tuitionFrom": 44496,
-    "acceptanceRate": 37,
-    "rating": 4.5,
-    "reviews": 2084,
-    "qsRank": 320,
+    "founded": 1816,
+    "students": 9298,
+    "intlPercent": 14,
+    "tuitionFrom": 124930,
+    "acceptanceRate": 52,
+    "rating": 4.6,
+    "reviews": 4477,
+    "qsRank": 440,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -1503,221 +1514,22 @@ export const usaUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Arts",
-      "Social Science"
+      "Management",
+      "Arts"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 75,
-    "applicationDeadline": "2026-01-28",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Social Science"
-    ],
-    "tags": [
-      "USA",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-16.pdf",
-    "website": "www.usauni16.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "A-",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B-",
-      "partyScene": "B-"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 13",
-      "satRange": "1150-1562",
-      "actRange": "25-36",
-      "applicationFee": 51,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni16.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 27,
-        "total": 237
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 9,
-        "total": 113
-      }
-    ]
-  },
-  {
-    "id": "u-usa-17",
-    "slug": "duke-university",
-    "name": "Duke University",
-    "shortName": "Duke University",
-    "city": "City 17",
-    "country": "USA",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1974,
-    "students": 37109,
-    "intlPercent": 28,
-    "tuitionFrom": 100950,
-    "acceptanceRate": 57,
-    "rating": 4.8,
-    "reviews": 3490,
-    "qsRank": 901,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Management",
-      "Medicine",
-      "Arts"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": false,
-    "employmentRate": 73,
-    "applicationDeadline": "2026-04-12",
+    "employmentRate": 71,
+    "applicationDeadline": "2026-09-13",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Medicine",
       "Arts"
-    ],
-    "tags": [
-      "USA",
-      "Management"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-17.pdf",
-    "website": "www.usauni17.edu",
-    "grades": {
-      "overall": "A",
-      "academics": "A-",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "A-",
-      "campus": "A-",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1294-1587",
-      "actRange": "28-34",
-      "applicationFee": 59,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni17.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Management",
-        "rank": 41,
-        "total": 344
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 8,
-        "total": 90
-      }
-    ]
-  },
-  {
-    "id": "u-usa-18",
-    "slug": "carnegie-mellon-university",
-    "name": "Carnegie Mellon University",
-    "shortName": "Carnegie Uni",
-    "city": "City 18",
-    "country": "USA",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 2001,
-    "students": 34970,
-    "intlPercent": 12,
-    "tuitionFrom": 35210,
-    "acceptanceRate": 83,
-    "rating": 4,
-    "reviews": 4854,
-    "qsRank": 201,
-    "degreeLevels": [
-      "Bachelor's"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Management",
-      "Science",
-      "Social Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 82,
-    "applicationDeadline": "2026-04-12",
-    "highlights": [
-      "Top ranked in Management",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Management",
-      "Science",
-      "Social Science"
     ],
     "tags": [
       "USA",
@@ -1729,44 +1541,241 @@ export const usaUniversities: University[] = [
         "minimumScore": "1200"
       }
     ],
-    "cdsLink": "https://example.com/cds-usa-18.pdf",
-    "website": "www.usauni18.edu",
+    "cdsLink": "https://example.com/cds-usa-16.pdf",
+    "website": "www.universityofcalifornialosangelesucla.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "B+"
+      "overall": "A",
+      "academics": "A+",
+      "diversity": "B-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B-",
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 9",
+      "satRange": "1304-1452",
+      "actRange": "29-36",
+      "applicationFee": 70,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofcalifornialosangelesucla.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 357,
+        "total": 446
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 6,
+        "total": 164
+      }
+    ]
+  },
+  {
+    "id": "u-usa-17",
+    "slug": "duke-university",
+    "name": "Duke University",
+    "shortName": "Duke University",
+    "city": "City 17",
+    "country": "USA",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1837,
+    "students": 39865,
+    "intlPercent": 46,
+    "tuitionFrom": 187625,
+    "acceptanceRate": 66,
+    "rating": 4.2,
+    "reviews": 3156,
+    "qsRank": 212,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Arts",
+      "Management"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 87,
+    "applicationDeadline": "2026-07-24",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Management"
+    ],
+    "tags": [
+      "USA",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "SAT",
+        "minimumScore": "1200"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-17.pdf",
+    "website": "www.dukeuniversity.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "B",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1359-1496",
-      "actRange": "26-32",
-      "applicationFee": 68,
+      "applicationDeadline": "January 7",
+      "satRange": "1342-1532",
+      "actRange": "28-35",
+      "applicationFee": 54,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni18.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.dukeuniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Management",
-        "rank": 40,
-        "total": 163
+        "title": "Best Colleges for Arts",
+        "rank": 32,
+        "total": 149
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 20,
-        "total": 92
+        "rank": 2,
+        "total": 152
+      }
+    ]
+  },
+  {
+    "id": "u-usa-18",
+    "slug": "carnegie-mellon-university",
+    "name": "Carnegie Mellon University",
+    "shortName": "Carnegie Uni",
+    "city": "City 18",
+    "country": "USA",
+    "region": "Global",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1825,
+    "students": 38649,
+    "intlPercent": 8,
+    "tuitionFrom": 94282,
+    "acceptanceRate": 53,
+    "rating": 4.4,
+    "reviews": 1945,
+    "qsRank": 426,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Social Science",
+      "Engineering",
+      "Medicine"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": false,
+    "employmentRate": 80,
+    "applicationDeadline": "2026-08-26",
+    "highlights": [
+      "Top ranked in Social Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Social Science",
+      "Engineering",
+      "Medicine"
+    ],
+    "tags": [
+      "USA",
+      "Social Science"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-18.pdf",
+    "website": "www.carnegiemellonuniversity.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B-",
+      "value": "B",
+      "campus": "B-",
+      "partyScene": "B"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 10",
+      "satRange": "1321-1430",
+      "actRange": "30-32",
+      "applicationFee": 87,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.carnegiemellonuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Social Science",
+        "rank": 98,
+        "total": 294
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 19,
+        "total": 164
       }
     ]
   },
@@ -1778,47 +1787,51 @@ export const usaUniversities: University[] = [
     "city": "City 19",
     "country": "USA",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1848,
-    "students": 28701,
-    "intlPercent": 10,
-    "tuitionFrom": 137922,
-    "acceptanceRate": 76,
-    "rating": 4.7,
-    "reviews": 1553,
-    "qsRank": 323,
+    "founded": 1922,
+    "students": 38964,
+    "intlPercent": 47,
+    "tuitionFrom": 202298,
+    "acceptanceRate": 53,
+    "rating": 4.6,
+    "reviews": 284,
+    "qsRank": 414,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
     "campusSetting": "Suburban",
     "topFields": [
+      "Arts",
       "Social Science",
-      "Management"
+      "Medicine"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-07-10",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-07-21",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
+      "Arts",
       "Social Science",
-      "Management"
+      "Medicine"
     ],
     "tags": [
       "USA",
-      "Social Science"
+      "Arts"
     ],
     "exams": [
       {
@@ -1827,43 +1840,43 @@ export const usaUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-usa-19.pdf",
-    "website": "www.usauni19.edu",
+    "website": "www.universityofcaliforniasandiegoucsd.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A",
-      "diversity": "B+",
-      "athletics": "B+",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "C+"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1173-1469",
-      "actRange": "26-31",
-      "applicationFee": 40,
+      "applicationDeadline": "January 3",
+      "satRange": "1358-1583",
+      "actRange": "28-33",
+      "applicationFee": 73,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni19.edu"
+      "admissionsWebsite": "admissions.universityofcaliforniasandiegoucsd.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 43,
-        "total": 217
+        "title": "Best Colleges for Arts",
+        "rank": 41,
+        "total": 362
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 1,
-        "total": 61
+        "rank": 6,
+        "total": 65
       }
     ]
   },
@@ -1880,16 +1893,15 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1822,
-    "students": 9998,
-    "intlPercent": 40,
-    "tuitionFrom": 114853,
-    "acceptanceRate": 69,
-    "rating": 4.3,
-    "reviews": 4113,
-    "qsRank": 500,
+    "founded": 1960,
+    "students": 14366,
+    "intlPercent": 30,
+    "tuitionFrom": 183672,
+    "acceptanceRate": 34,
+    "rating": 4.4,
+    "reviews": 1892,
+    "qsRank": 172,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -1899,21 +1911,23 @@ export const usaUniversities: University[] = [
     "campusSetting": "Urban",
     "topFields": [
       "Social Science",
-      "Science"
+      "Science",
+      "Management"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 84,
-    "applicationDeadline": "2026-07-19",
+    "employmentRate": 79,
+    "applicationDeadline": "2026-06-26",
     "highlights": [
       "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Social Science",
-      "Science"
+      "Science",
+      "Management"
     ],
     "tags": [
       "USA",
@@ -1921,48 +1935,48 @@ export const usaUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-20.pdf",
-    "website": "www.usauni20.edu",
+    "website": "www.brownuniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "B",
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A",
+      "athletics": "B+",
+      "value": "A-",
       "campus": "B+",
-      "partyScene": "C+"
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1214-1575",
-      "actRange": "25-32",
-      "applicationFee": 61,
+      "applicationDeadline": "January 9",
+      "satRange": "1303-1484",
+      "actRange": "29-34",
+      "applicationFee": 62,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni20.edu"
+      "admissionsWebsite": "admissions.brownuniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Social Science",
-        "rank": 13,
-        "total": 148
+        "rank": 72,
+        "total": 494
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 20,
-        "total": 136
+        "rank": 7,
+        "total": 112
       }
     ]
   },
@@ -1979,311 +1993,18 @@ export const usaUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1851,
-    "students": 26715,
-    "intlPercent": 28,
-    "tuitionFrom": 137311,
-    "acceptanceRate": 56,
-    "rating": 4.1,
-    "reviews": 3396,
-    "qsRank": 769,
+    "founded": 1988,
+    "students": 3011,
+    "intlPercent": 11,
+    "tuitionFrom": 238319,
+    "acceptanceRate": 31,
+    "rating": 5,
+    "reviews": 3333,
+    "qsRank": 143,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
       "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Science",
-      "Arts"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 89,
-    "applicationDeadline": "2026-02-10",
-    "highlights": [
-      "Top ranked in Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Science",
-      "Arts"
-    ],
-    "tags": [
-      "USA",
-      "Science"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-21.pdf",
-    "website": "www.usauni21.edu",
-    "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "A",
-      "athletics": "A-",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1170-1600",
-      "actRange": "26-33",
-      "applicationFee": 76,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni21.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Science",
-        "rank": 4,
-        "total": 179
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 12,
-        "total": 104
-      }
-    ]
-  },
-  {
-    "id": "u-usa-22",
-    "slug": "university-of-washington",
-    "name": "University of Washington",
-    "shortName": "University Uni",
-    "city": "City 22",
-    "country": "USA",
-    "region": "Global",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1879,
-    "students": 20617,
-    "intlPercent": 35,
-    "tuitionFrom": 69119,
-    "acceptanceRate": 29,
-    "rating": 4.5,
-    "reviews": 2082,
-    "qsRank": 721,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Social Science",
-      "Medicine"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-03-20",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Medicine"
-    ],
-    "tags": [
-      "USA",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-22.pdf",
-    "website": "www.usauni22.edu",
-    "grades": {
-      "overall": "A+",
-      "academics": "A",
-      "diversity": "C+",
-      "athletics": "B-",
-      "value": "B+",
-      "campus": "A",
-      "partyScene": "B+"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 4",
-      "satRange": "1161-1551",
-      "actRange": "25-35",
-      "applicationFee": 82,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni22.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 15,
-        "total": 495
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 7,
-        "total": 67
-      }
-    ]
-  },
-  {
-    "id": "u-usa-23",
-    "slug": "university-of-wisconsin-madison",
-    "name": "University of Wisconsin-Madison",
-    "shortName": "University Uni",
-    "city": "City 23",
-    "country": "USA",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1987,
-    "students": 33975,
-    "intlPercent": 47,
-    "tuitionFrom": 80761,
-    "acceptanceRate": 41,
-    "rating": 3.6,
-    "reviews": 4762,
-    "qsRank": 133,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Suburban",
-    "topFields": [
-      "Science",
-      "Social Science"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": false,
-    "employmentRate": 84,
-    "applicationDeadline": "2026-05-17",
-    "highlights": [
-      "Top ranked in Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Science",
-      "Social Science"
-    ],
-    "tags": [
-      "USA",
-      "Science"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-usa-23.pdf",
-    "website": "www.usauni23.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "B+"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1153-1536",
-      "actRange": "28-36",
-      "applicationFee": 48,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni23.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Science",
-        "rank": 42,
-        "total": 281
-      },
-      {
-        "title": "Best Value Colleges in USA",
-        "rank": 11,
-        "total": 200
-      }
-    ]
-  },
-  {
-    "id": "u-usa-24",
-    "slug": "university-of-illinois-at-urbana-champaign",
-    "name": "University of Illinois at Urbana-Champaign",
-    "shortName": "University Uni",
-    "city": "City 24",
-    "country": "USA",
-    "region": "Global",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1888,
-    "students": 29533,
-    "intlPercent": 13,
-    "tuitionFrom": 21754,
-    "acceptanceRate": 27,
-    "rating": 4.3,
-    "reviews": 1073,
-    "qsRank": 694,
-    "degreeLevels": [
-      "Bachelor's"
     ],
     "languages": [
       "English"
@@ -2296,9 +2017,9 @@ export const usaUniversities: University[] = [
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 74,
-    "applicationDeadline": "2026-01-28",
+    "scholarships": false,
+    "employmentRate": 70,
+    "applicationDeadline": "2026-05-21",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
@@ -2317,16 +2038,16 @@ export const usaUniversities: University[] = [
         "minimumScore": "1200"
       }
     ],
-    "cdsLink": "https://example.com/cds-usa-24.pdf",
-    "website": "www.usauni24.edu",
+    "cdsLink": "https://example.com/cds-usa-21.pdf",
+    "website": "www.universityoftexasataustin.edu",
     "grades": {
-      "overall": "A+",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "C",
+      "overall": "A",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B+",
       "value": "A",
-      "campus": "B",
-      "partyScene": "C+"
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Urban",
@@ -2337,24 +2058,320 @@ export const usaUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 3",
-      "satRange": "1108-1452",
-      "actRange": "27-31",
-      "applicationFee": 72,
+      "satRange": "1326-1565",
+      "actRange": "28-35",
+      "applicationFee": 83,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.usauni24.edu"
+      "admissionsWebsite": "admissions.universityoftexasataustin.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 32,
-        "total": 314
+        "rank": 138,
+        "total": 153
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 5,
+        "total": 101
+      }
+    ]
+  },
+  {
+    "id": "u-usa-22",
+    "slug": "university-of-washington",
+    "name": "University of Washington",
+    "shortName": "University Uni",
+    "city": "City 22",
+    "country": "USA",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1832,
+    "students": 27926,
+    "intlPercent": 42,
+    "tuitionFrom": 213462,
+    "acceptanceRate": 39,
+    "rating": 4,
+    "reviews": 3647,
+    "qsRank": 141,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Engineering"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 75,
+    "applicationDeadline": "2026-01-18",
+    "highlights": [
+      "Top ranked in Engineering",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Engineering"
+    ],
+    "tags": [
+      "USA",
+      "Engineering"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-22.pdf",
+    "website": "www.universityofwashington.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 7",
+      "satRange": "1326-1562",
+      "actRange": "30-35",
+      "applicationFee": 81,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofwashington.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Engineering",
+        "rank": 38,
+        "total": 398
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 10,
+        "total": 100
+      }
+    ]
+  },
+  {
+    "id": "u-usa-23",
+    "slug": "university-of-wisconsin-madison",
+    "name": "University of Wisconsin-Madison",
+    "shortName": "University Uni",
+    "city": "City 23",
+    "country": "USA",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1992,
+    "students": 30910,
+    "intlPercent": 21,
+    "tuitionFrom": 237152,
+    "acceptanceRate": 50,
+    "rating": 5,
+    "reviews": 2715,
+    "qsRank": 62,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Medicine",
+      "Management"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 73,
+    "applicationDeadline": "2026-05-14",
+    "highlights": [
+      "Top ranked in Medicine",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Medicine",
+      "Management"
+    ],
+    "tags": [
+      "USA",
+      "Medicine"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-23.pdf",
+    "website": "www.universityofwisconsinmadison.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A",
+      "diversity": "A",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 13",
+      "satRange": "1360-1563",
+      "actRange": "29-35",
+      "applicationFee": 80,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofwisconsinmadison.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Medicine",
+        "rank": 62,
+        "total": 271
+      },
+      {
+        "title": "Best Value Colleges in USA",
+        "rank": 14,
+        "total": 150
+      }
+    ]
+  },
+  {
+    "id": "u-usa-24",
+    "slug": "university-of-illinois-at-urbana-champaign",
+    "name": "University of Illinois at Urbana-Champaign",
+    "shortName": "University Uni",
+    "city": "City 24",
+    "country": "USA",
+    "region": "Global",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1946,
+    "students": 15889,
+    "intlPercent": 21,
+    "tuitionFrom": 215135,
+    "acceptanceRate": 60,
+    "rating": 4.4,
+    "reviews": 2030,
+    "qsRank": 295,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Engineering",
+      "Medicine",
+      "Arts"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": false,
+    "employmentRate": 83,
+    "applicationDeadline": "2026-08-20",
+    "highlights": [
+      "Top ranked in Engineering",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Engineering",
+      "Medicine",
+      "Arts"
+    ],
+    "tags": [
+      "USA",
+      "Engineering"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-usa-24.pdf",
+    "website": "www.universityofillinoisaturbanachampaign.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 12",
+      "satRange": "1343-1446",
+      "actRange": "28-36",
+      "applicationFee": 63,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofillinoisaturbanachampaign.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Engineering",
+        "rank": 146,
+        "total": 122
       },
       {
         "title": "Best Value Colleges in USA",
         "rank": 11,
-        "total": 192
+        "total": 77
       }
     ]
   },
@@ -2366,92 +2383,96 @@ export const usaUniversities: University[] = [
     "city": "City 25",
     "country": "USA",
     "region": "Global",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1855,
-    "students": 6241,
-    "intlPercent": 46,
-    "tuitionFrom": 8849,
-    "acceptanceRate": 56,
-    "rating": 3.6,
-    "reviews": 3075,
-    "qsRank": 578,
+    "founded": 1807,
+    "students": 25948,
+    "intlPercent": 16,
+    "tuitionFrom": 219928,
+    "acceptanceRate": 45,
+    "rating": 4.6,
+    "reviews": 1282,
+    "qsRank": 199,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Social Science",
-      "Management"
+      "Science",
+      "Arts",
+      "Social Science"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 76,
-    "applicationDeadline": "2026-06-20",
+    "employmentRate": 75,
+    "applicationDeadline": "2026-08-20",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Management"
+      "Science",
+      "Arts",
+      "Social Science"
     ],
     "tags": [
       "USA",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-usa-25.pdf",
-    "website": "www.usauni25.edu",
+    "website": "www.georgiainstituteoftechnology.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "A-",
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B+",
       "athletics": "B",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "C+"
+      "value": "A-",
+      "campus": "A",
+      "partyScene": "B"
     },
     "aboutInfo": {
       "setting": "Urban",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1361-1456",
-      "actRange": "24-33",
-      "applicationFee": 66,
+      "applicationDeadline": "January 5",
+      "satRange": "1320-1448",
+      "actRange": "29-34",
+      "applicationFee": 85,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.usauni25.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.georgiainstituteoftechnology.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 25,
-        "total": 420
+        "title": "Best Colleges for Science",
+        "rank": 42,
+        "total": 235
       },
       {
         "title": "Best Value Colleges in USA",
-        "rank": 16,
-        "total": 90
+        "rank": 1,
+        "total": 85
       }
     ]
   }

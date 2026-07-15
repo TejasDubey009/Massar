@@ -14,14 +14,14 @@ export const qatarUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1870,
-    "students": 33303,
-    "intlPercent": 32,
-    "tuitionFrom": 64158,
-    "acceptanceRate": 52,
-    "rating": 4,
-    "reviews": 4565,
-    "qsRank": 559,
+    "founded": 1843,
+    "students": 34291,
+    "intlPercent": 5,
+    "tuitionFrom": 82267,
+    "acceptanceRate": 32,
+    "rating": 4.9,
+    "reviews": 1913,
+    "qsRank": 122,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -32,71 +32,71 @@ export const qatarUniversities: University[] = [
     ],
     "campusSetting": "Suburban",
     "topFields": [
-      "Social Science",
-      "Science"
+      "Science",
+      "Arts"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-04-19",
+    "employmentRate": 87,
+    "applicationDeadline": "2026-01-26",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
-      "Science"
+      "Science",
+      "Arts"
     ],
     "tags": [
       "Qatar",
-      "Social Science"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-qatar-1.pdf",
-    "website": "www.qataruni1.edu",
+    "website": "www.qataruniversity.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "C+",
-      "partyScene": "C+"
+      "overall": "A+",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
       "setting": "Campus city",
-      "acceptsCommonApp": true,
+      "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1398-1470",
-      "actRange": "27-34",
-      "applicationFee": 64,
+      "applicationDeadline": "January 10",
+      "satRange": "1359-1512",
+      "actRange": "30-32",
+      "applicationFee": 62,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.qataruni1.edu"
+      "admissionsWebsite": "admissions.qataruniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 7,
-        "total": 400
+        "title": "Best Colleges for Science",
+        "rank": 70,
+        "total": 219
       },
       {
         "title": "Best Value Colleges in Qatar",
-        "rank": 15,
-        "total": 131
+        "rank": 14,
+        "total": 153
       }
     ]
   },
@@ -108,47 +108,49 @@ export const qatarUniversities: University[] = [
     "city": "City 2",
     "country": "Qatar",
     "region": "Middle East",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1987,
-    "students": 22131,
-    "intlPercent": 48,
-    "tuitionFrom": 44812,
-    "acceptanceRate": 72,
-    "rating": 4.8,
-    "reviews": 1548,
-    "qsRank": 582,
+    "founded": 1913,
+    "students": 28595,
+    "intlPercent": 27,
+    "tuitionFrom": 133797,
+    "acceptanceRate": 73,
+    "rating": 4.6,
+    "reviews": 3714,
+    "qsRank": 250,
     "degreeLevels": [
-      "Bachelor's"
+      "Bachelor's",
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
-      "Engineering"
+      "Management",
+      "Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 78,
-    "applicationDeadline": "2026-03-25",
+    "employmentRate": 94,
+    "applicationDeadline": "2026-09-11",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Engineering"
+      "Management",
+      "Science"
     ],
     "tags": [
       "Qatar",
-      "Science"
+      "Management"
     ],
     "exams": [
       {
@@ -157,43 +159,43 @@ export const qatarUniversities: University[] = [
       }
     ],
     "cdsLink": "https://example.com/cds-qatar-2.pdf",
-    "website": "www.qataruni2.edu",
+    "website": "www.hamadbinkhalifauniversity.edu",
     "grades": {
       "overall": "A",
       "academics": "A-",
-      "diversity": "B+",
-      "athletics": "B-",
+      "diversity": "B",
+      "athletics": "B",
       "value": "B+",
       "campus": "B+",
-      "partyScene": "B+"
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1190-1590",
-      "actRange": "26-32",
-      "applicationFee": 85,
+      "applicationDeadline": "January 14",
+      "satRange": "1381-1504",
+      "actRange": "28-31",
+      "applicationFee": 41,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.qataruni2.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.hamadbinkhalifauniversity.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 16,
-        "total": 279
+        "title": "Best Colleges for Management",
+        "rank": 78,
+        "total": 439
       },
       {
         "title": "Best Value Colleges in Qatar",
-        "rank": 2,
-        "total": 133
+        "rank": 11,
+        "total": 125
       }
     ]
   },
@@ -210,62 +212,59 @@ export const qatarUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1967,
-    "students": 4868,
-    "intlPercent": 10,
-    "tuitionFrom": 9447,
-    "acceptanceRate": 68,
-    "rating": 4,
-    "reviews": 1777,
-    "qsRank": 992,
+    "founded": 1955,
+    "students": 11913,
+    "intlPercent": 50,
+    "tuitionFrom": 93842,
+    "acceptanceRate": 67,
+    "rating": 4.2,
+    "reviews": 3614,
+    "qsRank": 481,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Urban",
     "topFields": [
-      "Engineering",
-      "Arts",
-      "Social Science"
+      "Medicine",
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-04-19",
+    "scholarships": false,
+    "employmentRate": 88,
+    "applicationDeadline": "2026-02-26",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Arts",
-      "Social Science"
+      "Medicine",
+      "Engineering"
     ],
     "tags": [
       "Qatar",
-      "Engineering"
+      "Medicine"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-qatar-3.pdf",
-    "website": "www.qataruni3.edu",
+    "website": "www.weillcornellmedicineqatar.edu",
     "grades": {
       "overall": "A",
-      "academics": "B+",
+      "academics": "A",
       "diversity": "A-",
-      "athletics": "B-",
+      "athletics": "B",
       "value": "A",
-      "campus": "B-",
-      "partyScene": "C"
+      "campus": "B",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Urban",
@@ -275,25 +274,25 @@ export const qatarUniversities: University[] = [
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1337-1467",
-      "actRange": "27-32",
-      "applicationFee": 51,
+      "applicationDeadline": "January 11",
+      "satRange": "1318-1472",
+      "actRange": "29-35",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": false,
-      "admissionsWebsite": "admissions.qataruni3.edu"
+      "admissionsWebsite": "admissions.weillcornellmedicineqatar.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 16,
-        "total": 284
+        "title": "Best Colleges for Medicine",
+        "rank": 157,
+        "total": 290
       },
       {
         "title": "Best Value Colleges in Qatar",
-        "rank": 16,
-        "total": 100
+        "rank": 3,
+        "total": 70
       }
     ]
   },
@@ -305,96 +304,92 @@ export const qatarUniversities: University[] = [
     "city": "City 4",
     "country": "Qatar",
     "region": "Middle East",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1860,
-    "students": 37331,
-    "intlPercent": 34,
-    "tuitionFrom": 85414,
-    "acceptanceRate": 51,
-    "rating": 4.2,
-    "reviews": 123,
-    "qsRank": 341,
+    "founded": 1994,
+    "students": 39886,
+    "intlPercent": 30,
+    "tuitionFrom": 102672,
+    "acceptanceRate": 62,
+    "rating": 4.4,
+    "reviews": 967,
+    "qsRank": 339,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Social Science",
       "Engineering",
-      "Science"
+      "Social Science"
     ],
     "accreditations": [
       "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 83,
-    "applicationDeadline": "2026-08-18",
+    "employmentRate": 90,
+    "applicationDeadline": "2026-03-19",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
       "Engineering",
-      "Science"
+      "Social Science"
     ],
     "tags": [
       "Qatar",
-      "Social Science"
+      "Engineering"
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-qatar-4.pdf",
-    "website": "www.qataruni4.edu",
+    "website": "www.texasamuniversityatqatar.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "A",
-      "athletics": "C",
+      "overall": "B+",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B-",
       "value": "B+",
-      "campus": "C+",
-      "partyScene": "B"
+      "campus": "A-",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 11",
-      "satRange": "1213-1590",
-      "actRange": "26-35",
-      "applicationFee": 60,
+      "applicationDeadline": "January 10",
+      "satRange": "1312-1462",
+      "actRange": "28-32",
+      "applicationFee": 53,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.qataruni4.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.texasamuniversityatqatar.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 10,
-        "total": 307
+        "title": "Best Colleges for Engineering",
+        "rank": 225,
+        "total": 149
       },
       {
         "title": "Best Value Colleges in Qatar",
-        "rank": 19,
-        "total": 175
+        "rank": 15,
+        "total": 87
       }
     ]
   },
@@ -411,90 +406,87 @@ export const qatarUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1849,
-    "students": 31099,
-    "intlPercent": 11,
-    "tuitionFrom": 3662,
+    "founded": 1821,
+    "students": 34386,
+    "intlPercent": 26,
+    "tuitionFrom": 93137,
     "acceptanceRate": 84,
-    "rating": 4.8,
-    "reviews": 4874,
-    "qsRank": 533,
+    "rating": 4.7,
+    "reviews": 2496,
+    "qsRank": 452,
     "degreeLevels": [
-      "Master's",
-      "PhD"
+      "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
-      "Management",
-      "Engineering"
+      "Arts",
+      "Science"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 71,
-    "applicationDeadline": "2026-05-27",
+    "scholarships": true,
+    "employmentRate": 92,
+    "applicationDeadline": "2026-08-20",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
-      "Management",
-      "Engineering"
+      "Arts",
+      "Science"
     ],
     "tags": [
       "Qatar",
-      "Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "IELTS",
+        "minimumScore": "6.5"
       }
     ],
     "cdsLink": "https://example.com/cds-qatar-5.pdf",
-    "website": "www.qataruni5.edu",
+    "website": "www.georgetownuniversityinqatar.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "B-",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "B-"
+      "overall": "A",
+      "academics": "A-",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B+",
+      "partyScene": "C"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1308-1462",
-      "actRange": "24-31",
-      "applicationFee": 55,
+      "applicationDeadline": "January 1",
+      "satRange": "1338-1552",
+      "actRange": "29-32",
+      "applicationFee": 45,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.qataruni5.edu"
+      "admissionsWebsite": "admissions.georgetownuniversityinqatar.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 46,
-        "total": 464
+        "title": "Best Colleges for Arts",
+        "rank": 240,
+        "total": 450
       },
       {
         "title": "Best Value Colleges in Qatar",
-        "rank": 4,
-        "total": 68
+        "rank": 20,
+        "total": 199
       }
     ]
   },
@@ -506,120 +498,20 @@ export const qatarUniversities: University[] = [
     "city": "City 6",
     "country": "Qatar",
     "region": "Middle East",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2005,
-    "students": 30603,
-    "intlPercent": 13,
-    "tuitionFrom": 67989,
-    "acceptanceRate": 28,
-    "rating": 3.9,
-    "reviews": 3761,
-    "qsRank": 803,
+    "founded": 1971,
+    "students": 1664,
+    "intlPercent": 23,
+    "tuitionFrom": 82968,
+    "acceptanceRate": 36,
+    "rating": 4.5,
+    "reviews": 2278,
+    "qsRank": 76,
     "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Medicine",
-      "Engineering"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-05-26",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Engineering"
-    ],
-    "tags": [
-      "Qatar",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-qatar-6.pdf",
-    "website": "www.qataruni6.edu",
-    "grades": {
-      "overall": "B-",
-      "academics": "B",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "B-",
-      "campus": "B-",
-      "partyScene": "B-"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1369-1442",
-      "actRange": "28-34",
-      "applicationFee": 59,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.qataruni6.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 5,
-        "total": 359
-      },
-      {
-        "title": "Best Value Colleges in Qatar",
-        "rank": 10,
-        "total": 112
-      }
-    ]
-  },
-  {
-    "id": "u-qatar-7",
-    "slug": "northwestern-university-in-qatar",
-    "name": "Northwestern University in Qatar",
-    "shortName": "Northwestern Uni",
-    "city": "City 7",
-    "country": "Qatar",
-    "region": "Middle East",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1955,
-    "students": 29101,
-    "intlPercent": 39,
-    "tuitionFrom": 75348,
-    "acceptanceRate": 69,
-    "rating": 4.9,
-    "reviews": 4182,
-    "qsRank": 471,
-    "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -629,23 +521,21 @@ export const qatarUniversities: University[] = [
     "campusSetting": "Urban",
     "topFields": [
       "Science",
-      "Arts",
-      "Management"
+      "Engineering"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 73,
-    "applicationDeadline": "2026-06-21",
+    "scholarships": true,
+    "employmentRate": 92,
+    "applicationDeadline": "2026-07-20",
     "highlights": [
       "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Science",
-      "Arts",
-      "Management"
+      "Engineering"
     ],
     "tags": [
       "Qatar",
@@ -657,44 +547,143 @@ export const qatarUniversities: University[] = [
         "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-qatar-7.pdf",
-    "website": "www.qataruni7.edu",
+    "cdsLink": "https://example.com/cds-qatar-6.pdf",
+    "website": "www.carnegiemellonuniversityinqatar.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "B-",
-      "campus": "B",
-      "partyScene": "C"
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1199-1422",
-      "actRange": "27-34",
-      "applicationFee": 82,
+      "applicationDeadline": "January 6",
+      "satRange": "1383-1452",
+      "actRange": "30-32",
+      "applicationFee": 76,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.qataruni7.edu"
+      "admissionsWebsite": "admissions.carnegiemellonuniversityinqatar.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Science",
-        "rank": 18,
-        "total": 298
+        "rank": 12,
+        "total": 245
       },
       {
         "title": "Best Value Colleges in Qatar",
-        "rank": 15,
-        "total": 173
+        "rank": 9,
+        "total": 171
+      }
+    ]
+  },
+  {
+    "id": "u-qatar-7",
+    "slug": "northwestern-university-in-qatar",
+    "name": "Northwestern University in Qatar",
+    "shortName": "Northwestern Uni",
+    "city": "City 7",
+    "country": "Qatar",
+    "region": "Middle East",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1987,
+    "students": 5882,
+    "intlPercent": 8,
+    "tuitionFrom": 82450,
+    "acceptanceRate": 45,
+    "rating": 4.7,
+    "reviews": 2368,
+    "qsRank": 147,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Campus city",
+    "topFields": [
+      "Arts",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 87,
+    "applicationDeadline": "2026-04-13",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Engineering"
+    ],
+    "tags": [
+      "Qatar",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-qatar-7.pdf",
+    "website": "www.northwesternuniversityinqatar.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A",
+      "diversity": "A-",
+      "athletics": "B",
+      "value": "A+",
+      "campus": "A-",
+      "partyScene": "B"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 1",
+      "satRange": "1316-1410",
+      "actRange": "30-33",
+      "applicationFee": 43,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.northwesternuniversityinqatar.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 44,
+        "total": 500
+      },
+      {
+        "title": "Best Value Colleges in Qatar",
+        "rank": 1,
+        "total": 82
       }
     ]
   },
@@ -711,85 +700,87 @@ export const qatarUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1830,
-    "students": 27187,
-    "intlPercent": 41,
-    "tuitionFrom": 123440,
-    "acceptanceRate": 63,
-    "rating": 3.9,
-    "reviews": 3321,
-    "qsRank": 634,
+    "founded": 1922,
+    "students": 17673,
+    "intlPercent": 45,
+    "tuitionFrom": 88381,
+    "acceptanceRate": 64,
+    "rating": 4.9,
+    "reviews": 4797,
+    "qsRank": 458,
     "degreeLevels": [
       "Bachelor's"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Engineering"
+      "Social Science",
+      "Medicine"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-01-24",
+    "employmentRate": 76,
+    "applicationDeadline": "2026-07-18",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering"
+      "Social Science",
+      "Medicine"
     ],
     "tags": [
       "Qatar",
-      "Engineering"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
       }
     ],
     "cdsLink": "https://example.com/cds-qatar-8.pdf",
-    "website": "www.qataruni8.edu",
+    "website": "www.virginiacommonwealthuniversityschooloftheartsinqatar.edu",
     "grades": {
-      "overall": "B",
-      "academics": "A-",
-      "diversity": "A-",
-      "athletics": "C",
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B+",
+      "athletics": "B",
       "value": "B+",
       "campus": "A-",
-      "partyScene": "B"
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1362-1460",
-      "actRange": "25-34",
-      "applicationFee": 60,
+      "applicationDeadline": "January 7",
+      "satRange": "1374-1526",
+      "actRange": "29-36",
+      "applicationFee": 81,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.qataruni8.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.virginiacommonwealthuniversityschooloftheartsinqatar.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 7,
-        "total": 339
+        "title": "Best Colleges for Social Science",
+        "rank": 184,
+        "total": 444
       },
       {
         "title": "Best Value Colleges in Qatar",
         "rank": 16,
-        "total": 153
+        "total": 141
       }
     ]
   }

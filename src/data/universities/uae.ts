@@ -6,7 +6,7 @@ export const uaeUniversities: University[] = [
     "slug": "united-arab-emirates-university-uaeu",
     "name": "United Arab Emirates University (UAEU)",
     "shortName": "United Uni",
-    "city": "Sharjah",
+    "city": "Abu Dhabi",
     "country": "UAE",
     "region": "UAE",
     "type": "Public",
@@ -14,42 +14,39 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1866,
-    "students": 18147,
-    "intlPercent": 44,
-    "tuitionFrom": 18729,
-    "acceptanceRate": 16,
-    "rating": 3.8,
-    "reviews": 2906,
-    "qsRank": 273,
+    "founded": 1808,
+    "students": 31537,
+    "intlPercent": 30,
+    "tuitionFrom": 58441,
+    "acceptanceRate": 62,
+    "rating": 4.5,
+    "reviews": 1326,
+    "qsRank": 261,
     "degreeLevels": [
-      "Bachelor's",
       "Master's",
       "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Suburban",
+    "campusSetting": "Urban",
     "topFields": [
       "Medicine",
-      "Arts",
-      "Social Science"
+      "Arts"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": false,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-04-15",
+    "scholarships": true,
+    "employmentRate": 84,
+    "applicationDeadline": "2026-02-15",
     "highlights": [
       "Top ranked in Medicine",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Medicine",
-      "Arts",
-      "Social Science"
+      "Arts"
     ],
     "tags": [
       "UAE",
@@ -57,48 +54,48 @@ export const uaeUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "EmSAT",
-        "minimumScore": "1250"
+        "name": "SAT",
+        "minimumScore": "1200"
       }
     ],
     "cdsLink": "https://example.com/cds-uae-1.pdf",
-    "website": "www.uaeuni1.edu",
+    "website": "www.unitedarabemiratesuniversityuaeu.edu",
     "grades": {
-      "overall": "A-",
-      "academics": "A",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B+",
-      "partyScene": "B-"
+      "overall": "A",
+      "academics": "B+",
+      "diversity": "B-",
+      "athletics": "B",
+      "value": "B+",
+      "campus": "B",
+      "partyScene": "C+"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
+      "setting": "Urban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1296-1584",
-      "actRange": "26-33",
-      "applicationFee": 64,
+      "applicationDeadline": "January 9",
+      "satRange": "1367-1560",
+      "actRange": "28-31",
+      "applicationFee": 76,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.uaeuni1.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.unitedarabemiratesuniversityuaeu.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Medicine",
-        "rank": 46,
-        "total": 327
+        "rank": 162,
+        "total": 429
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 10,
-        "total": 172
+        "rank": 8,
+        "total": 182
       }
     ]
   },
@@ -107,693 +104,6 @@ export const uaeUniversities: University[] = [
     "slug": "american-university-of-sharjah-aus",
     "name": "American University of Sharjah (AUS)",
     "shortName": "American Uni",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1988,
-    "students": 32467,
-    "intlPercent": 48,
-    "tuitionFrom": 79206,
-    "acceptanceRate": 17,
-    "rating": 3.5,
-    "reviews": 4554,
-    "qsRank": 467,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Suburban",
-    "topFields": [
-      "Medicine",
-      "Science"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 98,
-    "applicationDeadline": "2026-02-20",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Science"
-    ],
-    "tags": [
-      "UAE",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "EmSAT",
-        "minimumScore": "1250"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-2.pdf",
-    "website": "www.uaeuni2.edu",
-    "grades": {
-      "overall": "A+",
-      "academics": "B+",
-      "diversity": "B-",
-      "athletics": "B-",
-      "value": "A+",
-      "campus": "A",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 7",
-      "satRange": "1377-1501",
-      "actRange": "29-31",
-      "applicationFee": 57,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni2.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 2,
-        "total": 231
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 6,
-        "total": 189
-      }
-    ]
-  },
-  {
-    "id": "u-uae-3",
-    "slug": "khalifa-university",
-    "name": "Khalifa University",
-    "shortName": "Khalifa Uni",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1962,
-    "students": 25149,
-    "intlPercent": 35,
-    "tuitionFrom": 72050,
-    "acceptanceRate": 62,
-    "rating": 4.7,
-    "reviews": 1192,
-    "qsRank": 796,
-    "degreeLevels": [
-      "Bachelor's"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Social Science",
-      "Management"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": false,
-    "employmentRate": 86,
-    "applicationDeadline": "2026-09-18",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Management"
-    ],
-    "tags": [
-      "UAE",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-3.pdf",
-    "website": "www.uaeuni3.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B+",
-      "campus": "B+",
-      "partyScene": "B-"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 4",
-      "satRange": "1342-1419",
-      "actRange": "27-32",
-      "applicationFee": 69,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.uaeuni3.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 36,
-        "total": 221
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 5,
-        "total": 91
-      }
-    ]
-  },
-  {
-    "id": "u-uae-4",
-    "slug": "university-of-sharjah",
-    "name": "University of Sharjah",
-    "shortName": "University Uni",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1984,
-    "students": 22351,
-    "intlPercent": 14,
-    "tuitionFrom": 115045,
-    "acceptanceRate": 23,
-    "rating": 4,
-    "reviews": 3878,
-    "qsRank": 147,
-    "degreeLevels": [
-      "Bachelor's"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Social Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 98,
-    "applicationDeadline": "2026-09-28",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science"
-    ],
-    "tags": [
-      "UAE",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-4.pdf",
-    "website": "www.uaeuni4.edu",
-    "grades": {
-      "overall": "A",
-      "academics": "B",
-      "diversity": "B-",
-      "athletics": "B+",
-      "value": "A",
-      "campus": "B-",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1178-1588",
-      "actRange": "27-32",
-      "applicationFee": 49,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni4.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 29,
-        "total": 289
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 19,
-        "total": 184
-      }
-    ]
-  },
-  {
-    "id": "u-uae-5",
-    "slug": "abu-dhabi-university",
-    "name": "Abu Dhabi University",
-    "shortName": "Abu Uni",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1826,
-    "students": 24019,
-    "intlPercent": 7,
-    "tuitionFrom": 43489,
-    "acceptanceRate": 40,
-    "rating": 4.3,
-    "reviews": 875,
-    "qsRank": 700,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Arts",
-      "Management"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 97,
-    "applicationDeadline": "2026-05-26",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Management"
-    ],
-    "tags": [
-      "UAE",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-5.pdf",
-    "website": "www.uaeuni5.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "C+",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 12",
-      "satRange": "1256-1433",
-      "actRange": "26-32",
-      "applicationFee": 63,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni5.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 42,
-        "total": 297
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 11,
-        "total": 189
-      }
-    ]
-  },
-  {
-    "id": "u-uae-6",
-    "slug": "zayed-university",
-    "name": "Zayed University",
-    "shortName": "Zayed Uni",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1949,
-    "students": 26586,
-    "intlPercent": 5,
-    "tuitionFrom": 32036,
-    "acceptanceRate": 44,
-    "rating": 3.8,
-    "reviews": 3876,
-    "qsRank": 549,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Medicine",
-      "Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 70,
-    "applicationDeadline": "2026-06-27",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Science"
-    ],
-    "tags": [
-      "UAE",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-6.pdf",
-    "website": "www.uaeuni6.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "B",
-      "diversity": "B+",
-      "athletics": "C+",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C+"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 1",
-      "satRange": "1355-1521",
-      "actRange": "30-32",
-      "applicationFee": 72,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni6.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 11,
-        "total": 388
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 15,
-        "total": 144
-      }
-    ]
-  },
-  {
-    "id": "u-uae-7",
-    "slug": "canadian-university-dubai",
-    "name": "Canadian University Dubai",
-    "shortName": "Canadian Uni",
-    "city": "Abu Dhabi",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1954,
-    "students": 33705,
-    "intlPercent": 47,
-    "tuitionFrom": 66762,
-    "acceptanceRate": 33,
-    "rating": 4.4,
-    "reviews": 2358,
-    "qsRank": 409,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Social Science",
-      "Medicine"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 91,
-    "applicationDeadline": "2026-05-15",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Medicine"
-    ],
-    "tags": [
-      "UAE",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "EmSAT",
-        "minimumScore": "1250"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-7.pdf",
-    "website": "www.uaeuni7.edu",
-    "grades": {
-      "overall": "B-",
-      "academics": "A+",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "A+",
-      "campus": "B",
-      "partyScene": "B+"
-    },
-    "aboutInfo": {
-      "setting": "Urban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1343-1426",
-      "actRange": "26-34",
-      "applicationFee": 83,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.uaeuni7.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 40,
-        "total": 199
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 3,
-        "total": 167
-      }
-    ]
-  },
-  {
-    "id": "u-uae-8",
-    "slug": "american-university-in-dubai-aud",
-    "name": "American University in Dubai (AUD)",
-    "shortName": "American Uni",
-    "city": "Dubai",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1866,
-    "students": 35918,
-    "intlPercent": 6,
-    "tuitionFrom": 78320,
-    "acceptanceRate": 60,
-    "rating": 4.9,
-    "reviews": 3857,
-    "qsRank": 845,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Suburban",
-    "topFields": [
-      "Management",
-      "Engineering",
-      "Social Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": false,
-    "employmentRate": 86,
-    "applicationDeadline": "2026-04-23",
-    "highlights": [
-      "Top ranked in Management",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Management",
-      "Engineering",
-      "Social Science"
-    ],
-    "tags": [
-      "UAE",
-      "Management"
-    ],
-    "exams": [
-      {
-        "name": "EmSAT",
-        "minimumScore": "1250"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-8.pdf",
-    "website": "www.uaeuni8.edu",
-    "grades": {
-      "overall": "B",
-      "academics": "B+",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B+",
-      "campus": "B-",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": true,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 15",
-      "satRange": "1264-1500",
-      "actRange": "25-36",
-      "applicationFee": 40,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni8.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Management",
-        "rank": 1,
-        "total": 220
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 13,
-        "total": 175
-      }
-    ]
-  },
-  {
-    "id": "u-uae-9",
-    "slug": "ajman-university",
-    "name": "Ajman University",
-    "shortName": "Ajman Uni",
     "city": "Sharjah",
     "country": "UAE",
     "region": "UAE",
@@ -802,14 +112,14 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1889,
-    "students": 1146,
-    "intlPercent": 34,
-    "tuitionFrom": 137033,
-    "acceptanceRate": 59,
-    "rating": 3.9,
-    "reviews": 770,
-    "qsRank": 469,
+    "founded": 1982,
+    "students": 35432,
+    "intlPercent": 11,
+    "tuitionFrom": 100881,
+    "acceptanceRate": 70,
+    "rating": 4.7,
+    "reviews": 4622,
+    "qsRank": 332,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -820,22 +130,117 @@ export const uaeUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Arts",
-      "Engineering"
+      "Management"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": true,
-    "employmentRate": 96,
-    "applicationDeadline": "2026-05-28",
+    "employmentRate": 78,
+    "applicationDeadline": "2026-09-26",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management"
+    ],
+    "tags": [
+      "UAE",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-2.pdf",
+    "website": "www.americanuniversityofsharjahaus.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "B+",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 13",
+      "satRange": "1360-1458",
+      "actRange": "30-31",
+      "applicationFee": 51,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.americanuniversityofsharjahaus.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 172,
+        "total": 279
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 16,
+        "total": 182
+      }
+    ]
+  },
+  {
+    "id": "u-uae-3",
+    "slug": "khalifa-university",
+    "name": "Khalifa University",
+    "shortName": "Khalifa Uni",
+    "city": "Dubai",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1863,
+    "students": 29183,
+    "intlPercent": 41,
+    "tuitionFrom": 64313,
+    "acceptanceRate": 81,
+    "rating": 5,
+    "reviews": 947,
+    "qsRank": 202,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Arts",
+      "Management"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": false,
+    "employmentRate": 94,
+    "applicationDeadline": "2026-04-21",
     "highlights": [
       "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Arts",
-      "Engineering"
+      "Management"
     ],
     "tags": [
       "UAE",
@@ -847,53 +252,53 @@ export const uaeUniversities: University[] = [
         "minimumScore": "80"
       }
     ],
-    "cdsLink": "https://example.com/cds-uae-9.pdf",
-    "website": "www.uaeuni9.edu",
+    "cdsLink": "https://example.com/cds-uae-3.pdf",
+    "website": "www.khalifauniversity.edu",
     "grades": {
-      "overall": "B+",
+      "overall": "A-",
       "academics": "A+",
-      "diversity": "B-",
+      "diversity": "B",
       "athletics": "B-",
       "value": "B",
-      "campus": "B-",
+      "campus": "B+",
       "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1133-1596",
-      "actRange": "27-35",
-      "applicationFee": 89,
+      "applicationDeadline": "January 8",
+      "satRange": "1338-1512",
+      "actRange": "30-33",
+      "applicationFee": 54,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni9.edu"
+      "admissionsWebsite": "admissions.khalifauniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Arts",
-        "rank": 29,
-        "total": 471
+        "rank": 84,
+        "total": 150
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 11,
-        "total": 70
+        "rank": 3,
+        "total": 66
       }
     ]
   },
   {
-    "id": "u-uae-10",
-    "slug": "al-ain-university",
-    "name": "Al Ain University",
-    "shortName": "Al Uni",
-    "city": "Dubai",
+    "id": "u-uae-4",
+    "slug": "university-of-sharjah",
+    "name": "University of Sharjah",
+    "shortName": "University Uni",
+    "city": "Sharjah",
     "country": "UAE",
     "region": "UAE",
     "type": "Public",
@@ -901,14 +306,210 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1873,
-    "students": 20328,
-    "intlPercent": 23,
-    "tuitionFrom": 46726,
-    "acceptanceRate": 36,
-    "rating": 4.6,
-    "reviews": 4389,
-    "qsRank": 242,
+    "founded": 1825,
+    "students": 11556,
+    "intlPercent": 36,
+    "tuitionFrom": 51112,
+    "acceptanceRate": 81,
+    "rating": 4.9,
+    "reviews": 2241,
+    "qsRank": 434,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Management",
+      "Arts"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": false,
+    "employmentRate": 93,
+    "applicationDeadline": "2026-06-11",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management",
+      "Arts"
+    ],
+    "tags": [
+      "UAE",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "IELTS",
+        "minimumScore": "6.5"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-4.pdf",
+    "website": "www.universityofsharjah.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B+",
+      "value": "B",
+      "campus": "B-",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 15",
+      "satRange": "1301-1550",
+      "actRange": "28-34",
+      "applicationFee": 41,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.universityofsharjah.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 337,
+        "total": 221
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 8,
+        "total": 75
+      }
+    ]
+  },
+  {
+    "id": "u-uae-5",
+    "slug": "abu-dhabi-university",
+    "name": "Abu Dhabi University",
+    "shortName": "Abu Uni",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1917,
+    "students": 13508,
+    "intlPercent": 41,
+    "tuitionFrom": 85515,
+    "acceptanceRate": 77,
+    "rating": 4.2,
+    "reviews": 992,
+    "qsRank": 501,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Arts",
+      "Science"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 90,
+    "applicationDeadline": "2026-02-28",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Science"
+    ],
+    "tags": [
+      "UAE",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-5.pdf",
+    "website": "www.abudhabiuniversity.edu",
+    "grades": {
+      "overall": "B-",
+      "academics": "B+",
+      "diversity": "C+",
+      "athletics": "C",
+      "value": "B+",
+      "campus": "C+",
+      "partyScene": "C+"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 4",
+      "satRange": "1372-1484",
+      "actRange": "30-33",
+      "applicationFee": 50,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.abudhabiuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 367,
+        "total": 407
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 1,
+        "total": 88
+      }
+    ]
+  },
+  {
+    "id": "u-uae-6",
+    "slug": "zayed-university",
+    "name": "Zayed University",
+    "shortName": "Zayed Uni",
+    "city": "Sharjah",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1971,
+    "students": 33448,
+    "intlPercent": 36,
+    "tuitionFrom": 104235,
+    "acceptanceRate": 40,
+    "rating": 5,
+    "reviews": 761,
+    "qsRank": 89,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -917,26 +518,24 @@ export const uaeUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Suburban",
     "topFields": [
       "Social Science",
-      "Science",
-      "Medicine"
+      "Management"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
-    "scholarships": false,
-    "employmentRate": 89,
-    "applicationDeadline": "2026-09-18",
+    "scholarships": true,
+    "employmentRate": 92,
+    "applicationDeadline": "2026-07-21",
     "highlights": [
       "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Social Science",
-      "Science",
-      "Medicine"
+      "Management"
     ],
     "tags": [
       "UAE",
@@ -948,53 +547,53 @@ export const uaeUniversities: University[] = [
         "minimumScore": "6.5"
       }
     ],
-    "cdsLink": "https://example.com/cds-uae-10.pdf",
-    "website": "www.uaeuni10.edu",
+    "cdsLink": "https://example.com/cds-uae-6.pdf",
+    "website": "www.zayeduniversity.edu",
     "grades": {
-      "overall": "B",
+      "overall": "A+",
       "academics": "A+",
-      "diversity": "B",
-      "athletics": "B+",
-      "value": "B-",
-      "campus": "A-",
-      "partyScene": "B"
+      "diversity": "A",
+      "athletics": "B",
+      "value": "A+",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Urban",
+      "setting": "Suburban",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1288-1588",
-      "actRange": "26-34",
-      "applicationFee": 84,
+      "applicationDeadline": "January 15",
+      "satRange": "1370-1591",
+      "actRange": "28-31",
+      "applicationFee": 68,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni10.edu"
+      "admissionsWebsite": "admissions.zayeduniversity.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Social Science",
-        "rank": 2,
-        "total": 141
+        "rank": 11,
+        "total": 386
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 14,
-        "total": 70
+        "rank": 8,
+        "total": 103
       }
     ]
   },
   {
-    "id": "u-uae-11",
-    "slug": "rochester-institute-of-technology-dubai",
-    "name": "Rochester Institute of Technology - Dubai",
-    "shortName": "Rochester",
-    "city": "Abu Dhabi",
+    "id": "u-uae-7",
+    "slug": "canadian-university-dubai",
+    "name": "Canadian University Dubai",
+    "shortName": "Canadian Uni",
+    "city": "Dubai",
     "country": "UAE",
     "region": "UAE",
     "type": "Public",
@@ -1002,14 +601,14 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1920,
-    "students": 20652,
-    "intlPercent": 20,
-    "tuitionFrom": 121572,
-    "acceptanceRate": 52,
-    "rating": 3.8,
-    "reviews": 2761,
-    "qsRank": 764,
+    "founded": 1870,
+    "students": 4223,
+    "intlPercent": 14,
+    "tuitionFrom": 55531,
+    "acceptanceRate": 45,
+    "rating": 4.6,
+    "reviews": 2571,
+    "qsRank": 106,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1018,228 +617,26 @@ export const uaeUniversities: University[] = [
     "languages": [
       "English"
     ],
-    "campusSetting": "Campus city",
+    "campusSetting": "Suburban",
     "topFields": [
-      "Medicine",
-      "Social Science",
-      "Engineering"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 80,
-    "applicationDeadline": "2026-03-25",
-    "highlights": [
-      "Top ranked in Medicine",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Medicine",
-      "Social Science",
-      "Engineering"
-    ],
-    "tags": [
-      "UAE",
-      "Medicine"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-11.pdf",
-    "website": "www.uaeuni11.edu",
-    "grades": {
-      "overall": "B-",
-      "academics": "A-",
-      "diversity": "B-",
-      "athletics": "A-",
-      "value": "A-",
-      "campus": "B+",
-      "partyScene": "A-"
-    },
-    "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 8",
-      "satRange": "1226-1449",
-      "actRange": "28-31",
-      "applicationFee": 62,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.uaeuni11.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Medicine",
-        "rank": 24,
-        "total": 160
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 19,
-        "total": 90
-      }
-    ]
-  },
-  {
-    "id": "u-uae-12",
-    "slug": "amity-university-dubai",
-    "name": "Amity University Dubai",
-    "shortName": "Amity Uni",
-    "city": "Dubai",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1841,
-    "students": 5069,
-    "intlPercent": 37,
-    "tuitionFrom": 25228,
-    "acceptanceRate": 52,
-    "rating": 3.6,
-    "reviews": 310,
-    "qsRank": 677,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Social Science",
-      "Management",
-      "Science"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 94,
-    "applicationDeadline": "2026-07-21",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Management",
-      "Science"
-    ],
-    "tags": [
-      "UAE",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "SAT",
-        "minimumScore": "1200"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-12.pdf",
-    "website": "www.uaeuni12.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "A+",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "B",
-      "campus": "B",
-      "partyScene": "B"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 3",
-      "satRange": "1288-1469",
-      "actRange": "29-31",
-      "applicationFee": 62,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni12.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 25,
-        "total": 195
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 16,
-        "total": 142
-      }
-    ]
-  },
-  {
-    "id": "u-uae-13",
-    "slug": "heriot-watt-university-dubai",
-    "name": "Heriot-Watt University Dubai",
-    "shortName": "Heriot-Watt Uni",
-    "city": "Sharjah",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1998,
-    "students": 33880,
-    "intlPercent": 5,
-    "tuitionFrom": 35539,
-    "acceptanceRate": 18,
-    "rating": 4.6,
-    "reviews": 4117,
-    "qsRank": 589,
-    "degreeLevels": [
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Campus city",
-    "topFields": [
-      "Social Science",
       "Engineering"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 88,
-    "applicationDeadline": "2026-01-15",
+    "employmentRate": 86,
+    "applicationDeadline": "2026-01-23",
     "highlights": [
-      "Top ranked in Social Science",
+      "Top ranked in Engineering",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Social Science",
       "Engineering"
     ],
     "tags": [
       "UAE",
-      "Social Science"
+      "Engineering"
     ],
     "exams": [
       {
@@ -1247,52 +644,52 @@ export const uaeUniversities: University[] = [
         "minimumScore": "1200"
       }
     ],
-    "cdsLink": "https://example.com/cds-uae-13.pdf",
-    "website": "www.uaeuni13.edu",
+    "cdsLink": "https://example.com/cds-uae-7.pdf",
+    "website": "www.canadianuniversitydubai.edu",
     "grades": {
       "overall": "A+",
-      "academics": "A",
-      "diversity": "A-",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "A-",
-      "partyScene": "C"
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "A-",
+      "value": "A+",
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 9",
-      "satRange": "1147-1494",
-      "actRange": "26-31",
-      "applicationFee": 83,
+      "applicationDeadline": "January 14",
+      "satRange": "1353-1512",
+      "actRange": "30-31",
+      "applicationFee": 75,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.uaeuni13.edu"
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.canadianuniversitydubai.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Social Science",
-        "rank": 41,
-        "total": 234
+        "title": "Best Colleges for Engineering",
+        "rank": 21,
+        "total": 225
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 7,
-        "total": 113
+        "rank": 19,
+        "total": 144
       }
     ]
   },
   {
-    "id": "u-uae-14",
-    "slug": "university-of-wollongong-in-dubai",
-    "name": "University of Wollongong in Dubai",
-    "shortName": "University Uni",
+    "id": "u-uae-8",
+    "slug": "american-university-in-dubai-aud",
+    "name": "American University in Dubai (AUD)",
+    "shortName": "American Uni",
     "city": "Abu Dhabi",
     "country": "UAE",
     "region": "UAE",
@@ -1301,14 +698,14 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1977,
-    "students": 31255,
-    "intlPercent": 31,
-    "tuitionFrom": 124094,
-    "acceptanceRate": 28,
-    "rating": 3.8,
-    "reviews": 3347,
-    "qsRank": 682,
+    "founded": 1960,
+    "students": 30421,
+    "intlPercent": 26,
+    "tuitionFrom": 83518,
+    "acceptanceRate": 48,
+    "rating": 4.4,
+    "reviews": 4830,
+    "qsRank": 135,
     "degreeLevels": [
       "Master's",
       "PhD"
@@ -1317,6 +714,101 @@ export const uaeUniversities: University[] = [
       "English"
     ],
     "campusSetting": "Campus city",
+    "topFields": [
+      "Social Science"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 77,
+    "applicationDeadline": "2026-01-16",
+    "highlights": [
+      "Top ranked in Social Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Social Science"
+    ],
+    "tags": [
+      "UAE",
+      "Social Science"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-8.pdf",
+    "website": "www.americanuniversityindubaiaud.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B+"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 15",
+      "satRange": "1362-1522",
+      "actRange": "28-31",
+      "applicationFee": 74,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.americanuniversityindubaiaud.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Social Science",
+        "rank": 86,
+        "total": 340
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 20,
+        "total": 127
+      }
+    ]
+  },
+  {
+    "id": "u-uae-9",
+    "slug": "ajman-university",
+    "name": "Ajman University",
+    "shortName": "Ajman Uni",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1898,
+    "students": 37398,
+    "intlPercent": 11,
+    "tuitionFrom": 42256,
+    "acceptanceRate": 60,
+    "rating": 4.3,
+    "reviews": 176,
+    "qsRank": 344,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
     "topFields": [
       "Engineering",
       "Management",
@@ -1326,8 +818,8 @@ export const uaeUniversities: University[] = [
       "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 92,
-    "applicationDeadline": "2026-08-22",
+    "employmentRate": 96,
+    "applicationDeadline": "2026-06-14",
     "highlights": [
       "Top ranked in Engineering",
       "High employment rate for graduates"
@@ -1347,44 +839,538 @@ export const uaeUniversities: University[] = [
         "minimumScore": "80"
       }
     ],
-    "cdsLink": "https://example.com/cds-uae-14.pdf",
-    "website": "www.uaeuni14.edu",
+    "cdsLink": "https://example.com/cds-uae-9.pdf",
+    "website": "www.ajmanuniversity.edu",
     "grades": {
-      "overall": "B-",
-      "academics": "B+",
+      "overall": "B",
+      "academics": "A+",
       "diversity": "B",
-      "athletics": "C",
-      "value": "A",
-      "campus": "B+",
-      "partyScene": "B+"
+      "athletics": "B",
+      "value": "B+",
+      "campus": "B",
+      "partyScene": "C+"
     },
     "aboutInfo": {
       "setting": "Urban",
       "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 14",
+      "satRange": "1324-1445",
+      "actRange": "30-32",
+      "applicationFee": 62,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.ajmanuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Engineering",
+        "rank": 231,
+        "total": 390
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 7,
+        "total": 166
+      }
+    ]
+  },
+  {
+    "id": "u-uae-10",
+    "slug": "al-ain-university",
+    "name": "Al Ain University",
+    "shortName": "Al Uni",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1893,
+    "students": 2584,
+    "intlPercent": 11,
+    "tuitionFrom": 128380,
+    "acceptanceRate": 57,
+    "rating": 4.6,
+    "reviews": 2766,
+    "qsRank": 343,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Social Science",
+      "Science"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 77,
+    "applicationDeadline": "2026-04-15",
+    "highlights": [
+      "Top ranked in Social Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Social Science",
+      "Science"
+    ],
+    "tags": [
+      "UAE",
+      "Social Science"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-10.pdf",
+    "website": "www.alainuniversity.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "A-",
+      "partyScene": "C+"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 9",
+      "satRange": "1384-1451",
+      "actRange": "30-31",
+      "applicationFee": 67,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.alainuniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Social Science",
+        "rank": 241,
+        "total": 246
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 14,
+        "total": 64
+      }
+    ]
+  },
+  {
+    "id": "u-uae-11",
+    "slug": "rochester-institute-of-technology-dubai",
+    "name": "Rochester Institute of Technology - Dubai",
+    "shortName": "Rochester",
+    "city": "Dubai",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1940,
+    "students": 24223,
+    "intlPercent": 42,
+    "tuitionFrom": 57465,
+    "acceptanceRate": 76,
+    "rating": 4.7,
+    "reviews": 4377,
+    "qsRank": 464,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Arts",
+      "Management"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 77,
+    "applicationDeadline": "2026-02-20",
+    "highlights": [
+      "Top ranked in Arts",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Arts",
+      "Management"
+    ],
+    "tags": [
+      "UAE",
+      "Arts"
+    ],
+    "exams": [
+      {
+        "name": "IELTS",
+        "minimumScore": "6.5"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-11.pdf",
+    "website": "www.rochesterinstituteoftechnologydubai.edu",
+    "grades": {
+      "overall": "B",
+      "academics": "B+",
+      "diversity": "B",
+      "athletics": "B",
+      "value": "B+",
+      "campus": "B",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": false,
       "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
       "applicationDeadline": "January 15",
-      "satRange": "1218-1576",
-      "actRange": "25-36",
-      "applicationFee": 77,
+      "satRange": "1368-1451",
+      "actRange": "29-36",
+      "applicationFee": 70,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni14.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.rochesterinstituteoftechnologydubai.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Arts",
+        "rank": 215,
+        "total": 483
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 1,
+        "total": 138
+      }
+    ]
+  },
+  {
+    "id": "u-uae-12",
+    "slug": "amity-university-dubai",
+    "name": "Amity University Dubai",
+    "shortName": "Amity Uni",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1927,
+    "students": 2862,
+    "intlPercent": 47,
+    "tuitionFrom": 83364,
+    "acceptanceRate": 44,
+    "rating": 4.2,
+    "reviews": 3917,
+    "qsRank": 168,
+    "degreeLevels": [
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Engineering",
+      "Science",
+      "Management"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 96,
+    "applicationDeadline": "2026-04-23",
+    "highlights": [
+      "Top ranked in Engineering",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Engineering",
+      "Science",
+      "Management"
+    ],
+    "tags": [
+      "UAE",
+      "Engineering"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-12.pdf",
+    "website": "www.amityuniversitydubai.edu",
+    "grades": {
+      "overall": "A-",
+      "academics": "A+",
+      "diversity": "A-",
+      "athletics": "A-",
+      "value": "A-",
+      "campus": "B+",
+      "partyScene": "B+"
+    },
+    "aboutInfo": {
+      "setting": "Campus city",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 2",
+      "satRange": "1329-1449",
+      "actRange": "29-34",
+      "applicationFee": 61,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.amityuniversitydubai.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Engineering",
-        "rank": 25,
-        "total": 443
+        "rank": 44,
+        "total": 430
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 20,
-        "total": 132
+        "rank": 19,
+        "total": 110
+      }
+    ]
+  },
+  {
+    "id": "u-uae-13",
+    "slug": "heriot-watt-university-dubai",
+    "name": "Heriot-Watt University Dubai",
+    "shortName": "Heriot-Watt Uni",
+    "city": "Sharjah",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1869,
+    "students": 6882,
+    "intlPercent": 12,
+    "tuitionFrom": 90517,
+    "acceptanceRate": 50,
+    "rating": 4.1,
+    "reviews": 382,
+    "qsRank": 204,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Campus city",
+    "topFields": [
+      "Science",
+      "Engineering",
+      "Management"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": true,
+    "employmentRate": 88,
+    "applicationDeadline": "2026-04-24",
+    "highlights": [
+      "Top ranked in Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Science",
+      "Engineering",
+      "Management"
+    ],
+    "tags": [
+      "UAE",
+      "Science"
+    ],
+    "exams": [
+      {
+        "name": "SAT",
+        "minimumScore": "1200"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-13.pdf",
+    "website": "www.heriotwattuniversitydubai.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "B+",
+      "diversity": "B+",
+      "athletics": "B-",
+      "value": "B+",
+      "campus": "B+",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": false,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 14",
+      "satRange": "1313-1423",
+      "actRange": "29-35",
+      "applicationFee": 64,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.heriotwattuniversitydubai.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Science",
+        "rank": 80,
+        "total": 270
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 4,
+        "total": 131
+      }
+    ]
+  },
+  {
+    "id": "u-uae-14",
+    "slug": "university-of-wollongong-in-dubai",
+    "name": "University of Wollongong in Dubai",
+    "shortName": "University Uni",
+    "city": "Sharjah",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1994,
+    "students": 6276,
+    "intlPercent": 6,
+    "tuitionFrom": 70930,
+    "acceptanceRate": 77,
+    "rating": 4.6,
+    "reviews": 3757,
+    "qsRank": 415,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Suburban",
+    "topFields": [
+      "Science",
+      "Social Science"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 85,
+    "applicationDeadline": "2026-06-14",
+    "highlights": [
+      "Top ranked in Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Science",
+      "Social Science"
+    ],
+    "tags": [
+      "UAE",
+      "Science"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-14.pdf",
+    "website": "www.universityofwollongongindubai.edu",
+    "grades": {
+      "overall": "B",
+      "academics": "A",
+      "diversity": "B-",
+      "athletics": "C+",
+      "value": "B+",
+      "campus": "B",
+      "partyScene": "B-"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 6",
+      "satRange": "1337-1532",
+      "actRange": "29-36",
+      "applicationFee": 75,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.universityofwollongongindubai.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Science",
+        "rank": 73,
+        "total": 401
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 3,
+        "total": 123
       }
     ]
   },
@@ -1393,23 +1379,24 @@ export const uaeUniversities: University[] = [
     "slug": "manipal-academy-of-higher-education-dubai",
     "name": "Manipal Academy of Higher Education, Dubai",
     "shortName": "Manipal",
-    "city": "Abu Dhabi",
+    "city": "Dubai",
     "country": "UAE",
     "region": "UAE",
-    "type": "Public",
+    "type": "Private",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1900,
-    "students": 12036,
-    "intlPercent": 22,
-    "tuitionFrom": 46031,
-    "acceptanceRate": 31,
-    "rating": 4,
-    "reviews": 3877,
-    "qsRank": 650,
+    "founded": 1860,
+    "students": 28052,
+    "intlPercent": 25,
+    "tuitionFrom": 106672,
+    "acceptanceRate": 73,
+    "rating": 4.5,
+    "reviews": 1825,
+    "qsRank": 445,
     "degreeLevels": [
+      "Bachelor's",
       "Master's",
       "PhD"
     ],
@@ -1419,23 +1406,21 @@ export const uaeUniversities: University[] = [
     "campusSetting": "Campus city",
     "topFields": [
       "Management",
-      "Arts",
-      "Science"
+      "Medicine"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 93,
-    "applicationDeadline": "2026-09-14",
+    "scholarships": false,
+    "employmentRate": 71,
+    "applicationDeadline": "2026-06-13",
     "highlights": [
       "Top ranked in Management",
       "High employment rate for graduates"
     ],
     "bestFor": [
       "Management",
-      "Arts",
-      "Science"
+      "Medicine"
     ],
     "tags": [
       "UAE",
@@ -1443,48 +1428,48 @@ export const uaeUniversities: University[] = [
     ],
     "exams": [
       {
-        "name": "IELTS",
-        "minimumScore": "6.5"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uae-15.pdf",
-    "website": "www.uaeuni15.edu",
+    "website": "www.manipalacademyofhighereducationdubai.edu",
     "grades": {
-      "overall": "A",
+      "overall": "A-",
       "academics": "B+",
-      "diversity": "A",
+      "diversity": "B-",
       "athletics": "B-",
-      "value": "B-",
+      "value": "B+",
       "campus": "B-",
-      "partyScene": "C"
+      "partyScene": "B"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 14",
-      "satRange": "1328-1550",
-      "actRange": "27-36",
-      "applicationFee": 87,
+      "applicationDeadline": "January 3",
+      "satRange": "1349-1508",
+      "actRange": "28-33",
+      "applicationFee": 61,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni15.edu"
+      "admissionsWebsite": "admissions.manipalacademyofhighereducationdubai.edu"
     },
     "rankings": [
       {
         "title": "Best Colleges for Management",
-        "rank": 1,
-        "total": 279
+        "rank": 134,
+        "total": 201
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 7,
-        "total": 195
+        "rank": 13,
+        "total": 152
       }
     ]
   },
@@ -1501,87 +1486,88 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1908,
-    "students": 37070,
-    "intlPercent": 25,
-    "tuitionFrom": 144096,
-    "acceptanceRate": 75,
-    "rating": 3.9,
-    "reviews": 4246,
-    "qsRank": 939,
+    "founded": 1820,
+    "students": 9565,
+    "intlPercent": 9,
+    "tuitionFrom": 63374,
+    "acceptanceRate": 36,
+    "rating": 4.1,
+    "reviews": 3498,
+    "qsRank": 73,
     "degreeLevels": [
-      "Bachelor's"
+      "Master's",
+      "PhD"
     ],
     "languages": [
       "English"
     ],
-    "campusSetting": "Urban",
+    "campusSetting": "Campus city",
     "topFields": [
-      "Science",
+      "Social Science",
       "Arts"
     ],
     "accreditations": [
-      "Local MoE"
+      "Global Accreditation"
     ],
     "scholarships": false,
-    "employmentRate": 89,
-    "applicationDeadline": "2026-03-20",
+    "employmentRate": 84,
+    "applicationDeadline": "2026-05-16",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Social Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
+      "Social Science",
       "Arts"
     ],
     "tags": [
       "UAE",
-      "Science"
+      "Social Science"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uae-16.pdf",
-    "website": "www.uaeuni16.edu",
+    "website": "www.middlesexuniversitydubai.edu",
     "grades": {
       "overall": "A",
-      "academics": "B",
-      "diversity": "C+",
-      "athletics": "C+",
-      "value": "A-",
-      "campus": "C+",
-      "partyScene": "C"
+      "academics": "A+",
+      "diversity": "B+",
+      "athletics": "B",
+      "value": "A",
+      "campus": "A",
+      "partyScene": "B+"
     },
     "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
+      "setting": "Suburban",
+      "acceptsCommonApp": true,
+      "researchUniversity": false,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 2",
-      "satRange": "1289-1526",
-      "actRange": "27-32",
-      "applicationFee": 80,
+      "applicationDeadline": "January 10",
+      "satRange": "1360-1576",
+      "actRange": "30-31",
+      "applicationFee": 87,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni16.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.middlesexuniversitydubai.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 2,
-        "total": 241
+        "title": "Best Colleges for Social Science",
+        "rank": 22,
+        "total": 238
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 2,
-        "total": 162
+        "rank": 3,
+        "total": 146
       }
     ]
   },
@@ -1590,22 +1576,22 @@ export const uaeUniversities: University[] = [
     "slug": "bits-pilani-dubai-campus",
     "name": "Bits Pilani, Dubai Campus",
     "shortName": "Bits",
-    "city": "Dubai",
+    "city": "Abu Dhabi",
     "country": "UAE",
     "region": "UAE",
-    "type": "Private",
+    "type": "Public",
     "gradient": [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 2003,
-    "students": 33228,
-    "intlPercent": 25,
-    "tuitionFrom": 111115,
-    "acceptanceRate": 29,
-    "rating": 4.3,
-    "reviews": 2340,
-    "qsRank": 513,
+    "founded": 1952,
+    "students": 25808,
+    "intlPercent": 6,
+    "tuitionFrom": 69469,
+    "acceptanceRate": 75,
+    "rating": 4.2,
+    "reviews": 1459,
+    "qsRank": 312,
     "degreeLevels": [
       "Bachelor's"
     ],
@@ -1614,71 +1600,73 @@ export const uaeUniversities: University[] = [
     ],
     "campusSetting": "Urban",
     "topFields": [
-      "Science",
+      "Arts",
+      "Engineering",
       "Medicine"
     ],
     "accreditations": [
       "Global Accreditation"
     ],
-    "scholarships": true,
-    "employmentRate": 85,
-    "applicationDeadline": "2026-06-16",
+    "scholarships": false,
+    "employmentRate": 96,
+    "applicationDeadline": "2026-07-23",
     "highlights": [
-      "Top ranked in Science",
+      "Top ranked in Arts",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Science",
+      "Arts",
+      "Engineering",
       "Medicine"
     ],
     "tags": [
       "UAE",
-      "Science"
+      "Arts"
     ],
     "exams": [
       {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
     "cdsLink": "https://example.com/cds-uae-17.pdf",
-    "website": "www.uaeuni17.edu",
+    "website": "www.bitspilanidubaicampus.edu",
     "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B-",
-      "athletics": "B",
-      "value": "B+",
+      "overall": "A-",
+      "academics": "A",
+      "diversity": "B",
+      "athletics": "C+",
+      "value": "B",
       "campus": "B-",
-      "partyScene": "C"
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Suburban",
+      "setting": "Campus city",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
       "athleticConference": "National Conference"
     },
     "admissionsInfo": {
-      "applicationDeadline": "January 6",
-      "satRange": "1173-1464",
-      "actRange": "30-33",
-      "applicationFee": 69,
+      "applicationDeadline": "January 9",
+      "satRange": "1385-1469",
+      "actRange": "29-36",
+      "applicationFee": 89,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni17.edu"
+      "earlyDecision": false,
+      "admissionsWebsite": "admissions.bitspilanidubaicampus.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Science",
-        "rank": 45,
-        "total": 418
+        "title": "Best Colleges for Arts",
+        "rank": 190,
+        "total": 250
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 15,
-        "total": 119
+        "rank": 8,
+        "total": 186
       }
     ]
   },
@@ -1695,212 +1683,14 @@ export const uaeUniversities: University[] = [
       "#1f4e79",
       "#2e75b6"
     ],
-    "founded": 1976,
-    "students": 22976,
-    "intlPercent": 29,
-    "tuitionFrom": 78363,
-    "acceptanceRate": 39,
-    "rating": 3.7,
-    "reviews": 4868,
-    "qsRank": 760,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Social Science",
-      "Engineering"
-    ],
-    "accreditations": [
-      "Global Accreditation"
-    ],
-    "scholarships": true,
-    "employmentRate": 81,
-    "applicationDeadline": "2026-01-18",
-    "highlights": [
-      "Top ranked in Social Science",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Social Science",
-      "Engineering"
-    ],
-    "tags": [
-      "UAE",
-      "Social Science"
-    ],
-    "exams": [
-      {
-        "name": "IELTS",
-        "minimumScore": "6.5"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-18.pdf",
-    "website": "www.uaeuni18.edu",
-    "grades": {
-      "overall": "A",
-      "academics": "A+",
-      "diversity": "B",
-      "athletics": "C",
-      "value": "B+",
-      "campus": "A+",
-      "partyScene": "C"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": true,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 5",
-      "satRange": "1189-1529",
-      "actRange": "27-34",
-      "applicationFee": 72,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni18.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Social Science",
-        "rank": 29,
-        "total": 273
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 10,
-        "total": 145
-      }
-    ]
-  },
-  {
-    "id": "u-uae-19",
-    "slug": "sorbonne-university-abu-dhabi",
-    "name": "Sorbonne University Abu Dhabi",
-    "shortName": "Sorbonne Uni",
-    "city": "Dubai",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Private",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1823,
-    "students": 28495,
-    "intlPercent": 18,
-    "tuitionFrom": 8871,
-    "acceptanceRate": 63,
+    "founded": 1817,
+    "students": 1854,
+    "intlPercent": 50,
+    "tuitionFrom": 38561,
+    "acceptanceRate": 83,
     "rating": 4.4,
-    "reviews": 771,
-    "qsRank": 909,
-    "degreeLevels": [
-      "Bachelor's",
-      "Master's",
-      "PhD"
-    ],
-    "languages": [
-      "English"
-    ],
-    "campusSetting": "Urban",
-    "topFields": [
-      "Arts",
-      "Management"
-    ],
-    "accreditations": [
-      "Local MoE"
-    ],
-    "scholarships": true,
-    "employmentRate": 95,
-    "applicationDeadline": "2026-09-25",
-    "highlights": [
-      "Top ranked in Arts",
-      "High employment rate for graduates"
-    ],
-    "bestFor": [
-      "Arts",
-      "Management"
-    ],
-    "tags": [
-      "UAE",
-      "Arts"
-    ],
-    "exams": [
-      {
-        "name": "TOEFL iBT",
-        "minimumScore": "80"
-      }
-    ],
-    "cdsLink": "https://example.com/cds-uae-19.pdf",
-    "website": "www.uaeuni19.edu",
-    "grades": {
-      "overall": "B+",
-      "academics": "B+",
-      "diversity": "B",
-      "athletics": "B-",
-      "value": "B-",
-      "campus": "A-",
-      "partyScene": "B+"
-    },
-    "aboutInfo": {
-      "setting": "Campus city",
-      "acceptsCommonApp": false,
-      "researchUniversity": false,
-      "athleticDivision": "NCAA Division I",
-      "athleticConference": "National Conference"
-    },
-    "admissionsInfo": {
-      "applicationDeadline": "January 10",
-      "satRange": "1130-1576",
-      "actRange": "26-35",
-      "applicationFee": 45,
-      "satActRequired": "Considered but not required",
-      "hsGpa": "Required",
-      "earlyDecision": false,
-      "admissionsWebsite": "admissions.uaeuni19.edu"
-    },
-    "rankings": [
-      {
-        "title": "Best Colleges for Arts",
-        "rank": 40,
-        "total": 204
-      },
-      {
-        "title": "Best Value Colleges in UAE",
-        "rank": 19,
-        "total": 188
-      }
-    ]
-  },
-  {
-    "id": "u-uae-20",
-    "slug": "new-york-university-abu-dhabi",
-    "name": "New York University Abu Dhabi",
-    "shortName": "New Uni",
-    "city": "Dubai",
-    "country": "UAE",
-    "region": "UAE",
-    "type": "Public",
-    "gradient": [
-      "#1f4e79",
-      "#2e75b6"
-    ],
-    "founded": 1886,
-    "students": 14866,
-    "intlPercent": 15,
-    "tuitionFrom": 30779,
-    "acceptanceRate": 44,
-    "rating": 4.3,
-    "reviews": 2714,
-    "qsRank": 79,
+    "reviews": 349,
+    "qsRank": 309,
     "degreeLevels": [
       "Bachelor's",
       "Master's",
@@ -1911,46 +1701,145 @@ export const uaeUniversities: University[] = [
     ],
     "campusSetting": "Campus city",
     "topFields": [
-      "Engineering",
-      "Management"
+      "Science",
+      "Social Science"
     ],
     "accreditations": [
-      "Global Accreditation"
+      "Local MoE"
     ],
     "scholarships": true,
-    "employmentRate": 79,
-    "applicationDeadline": "2026-08-14",
+    "employmentRate": 82,
+    "applicationDeadline": "2026-05-23",
     "highlights": [
-      "Top ranked in Engineering",
+      "Top ranked in Science",
       "High employment rate for graduates"
     ],
     "bestFor": [
-      "Engineering",
-      "Management"
+      "Science",
+      "Social Science"
     ],
     "tags": [
       "UAE",
-      "Engineering"
+      "Science"
     ],
     "exams": [
       {
-        "name": "SAT",
-        "minimumScore": "1200"
+        "name": "EmSAT",
+        "minimumScore": "1250"
       }
     ],
-    "cdsLink": "https://example.com/cds-uae-20.pdf",
-    "website": "www.uaeuni20.edu",
+    "cdsLink": "https://example.com/cds-uae-18.pdf",
+    "website": "www.gulfmedicaluniversity.edu",
     "grades": {
       "overall": "B",
       "academics": "A+",
+      "diversity": "A-",
+      "athletics": "B-",
+      "value": "A",
+      "campus": "B",
+      "partyScene": "C+"
+    },
+    "aboutInfo": {
+      "setting": "Suburban",
+      "acceptsCommonApp": false,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 5",
+      "satRange": "1352-1585",
+      "actRange": "30-35",
+      "applicationFee": 55,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.gulfmedicaluniversity.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Science",
+        "rank": 79,
+        "total": 420
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 12,
+        "total": 138
+      }
+    ]
+  },
+  {
+    "id": "u-uae-19",
+    "slug": "sorbonne-university-abu-dhabi",
+    "name": "Sorbonne University Abu Dhabi",
+    "shortName": "Sorbonne Uni",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Public",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1892,
+    "students": 23165,
+    "intlPercent": 19,
+    "tuitionFrom": 37673,
+    "acceptanceRate": 40,
+    "rating": 4.3,
+    "reviews": 2013,
+    "qsRank": 60,
+    "degreeLevels": [
+      "Bachelor's",
+      "Master's",
+      "PhD"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Management",
+      "Engineering"
+    ],
+    "accreditations": [
+      "Local MoE"
+    ],
+    "scholarships": true,
+    "employmentRate": 92,
+    "applicationDeadline": "2026-02-26",
+    "highlights": [
+      "Top ranked in Management",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Management",
+      "Engineering"
+    ],
+    "tags": [
+      "UAE",
+      "Management"
+    ],
+    "exams": [
+      {
+        "name": "TOEFL iBT",
+        "minimumScore": "80"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-19.pdf",
+    "website": "www.sorbonneuniversityabudhabi.edu",
+    "grades": {
+      "overall": "A",
+      "academics": "A",
       "diversity": "B+",
       "athletics": "B+",
       "value": "A+",
-      "campus": "A-",
-      "partyScene": "C"
+      "campus": "B+",
+      "partyScene": "B-"
     },
     "aboutInfo": {
-      "setting": "Campus city",
+      "setting": "Urban",
       "acceptsCommonApp": true,
       "researchUniversity": true,
       "athleticDivision": "NCAA Division I",
@@ -1958,24 +1847,121 @@ export const uaeUniversities: University[] = [
     },
     "admissionsInfo": {
       "applicationDeadline": "January 5",
-      "satRange": "1209-1441",
-      "actRange": "26-35",
+      "satRange": "1319-1527",
+      "actRange": "30-32",
+      "applicationFee": 40,
+      "satActRequired": "Considered but not required",
+      "hsGpa": "Required",
+      "earlyDecision": true,
+      "admissionsWebsite": "admissions.sorbonneuniversityabudhabi.edu"
+    },
+    "rankings": [
+      {
+        "title": "Best Colleges for Management",
+        "rank": 60,
+        "total": 439
+      },
+      {
+        "title": "Best Value Colleges in UAE",
+        "rank": 4,
+        "total": 191
+      }
+    ]
+  },
+  {
+    "id": "u-uae-20",
+    "slug": "new-york-university-abu-dhabi",
+    "name": "New York University Abu Dhabi",
+    "shortName": "New Uni",
+    "city": "Abu Dhabi",
+    "country": "UAE",
+    "region": "UAE",
+    "type": "Private",
+    "gradient": [
+      "#1f4e79",
+      "#2e75b6"
+    ],
+    "founded": 1817,
+    "students": 28143,
+    "intlPercent": 27,
+    "tuitionFrom": 113238,
+    "acceptanceRate": 53,
+    "rating": 4.2,
+    "reviews": 3323,
+    "qsRank": 279,
+    "degreeLevels": [
+      "Bachelor's"
+    ],
+    "languages": [
+      "English"
+    ],
+    "campusSetting": "Urban",
+    "topFields": [
+      "Social Science",
+      "Management"
+    ],
+    "accreditations": [
+      "Global Accreditation"
+    ],
+    "scholarships": false,
+    "employmentRate": 78,
+    "applicationDeadline": "2026-09-25",
+    "highlights": [
+      "Top ranked in Social Science",
+      "High employment rate for graduates"
+    ],
+    "bestFor": [
+      "Social Science",
+      "Management"
+    ],
+    "tags": [
+      "UAE",
+      "Social Science"
+    ],
+    "exams": [
+      {
+        "name": "EmSAT",
+        "minimumScore": "1250"
+      }
+    ],
+    "cdsLink": "https://example.com/cds-uae-20.pdf",
+    "website": "www.newyorkuniversityabudhabi.edu",
+    "grades": {
+      "overall": "B+",
+      "academics": "A-",
+      "diversity": "B+",
+      "athletics": "B+",
+      "value": "A",
+      "campus": "B+",
+      "partyScene": "C"
+    },
+    "aboutInfo": {
+      "setting": "Urban",
+      "acceptsCommonApp": true,
+      "researchUniversity": true,
+      "athleticDivision": "NCAA Division I",
+      "athleticConference": "National Conference"
+    },
+    "admissionsInfo": {
+      "applicationDeadline": "January 5",
+      "satRange": "1396-1504",
+      "actRange": "28-35",
       "applicationFee": 42,
       "satActRequired": "Considered but not required",
       "hsGpa": "Required",
       "earlyDecision": true,
-      "admissionsWebsite": "admissions.uaeuni20.edu"
+      "admissionsWebsite": "admissions.newyorkuniversityabudhabi.edu"
     },
     "rankings": [
       {
-        "title": "Best Colleges for Engineering",
-        "rank": 44,
-        "total": 296
+        "title": "Best Colleges for Social Science",
+        "rank": 128,
+        "total": 327
       },
       {
         "title": "Best Value Colleges in UAE",
-        "rank": 20,
-        "total": 126
+        "rank": 4,
+        "total": 179
       }
     ]
   }
