@@ -12,6 +12,7 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { Hero } from "@/components/home/Hero";
+import { LiveLeaderboard } from "@/components/home/LiveLeaderboard";
 import { SectionHeading } from "@/components/shared/SectionHeading";
 import { UniversityCard } from "@/components/shared/UniversityCard";
 import { SchoolCard } from "@/components/shared/SchoolCard";
@@ -214,6 +215,13 @@ export default function HomePage() {
           {featuredUnis.map((u) => (
             <UniversityCard key={u.id} u={u} />
           ))}
+        </div>
+      </section>
+
+      {/* Live Leaderboard */}
+      <section className="border-y border-sand-200 bg-sand-50 py-14">
+        <div className="container-page mx-auto max-w-4xl">
+          <LiveLeaderboard />
         </div>
       </section>
 
