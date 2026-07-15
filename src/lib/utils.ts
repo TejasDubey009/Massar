@@ -7,9 +7,7 @@ export function cn(...inputs: ClassValue[]) {
 
 /** Format a large number compactly, e.g. 12500 -> "12.5K" */
 export function compact(n: number): string {
-  if (n >= 1_000_000) return (n / 1_000_000).toFixed(1).replace(/\.0$/, "") + "M";
-  if (n >= 1_000) return (n / 1_000).toFixed(1).replace(/\.0$/, "") + "K";
-  return String(n);
+  return Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 1 }).format(n);
 }
 
 /** AED currency formatting */
@@ -48,9 +46,3 @@ export function formatDate(iso: string): string {
   });
 }
 
-/** Deterministic pick from a palette based on a string key. */
-export function hueFromString(s: string, palette: string[]): string {
-  let h = 0;
-  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 997;
-  return palette[h % palette.length];
-}

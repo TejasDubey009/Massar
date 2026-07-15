@@ -12,7 +12,7 @@ export const levelLabel: Record<Level, string> = {
   postgrad: "Postgraduate",
 };
 
-export const levelColors: Record<Level, string> = {
+const levelColors: Record<Level, string> = {
   middle: "bg-blue-100 text-blue-700",
   high: "bg-orange-100 text-orange-700",
   undergrad: "bg-emerald-100 text-emerald-700",

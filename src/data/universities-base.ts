@@ -1199,16 +1199,4 @@ export const universities: University[] = [
   },
 ];
 
-export const uniRegions = ["UAE", "Middle East", "Global"] as const;
-export const uniTypes = ["Public", "Private", "International branch"] as const;
-export const uniFields = [
-  "Engineering",
-  "Computer Science",
-  "Business",
-  "Medicine",
-  "Architecture",
-  "Artificial Intelligence",
-  "Law",
-  "Design",
-  "Media",
-] as const;
+

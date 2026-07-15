@@ -8,7 +8,7 @@
 
 export type Level = "middle" | "high" | "undergrad" | "postgrad";
 
-export type Emirate =
+type Emirate =
   | "Abu Dhabi"
   | "Dubai"
   | "Sharjah"
@@ -17,7 +17,7 @@ export type Emirate =
   | "Fujairah"
   | "Umm Al Quwain";
 
-export interface ExamRequirement {
+interface ExamRequirement {
   name: string;
   minimumScore: string;
   notes?: string;
@@ -143,7 +143,7 @@ export interface Program {
   featured?: boolean;
 }
 
-export type PerkCategory =
+type PerkCategory =
   | "Software & Cloud"
   | "Entertainment"
   | "Learning"

@@ -135,21 +135,3 @@ export const programTypes = [
   "Bootcamp",
 ] as const;
 
-export const programFields = [
-  "Computer Science",
-  "Engineering",
-  "Robotics",
-  "Science",
-  "Business",
-  "Mathematics",
-  "Space",
-  "Artificial Intelligence",
-  "Social Impact",
-  "Data Science",
-  "Digital Society",
-  "GovTech",
-  "Machine Learning",
-  "Generative AI",
-  "Environmental Science"
-] as const;
-
